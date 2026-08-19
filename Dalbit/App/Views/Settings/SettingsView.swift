@@ -16,7 +16,13 @@ struct SettingsView: View {
     @ObservedObject private var audioManager = AudioEngineManager.shared
     // 즐겨찾기만 재생 모드 (홈의 곡 순환과 공유)
     @AppStorage("favoritesOnlyPlayback") private var favoritesOnlyPlayback = false
+    // 자동 화면 어둡게 (앱 전체에 적용 — MainTabView의 .idleDimming()이 읽는다)
+    @AppStorage("idleDimmingEnabled") private var idleDimmingEnabled = true
 
+#if DEBUG
+    @State private var showPlanetPrototype = false
+    @State private var showGalaxyMap = false
+#endif
     @State private var showFeedback = false
     @State private var showInbox = false
     // 히든 모드: 앱 버전을 7번 탭하면 개발자 인박스
@@ -36,7 +42,11 @@ struct SettingsView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: DS.Spacing.xl) {
                     soundSection()
+                    displaySection()
                     supportSection()
+#if DEBUG
+                    experimentalSection()
+#endif
                     aboutSection()
                 }
                 .padding(.horizontal, DS.Spacing.screen)
@@ -52,6 +62,14 @@ struct SettingsView: View {
         .navigationDestination(isPresented: $showInbox) {
             FeedbackInboxView()
         }
+#if DEBUG
+        .navigationDestination(isPresented: $showPlanetPrototype) {
+            PlanetPrototypeView()
+        }
+        .navigationDestination(isPresented: $showGalaxyMap) {
+            GalaxyMapView()
+        }
+#endif
     }
 
     // MARK: - Sound Section (효과음 끄기 · 즐겨찾기만 재생)
@@ -111,6 +129,32 @@ struct SettingsView: View {
         }
     }
 
+    // MARK: - Display Section (자동 화면 어둡게)
+
+    @ViewBuilder
+    private func displaySection() -> some View {
+        VStack(alignment: .leading, spacing: DS.Spacing.sm) {
+            sectionTitle(L.Settings.sectionDisplay.localized)
+
+            // 잠시 안 쓰면 화면이 서서히 어두워짐 — 자는 동안 눈부시지 않게
+            settingRow(icon: idleDimmingEnabled ? "moon.zzz.fill" : "sun.max",
+                       iconColor: idleDimmingEnabled ? DS.Colors.accent : DS.Colors.textSecondary,
+                       title: L.Settings.idleDim.localized,
+                       subtitle: L.Settings.idleDimHint.localized) {
+                Toggle("", isOn: $idleDimmingEnabled)
+                    .labelsHidden()
+                    .tint(DS.Colors.accent)
+            }
+            .accessibilityElement(children: .combine)
+            .accessibilityLabel(L.Settings.idleDim.localized)
+            .accessibilityValue(idleDimmingEnabled ? L.Common.on.localized : L.Common.off.localized)
+            .background(
+                RoundedRectangle(cornerRadius: DS.Radius.md, style: .continuous)
+                    .fill(DS.Colors.surfaceSunken)
+            )
+        }
+    }
+
     // MARK: - Support Section (피드백)
 
     @ViewBuilder
@@ -136,6 +180,47 @@ struct SettingsView: View {
             .accessibilityLabel(L.Feedback.entry.localized)
         }
     }
+
+#if DEBUG
+    // MARK: - Experimental (개발 빌드에서만 — 릴리스에는 포함되지 않는다)
+
+    @ViewBuilder
+    private func experimentalSection() -> some View {
+        VStack(alignment: .leading, spacing: DS.Spacing.sm) {
+            sectionTitle("실험 (개발 전용)")
+
+            Button { showPlanetPrototype = true } label: {
+                settingRow(icon: "globe.americas",
+                           iconColor: DS.Colors.accent,
+                           title: "태양계 프로토타입 (RealityKit)",
+                           subtitle: "수·금·지·화·목·토·천·해를 배회한다") {
+                    Image(systemName: "chevron.right")
+                        .font(.system(size: 13, weight: .semibold))
+                        .foregroundColor(DS.Colors.textSecondary)
+                }
+            }
+            .buttonStyle(.plain)
+
+            divider()
+
+            Button { showGalaxyMap = true } label: {
+                settingRow(icon: "map",
+                           iconColor: DS.Colors.accent,
+                           title: "은하 지도",
+                           subtitle: "내 위치·항로와 은하계에서의 자리") {
+                    Image(systemName: "chevron.right")
+                        .font(.system(size: 13, weight: .semibold))
+                        .foregroundColor(DS.Colors.textSecondary)
+                }
+            }
+            .buttonStyle(.plain)
+        }
+        .background(
+            RoundedRectangle(cornerRadius: DS.Radius.md, style: .continuous)
+                .fill(DS.Colors.surfaceSunken)
+        )
+    }
+#endif
 
     // MARK: - About Section (앱 버전 · 히든 모드)
 

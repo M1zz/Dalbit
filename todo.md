@@ -82,17 +82,19 @@
 - [ ] iPad 가로(landscape) 레이아웃 점검
 - [ ] App Store: iPad 스크린샷 추가 필요(Universal이므로)
 
-## Google Analytics (Firebase) 도입 - 완료
-- [x] Firebase SDK(SPM, firebase-ios-sdk 11.x) FirebaseAnalytics 의존성 추가
-- [x] AppDelegate에서 `FirebaseApp.configure()` 초기화
-- [x] AnalyticsManager.swift 래퍼 추가 (이벤트/화면/사용자속성 API)
-- [x] 핵심 이벤트 로깅: 사운드 재생/정지/저장/삭제
-- [x] 시뮬레이터 빌드 성공 확인
-- [x] 화면 조회(screen_view) 추적: `.trackScreen()` 모디파이어 + Home/CreateSound/Subscription 적용
-- [x] 타이머 이벤트: 시작(timer_start, 분)·취소(timer_cancel)
-- [x] 구독 이벤트: 페이월 노출(subscription_view)·결제(subscription_purchase) + is_premium 사용자 속성
-- [ ] (선택) Firebase 콘솔에서 Analytics 활성화 및 DebugView로 수신 확인
-- [ ] (수동) App Store Connect 개인정보 영양성분표에 "사용 데이터 → 분석" 추가
+## Firebase(Google Analytics) 전면 제거 - 완료 (2026-08-19)
+방향: 앱 기능에 불필요한 외부 SDK·개인정보 수집 제거. 계측 래퍼 구조는 남겨 재도입 비용 0.
+- [x] SPM 패키지 참조(firebase-ios-sdk) + FirebaseAnalytics 프로덕트 의존성 pbxproj에서 제거
+- [x] GoogleService-Info.plist 삭제 (+ pbxproj 리소스 참조 제거)
+- [x] AppDelegate: import FirebaseCore / FirebaseApp.configure() 제거
+- [x] AnalyticsManager: Firebase 호출 → os_log(DEBUG 전용)로 교체, 외부 전송 없음
+  - 공개 API(log/logScreen/setUserProperty/trackScreen)는 그대로 → 호출부 13곳 무수정
+- [x] Package.resolved 제거(패키지 0개) — 의존성 14개(abseil/grpc/leveldb/protobuf 등) 전부 사라짐
+- [x] 빌드 검증: Firebase 프레임워크·번들 잔재까지 Xcode가 정리 (BUILD SUCCEEDED)
+- 참고: GoogleService-Info.plist의 IS_ANALYTICS_ENABLED=false는 런타임에 읽히지 않는 레거시 키였고,
+  수집은 실제로 켜진 상태였음. 이제 수집 자체가 없음.
+- [ ] (수동) App Store Connect 개인정보 영양성분표에서 "사용 데이터 → 분석" 제거
+- [ ] (수동) docs/privacy.html의 Firebase Analytics 수집 고지 문단 삭제(한/영)
 
 ## 프로젝트 RelaxOn → Dalbit 리네임 - 완료 (2026-06-22)
 - [x] 타깃/프로젝트/스킴 이름 → Dalbit (pbxproj name·comment, INFOPLIST/엔타이틀/프리뷰 경로, Dalbit.app)
@@ -262,3 +264,107 @@
 - [ ] App Store Connect: Privacy Policy 필드에 https://m1zz.github.io/Dalbit/privacy.html 입력 (저장소 리네임으로 URL 변경됨)
 - [ ] Guideline 2.3.3: 6.5"/5.5" iPhone 스크린샷을 최신 UI로 교체 (수동)
 - [ ] Apple에 회신
+
+## 자동 화면 어둡게 + 달 부유 - 완료 (2026-08-19)
+
+### 자동 화면 어둡게 (IdleDimming.swift 신규) — 유지
+- [x] 45초 무조작 → 8초에 걸쳐 0.92까지 서서히 어두워짐. 조작하면 0.35초 페이드 인
+- [x] 터치 감지: window에 PassiveTouchRecognizer(touchesBegan에서 즉시 .failed) → 기존 SwiftUI 제스처 완전 무간섭
+- [x] 깊게 어두울 때(≥0.35) 첫 터치는 삼켜서 깨우기 전용 — 자다 만졌을 때 재생/일시정지 오작동 방지
+- [x] scenePhase 백그라운드 시 타이머 정지, 복귀 시 리셋
+- [x] MainTabView에 .idleDimming() 1줄로 앱 전체 적용
+- [x] 설정 > 화면 > "자동 화면 어둡게" 토글 (@AppStorage idleDimmingEnabled, 기본 켜짐)
+- [x] 로컬라이제이션 3키(ko/en) 추가 + 번들 컴파일 확인
+- [x] 시뮬 정량 검증: 평균 밝기 24.18 → 2.10 (dim 0.91, 설계값 0.92와 일치) → 탭 후 23.58 복귀
+- [ ] (미검증) 설정 화면의 새 토글 실물 렌더 — 시뮬 합성 드래그가 SwiftUI DragGesture를 구동 못해 진입 불가
+
+### 달 부유 (우주를 떠다니는 느낌)
+- [x] 달이 아주 느리게 배회: 가로 47초 / 세로 31초 주기의 repeatForever 왕복
+  - 주기를 서로 다르게 줘야 같은 길을 오가는 게 아니라 배회하는 궤적이 된다
+  - 폭: 가로 ±20pt, 세로 ±12pt (상수 floatRangeX / floatRangeY)
+  - repeatForever는 DispatchQueue.main.async로 다음 런루프에 건다 (같은 트랜잭션의 다른 상태를 끌어가는 SwiftUI 함정)
+- [x] 길게 누르기(즐겨찾기) 판정 기준점은 Color.clear 앵커로 분리 — 달이 떠다녀도 판정이 어긋나지 않는다
+- [x] onAppear에서 1회만 시작 (isFloating 가드)
+
+### 우주선 창(포트홀) — 만들었다가 전부 롤백
+방향 자체를 접음. 창틀 없이 달만 우주에 떠 있는 원래 화면으로 복귀.
+- [x] PortholeView.swift 삭제(포트홀·조종석 콘솔·유리 반사·타원 창틀 전부), pbxproj 참조 4줄 제거
+- [x] ListenListView의 포트홀 상태·상수·레이어·setPorthole/revealPortholeIcon·onChange 훅 제거
+- [x] CampfireView의 portholeAmount 파라미터와 달무리/표면심볼 감쇄 원복
+- [x] 프로젝트 전체 porthole/console 참조 0건 확인 + 클린 빌드 성공
+- 남긴 것: 달 중심 추적용 Color.clear 앵커(부유 때문에 오히려 필요해짐)
+
+## 개발 환경 함정 (2026-08-19)
+- [x] xcodebuild 증분 빌드가 먹통이 되어 소스 수정이 전혀 반영되지 않는 상태가 발생
+  - 증상: BUILD SUCCEEDED 인데 SwiftCompile 단계가 아예 없음. touch 해도 재컴파일 안 함.
+    새로 추가한 타입이 산출물에 없는데도 그 타입을 참조하는 코드가 "컴파일 성공"
+  - 확인법: `strings Dalbit.app/Dalbit.debug.dylib | grep <새타입명>`
+    (Xcode 16+ 는 Swift 코드가 메인 실행파일이 아니라 Dalbit.debug.dylib 에 들어간다)
+  - 해결: `xcodebuild clean` 후 재빌드
+
+## 인터랙션 버그 · 별 흐름 · RealityKit 행성 - (2026-08-19)
+
+### 달 탭이 아예 안 먹던 버그 - 수정 완료
+- [x] 원인: IdleDimming 오버레이의 모디파이어 순서.
+  `.allowsHitTesting(false)` 뒤에 `.contentShape(Rectangle())` + `.onTapGesture`를 붙여서
+  바깥쪽에 터치 영역이 다시 생겼고, 어둡지 않을 때도 전체 화면 오버레이가 모든 탭을 삼켰다.
+- [x] 수정: contentShape/제스처를 안쪽으로, `.allowsHitTesting`을 가장 바깥으로.
+- [x] 검증: 별도 시뮬(iPhone 17 Pro)에서 달 탭 → ⏸에서 ▶로 전환되는 것 확인
+
+### 별이 멀어지는 방향으로 흐르게 - 완료
+- [x] 세로 흐름 레이어와 5분 주기 방향 전환(modes/vDir/phaseY/Timer)을 전부 제거
+  - 별이 위→아래로 떨어지면 "내가 위로 올라가는" 느낌이 나서 우주를 떠가는 감각과 어긋남
+- [x] 방사 레이어 하나만 남기고 위상 부호를 반전 → 별이 가장자리에서 중심으로 모이며 작아진다(= 멀어진다)
+  - 페이드도 방향에 맞게: 가장자리에서 나타나 중심에서 사라짐
+- [ ] (선택) CosmicEventsView의 혜성·행성·우주선도 멀어지는 방향으로 바꿀지 — 아직 수평 드리프트
+
+### RealityKit 행성 프로토타입 (DEBUG 전용) - 완료
+방향: 채택 여부를 눈으로 보고 정하기 위해 홈이 아닌 별도 화면에 붙인다.
+- [x] 사실 확인: Reality Composer Pro에는 행성 에셋이 없다. 번들 내 USD 28개는 전부 에디터 UI용
+  (Speaker/Spatial-Omni/ruler_handle/error·warning/SkyDome 등). RCP는 에셋 라이브러리가 아니라 씬 편집기.
+- [x] PlanetTextureFactory: 컬러맵 + 노멀맵을 코드로 생성 (외부 에셋 0바이트)
+  - 구면 방향 벡터로 3D 값노이즈를 샘플링 → 좌우 이음매 없음
+  - 같은 높이맵에서 노멀맵을 뽑아야 빛을 받을 때 실제로 요철 그림자가 진다
+- [x] PlanetPrototypeView: RealityView(iOS 18+) + 구 메시 + PhysicallyBasedMaterial + DirectionalLight
+  - 자전은 System(PlanetSpinSystem)으로 → SwiftUI 상태를 건드리지 않아 뷰 갱신이 안 일어남
+  - 텍스처 해상도 256/512/1024/2048 전환 버튼, 자전·별배경 토글, 생성시간·메모리 표시
+- [x] 함정: 기본 환경광(IBL)이 밝아 구 전체가 고르게 밝고 명암 경계가 안 생김
+  → 거의 검은 EnvironmentResource를 만들어 `content.environment = .skybox(...)`로 덮어씀
+  - `EnvironmentResource.generate(fromEquirectangular:)`는 deprecated → `init(equirectangular:)`
+- [x] 계측(시뮬레이터): 1024×512 생성 1.28초, 텍스처 메모리 약 4.0MB, 앱 번들 증가 0바이트
+  (RealityKit은 시스템 프레임워크라 링크만 하면 됨)
+- [x] 진입: 설정 > 실험(개발 전용) > 행성 프로토타입. `#if DEBUG`라 릴리스 빌드엔 포함 안 됨
+- [ ] (미측정) 실기기 배터리·발열 — 시뮬레이터로는 알 수 없음. 채택 판단에 이게 핵심
+- [ ] (판단 필요) 홈 화면의 달을 이걸로 교체할지. 교체 시 탭/굴리기/길게누르기/표면 심볼 투영/
+      위상 그림자/위성 궤도를 전부 3D로 다시 짜야 함
+
+## 태양계 8행성 + 은하 지도 (DEBUG 전용) - 코드 완료, 화면 미검증 (2026-08-19)
+
+### 공통 궤도 모델 (SolarSystem.swift)
+- [x] 3D 씬과 지도가 **같은 함수**를 쓴다 → 지도의 "나의 위치"가 실제 보이는 풍경과 일치
+- [x] 실제 값 기반: 궤도 반지름(AU)·공전주기(년)·반지름(지구=1)을 거듭제곱으로 압축
+  - 그대로 쓰면 해왕성 30AU, 목성 반지름 11배라 한 화면에 안 들어옴. 순서와 상대감은 유지
+  - 지구 1년 = 90초. 수성은 빠르게, 해왕성은 거의 정지 — 실제 비율 그대로
+- [x] 내 우주선은 고정 궤도가 아니라 배회: 각도 300초 / 반지름 240초(2.4~11.6) / 높이 170초 주기
+  - 반지름이 늘었다 줄었다 하므로 행성들이 가까워졌다 멀어진다
+
+### 태양계 씬 (PlanetPrototypeView.swift 재작성)
+- [x] 태양(점광원 + 발광체) + 8행성 + 토성 고리
+- [x] 행성별 표면: 색 팔레트·줄무늬(가스행성)·주파수·극관을 SolarBody에서 가져와 절차 생성
+  - 가스행성은 위도 줄무늬를 노이즈로 흔들어 난류처럼, 노멀 강도는 낮춤(요철이 없어야 함)
+  - 지구/화성은 극관(snowline)
+- [x] 토성 고리: 반지름에 따라 밝기·투명도가 변하는 띠 + 카시니 간극. 알파 프리멀티플라이 처리
+- [x] 8장 텍스처를 TaskGroup으로 동시 생성
+- [x] 공전·자전·우주선 이동을 System 하나로 처리 (SwiftUI 상태 미변경 → 뷰 갱신 없음)
+
+### 은하 지도 (GalaxyMapView.swift)
+- [x] 태양계 탭: 8행성 궤도·현재 위치·이름, 내 위치(맥동 링)와 지나온 5분 항로(점선)
+- [x] 은하계 탭: 나선팔 4개(1400개 별) + 중심 팽대부, 우리 태양계 위치 표시, 아주 느린 회전
+- [x] 진입: 설정 > 실험(개발 전용) > 태양계 프로토타입 / 은하 지도
+
+### 미검증 — 다음에 반드시 확인할 것
+- [ ] **두 화면 모두 실제 렌더를 못 봄** (시뮬레이터 2대를 사용자가 사용 중이라 중단)
+      빌드는 성공하고 심볼도 dylib에 들어갔음. 실행해서 확인 필요
+- [ ] 확인 포인트: 태양 점광원 세기(250,000 / 감쇠 60)가 적절한지, 토성 고리 각도·크기,
+      우주선 시선(진행 방향 35% 지점)이 어지럽지 않은지, 512×8장 생성 시간
+- [ ] 실기기 배터리·발열 (채택 판단의 핵심)

@@ -88,7 +88,6 @@
 		8FFF99ED2A1F51F100E2474C /* AudioVariation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FFF99EC2A1F51F100E2474C /* AudioVariation.swift */; };
 		917BADACE5F74E8766182402 /* Camera.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 890D79F8D71BA19717A96F8F /* Camera.mp3 */; };
 		99AA00022EF1960000000002 /* SoundThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99AA00012EF1960000000001 /* SoundThumbnailView.swift */; };
-		9C0D31362FE8E674003F2B57 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 9C0D31352FE8E674003F2B57 /* GoogleService-Info.plist */; };
 		A81D4B61DC9FC788038A49E4 /* LocalizationKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD9C11FBB3A19C84918309F6 /* LocalizationKeys.swift */; };
 		AF157A5052C0E1B7696712E2 /* Bell.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A8D694CBC9BA73FEEE972785 /* Bell.mp3 */; };
 		AMS000022F28000000000008 /* AudioMixingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AMS000012F28000000000007 /* AudioMixingService.swift */; };
@@ -101,7 +100,6 @@
 		DSCP00022F28000000000014 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = DSCP00022F28000000000013 /* Components.swift */; };
 		DSTH00022F28000000000012 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DSTH00022F28000000000011 /* Theme.swift */; };
 		E60AC831B23D8791A00A6D47 /* RainMaker.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 39AA5589C6B322081300DF31 /* RainMaker.mp3 */; };
-		FBA0000000000000000000A3 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = FBA0000000000000000000A2 /* FirebaseAnalytics */; };
 		FBA0000000000000000000B2 /* AnalyticsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBA0000000000000000000B1 /* AnalyticsManager.swift */; };
 		ALM000022F28000000000B4 /* AlarmService.swift in Sources */ = {isa = PBXBuildFile; fileRef = ALM000012F28000000000B3 /* AlarmService.swift */; };
 		FBK000022F2A0000000000C2 /* FeedbackService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBK000012F2A0000000000C1 /* FeedbackService.swift */; };
@@ -117,6 +115,11 @@
 		SUB000022F29000000000002 /* SubscriptionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = SUB000012F29000000000001 /* SubscriptionManager.swift */; };
 		SUB000042F29000000000004 /* SubscriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SUB000032F29000000000003 /* SubscriptionView.swift */; };
 		VRB000022F28000000000004 /* VariationRangeBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = VRB000012F28000000000003 /* VariationRangeBar.swift */; };
+		IDM000022F90000000000004 /* IdleDimming.swift in Sources */ = {isa = PBXBuildFile; fileRef = IDM000012F90000000000003 /* IdleDimming.swift */; };
+		EXP000022FA0000000000002 /* PlanetTextureFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = EXP000012FA0000000000001 /* PlanetTextureFactory.swift */; };
+		EXP000022FA0000000000004 /* PlanetPrototypeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EXP000012FA0000000000003 /* PlanetPrototypeView.swift */; };
+		EXP000022FA0000000000007 /* SolarSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = EXP000012FA0000000000006 /* SolarSystem.swift */; };
+		EXP000022FA0000000000009 /* GalaxyMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EXP000012FA0000000000008 /* GalaxyMapView.swift */; };
 		WDV000022F28000000000006 /* WaterDropVisualization.swift in Sources */ = {isa = PBXBuildFile; fileRef = WDV000012F28000000000005 /* WaterDropVisualization.swift */; };
 /* End PBXBuildFile section */
 
@@ -241,7 +244,6 @@
 		8FFF99EC2A1F51F100E2474C /* AudioVariation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioVariation.swift; sourceTree = "<group>"; };
 		93ED06BCF44652CAE8CE3BEE /* CityRain.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = CityRain.mp3; sourceTree = "<group>"; };
 		99AA00012EF1960000000001 /* SoundThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundThumbnailView.swift; sourceTree = "<group>"; };
-		9C0D31352FE8E674003F2B57 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		A8D694CBC9BA73FEEE972785 /* Bell.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = Bell.mp3; sourceTree = "<group>"; };
 		A9FDD1DB550B335455F5A721 /* Keyboard.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = Keyboard.mp3; sourceTree = "<group>"; };
 		AD9C11FBB3A19C84918309F6 /* LocalizationKeys.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LocalizationKeys.swift; path = App/Resources/Localization/LocalizationKeys.swift; sourceTree = "<group>"; };
@@ -276,6 +278,11 @@
 		SUB000012F29000000000001 /* SubscriptionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionManager.swift; sourceTree = "<group>"; };
 		SUB000032F29000000000003 /* SubscriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionView.swift; sourceTree = "<group>"; };
 		VRB000012F28000000000003 /* VariationRangeBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VariationRangeBar.swift; sourceTree = "<group>"; };
+		IDM000012F90000000000003 /* IdleDimming.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdleDimming.swift; sourceTree = "<group>"; };
+		EXP000012FA0000000000001 /* PlanetTextureFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanetTextureFactory.swift; sourceTree = "<group>"; };
+		EXP000012FA0000000000003 /* PlanetPrototypeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanetPrototypeView.swift; sourceTree = "<group>"; };
+		EXP000012FA0000000000006 /* SolarSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolarSystem.swift; sourceTree = "<group>"; };
+		EXP000012FA0000000000008 /* GalaxyMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalaxyMapView.swift; sourceTree = "<group>"; };
 		WDV000012F28000000000005 /* WaterDropVisualization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterDropVisualization.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -284,7 +291,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				FBA0000000000000000000A3 /* FirebaseAnalytics in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -306,7 +312,6 @@
 		58DE61762839C13900F25769 = {
 			isa = PBXGroup;
 			children = (
-				9C0D31352FE8E674003F2B57 /* GoogleService-Info.plist */,
 				583CFF872F28E8AA00F05CD0 /* Products.storekit */,
 				4AA37CA928D370E400B0F8FF /* WatchOSLockScreenWidgetExtension.entitlements */,
 				4AA37CA828D3656800B0F8FF /* LockScreenWidgetExtensionExtension.entitlements */,
@@ -498,6 +503,7 @@
 				8F4E1B6029B9A48F0013599C /* MainTabView.swift */,
 				8F7904832A16596700BE2BAC /* Onboarding */,
 				8FCB23F02A15F80D00188024 /* Components */,
+				EXP000012FA0000000000005 /* Experimental */,
 				8F4E1B6829B9B37C0013599C /* Home */,
 				8F4E1B6929B9B3890013599C /* Listen */,
 				8F4E1B6A29B9B3900013599C /* Timer */,
@@ -537,9 +543,21 @@
 				5931DC9C2A3B1D6000FFEF17 /* SnapCircularSlider.swift */,
 				99AA00012EF1960000000001 /* SoundThumbnailView.swift */,
 				VRB000012F28000000000003 /* VariationRangeBar.swift */,
+				IDM000012F90000000000003 /* IdleDimming.swift */,
 				WDV000012F28000000000005 /* WaterDropVisualization.swift */,
 			);
 			path = Components;
+			sourceTree = "<group>";
+		};
+		EXP000012FA0000000000005 /* Experimental */ = {
+			isa = PBXGroup;
+			children = (
+				EXP000012FA0000000000001 /* PlanetTextureFactory.swift */,
+				EXP000012FA0000000000003 /* PlanetPrototypeView.swift */,
+				EXP000012FA0000000000008 /* GalaxyMapView.swift */,
+				EXP000012FA0000000000006 /* SolarSystem.swift */,
+			);
+			path = Experimental;
 			sourceTree = "<group>";
 		};
 		8FF7603129CD3036002FF43B /* Manager */ = {
@@ -699,9 +717,6 @@
 			dependencies = (
 			);
 			name = Dalbit;
-			packageProductDependencies = (
-				FBA0000000000000000000A2 /* FirebaseAnalytics */,
-			);
 			productName = LullabyRecipe;
 			productReference = 58DE617F2839C13900F25769 /* Dalbit.app */;
 			productType = "com.apple.product-type.application";
@@ -731,9 +746,6 @@
 				ko,
 			);
 			mainGroup = 58DE61762839C13900F25769;
-			packageReferences = (
-				FBA0000000000000000000A1 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
-			);
 			productRefGroup = 58DE61802839C13900F25769 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -767,7 +779,6 @@
 				5940126C2A17DD3B00221DE7 /* Training.mp3 in Resources */,
 				58DE61C22841C20A00F25769 /* Launch Screen.storyboard in Resources */,
 				594012762A17DD7900221DE7 /* Forest.mp3 in Resources */,
-				9C0D31362FE8E674003F2B57 /* GoogleService-Info.plist in Resources */,
 				58FBB9052ED88EE8004231BE /* rain_10min.mp3 in Resources */,
 				58FBB8FF2ED88620004231BE /* tv_10min.mp3 in Resources */,
 				58FBB9002ED88620004231BE /* wave_10min.mp3 in Resources */,
@@ -846,6 +857,11 @@
 				8F53BD1729B77875009AE6D1 /* SoundListView.swift in Sources */,
 				CNSV00022F28000000000002 /* CreateNewSoundView.swift in Sources */,
 				VRB000022F28000000000004 /* VariationRangeBar.swift in Sources */,
+				IDM000022F90000000000004 /* IdleDimming.swift in Sources */,
+				EXP000022FA0000000000002 /* PlanetTextureFactory.swift in Sources */,
+				EXP000022FA0000000000004 /* PlanetPrototypeView.swift in Sources */,
+				EXP000022FA0000000000007 /* SolarSystem.swift in Sources */,
+				EXP000022FA0000000000009 /* GalaxyMapView.swift in Sources */,
 				WDV000022F28000000000006 /* WaterDropVisualization.swift in Sources */,
 				8FCB23F42A15F85200188024 /* SoundPlayerBottomView.swift in Sources */,
 				8F0FC49129C1D9F500F923A5 /* OriginalSound.swift in Sources */,
@@ -1086,24 +1102,7 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftPackageReference section */
-		FBA0000000000000000000A1 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 11.0.0;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
 
-/* Begin XCSwiftPackageProductDependency section */
-		FBA0000000000000000000A2 /* FirebaseAnalytics */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = FBA0000000000000000000A1 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseAnalytics;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 58DE61772839C13900F25769 /* Project object */;
 }

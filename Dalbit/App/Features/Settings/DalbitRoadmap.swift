@@ -70,6 +70,10 @@ extension DalbitSpec {
         .init(id: "mix.timer", status: .planned,
               title: L.Roadmap.mixTimerTitle.localized,
               detail: L.Roadmap.mixTimerDetail.localized),
+        // 맥: 메뉴 막대에서 일할 때 듣는 배경음 (2026-11-29 시작)
+        .init(id: "platform.mac", status: .building,
+              title: L.Roadmap.macTitle.localized,
+              detail: L.Roadmap.macDetail.localized),
     ]}
 }
 

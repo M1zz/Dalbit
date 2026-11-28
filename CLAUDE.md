@@ -69,11 +69,21 @@ Dalbit/App/
 │   ├── Subscription/   # 결제 — SubscriptionView · SubscriptionManager
 │   ├── Onboarding/     # 첫 실행 안내(OnboardingView) · 달빛 이야기(AboutDalbitView)
 │   ├── Settings/       # 설정 · 나의 기록 · 피드백(LeeoKit 래퍼)
-│   └── Insights/       # 개발자 대시보드 — 사용 통계 · 안정성 · 수집(UsageReportingService)
+│   ├── Insights/       # 개발자 대시보드 — 사용 통계 · 안정성 · 수집(UsageReportingService)
+│   └── Mac/            # 맥 전용 — 메뉴 막대(MacMenuBarView) · 큰 창(MacMainWindow)
 │
 ├── Resources/          # Localizable.xcstrings · LocalizationKeys
 └── Assets/             # 이미지 · 오디오(mp3)
 ```
+
+### 맥 (같은 타깃 · 같은 번들 ID)
+
+`Dalbit` 타깃 하나가 아이폰 · 아이패드 · 맥을 같이 낸다(`SUPPORTED_PLATFORMS` 에 macosx). 구독이 같은 레코드로 이어진다.
+- 맥은 메뉴 막대가 주인공이다(`MenuBarExtra`). 큰 창은 소리 만들기(`SoundStudioView` 를 그대로 씀) · 정리 · 요금제용.
+- 재생 · 저장 · 구독은 아이폰과 같은 코드다. 맥에 없는 것(오디오 세션 · 햅틱 · UIColor)은 `#if os(iOS)` / `canImport(UIKit)` 로 감쌌다.
+- 아이폰 화면 파일은 맥 빌드에서 뺀다 — 빌드 설정 `EXCLUDED_SOURCE_FILE_NAMES[sdk=macosx*]` 목록.
+  **아이폰 전용 화면 파일을 새로 만들면 이 목록에 더한다.** 맥 빌드가 깨지면 먼저 이걸 본다.
+- 맥 음량은 `AudioEngineManager.masterVolume`(아이폰은 늘 1).
 
 ### 어디에 둘지 고를 때
 

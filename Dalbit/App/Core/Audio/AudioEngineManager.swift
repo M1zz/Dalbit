@@ -49,6 +49,16 @@ final class AudioEngineManager: ObservableObject {
     }
     @Published var currentBackgroundSound: BackgroundSound?
 
+    /// 전체 음량(0~1). 맥 메뉴 막대의 음량 막대가 움직인다 — 아이폰은 기기 음량 단추를 쓰므로 늘 1 이다.
+    /// 재생 시작 · 정지의 페이드는 0 과 이 값 사이를 오간다.
+    @Published var masterVolume: Float = UserDefaults.standard.object(forKey: "masterVolume") as? Float ?? 1.0 {
+        didSet {
+            UserDefaults.standard.set(masterVolume, forKey: "masterVolume")
+            // 페이드 중이면 페이드가 새 값으로 끝난다.
+            if masterFadeTimer == nil { engine.mainMixerNode.outputVolume = masterVolume }
+        }
+    }
+
     @Published private var currentPlayingSound: Playable?
     @Published var interval: Double = 1.0
 
@@ -176,12 +186,15 @@ final class AudioEngineManager: ObservableObject {
 extension AudioEngineManager {
     
     private func setupAudioSession() {
+        #if os(iOS)
         do {
             try AVAudioSession.sharedInstance().setCategory(.playback, mode: .default)
         } catch {
             Log.audio.caution("⚠️ [AudioEngineManager] 세션 카테고리 설정 실패: \(error.localizedDescription)")
         }
         activateSession()
+        #endif
+        // 맥에는 오디오 세션이 없다 — 엔진이 시스템 기본 출력 장치로 바로 낸다.
     }
 
     /// 세션 활성화는 전용 줄에서 한다.
@@ -196,11 +209,13 @@ extension AudioEngineManager {
     /// 재생(engine.start)이 활성화보다 먼저 와도 괜찮다 — 엔진이 시작될 때 세션을 스스로 켠다.
     private func activateSession(then: (() -> Void)? = nil) {
         Self.sessionQueue.async {
+            #if os(iOS)
             do {
                 try AVAudioSession.sharedInstance().setActive(true)
             } catch {
                 Log.audio.caution("⚠️ [AudioEngineManager] 세션 활성화 실패: \(error.localizedDescription)")
             }
+            #endif
             if let then { DispatchQueue.main.async(execute: then) }
         }
     }
@@ -219,12 +234,14 @@ extension AudioEngineManager {
             object: engine
         )
 
+        #if os(iOS)
         center.addObserver(
             self,
             selector: #selector(handleInterruption(_:)),
             name: AVAudioSession.interruptionNotification,
             object: AVAudioSession.sharedInstance()
         )
+        #endif
     }
 
     /// 엔진 구성 변경 처리 — 그래프를 복구하고 재생 중이던 사운드를 이어서 재생한다.
@@ -235,6 +252,7 @@ extension AudioEngineManager {
         }
     }
 
+    #if os(iOS)
     /// 오디오 인터럽션(전화·타 앱 재생 등) 처리
     @objc private func handleInterruption(_ notification: Notification) {
         guard let info = notification.userInfo,
@@ -260,6 +278,7 @@ extension AudioEngineManager {
             break
         }
     }
+    #endif
 
     /// 오디오 그래프 복구: 세션 재활성화 → 엔진 재시작 → 배경음·레이어 버퍼 재스케줄 후 재생.
     /// 엔진이 정지하면 플레이어에 예약된 버퍼가 사라지므로 반드시 다시 스케줄해야 한다.
@@ -531,7 +550,7 @@ extension AudioEngineManager {
                 masterFadeIn()
             } else {
                 // 배경음악이 없는 사운드는 효과음이 꺼지면 무음 (마스터 볼륨 복원)
-                engine.mainMixerNode.outputVolume = 1.0
+                engine.mainMixerNode.outputVolume = masterVolume
                 print("🔇 [AudioEngineManager] 효과음 꺼짐 · 배경음악 없음 → 무음")
             }
             return
@@ -593,7 +612,7 @@ extension AudioEngineManager {
 
         } catch {
             Log.audio.failure("❌ [AudioEngineManager] 재생 오류: \(error.localizedDescription)")
-            engine.mainMixerNode.outputVolume = 1.0 // 실패 시 볼륨 복원
+            engine.mainMixerNode.outputVolume = masterVolume // 실패 시 볼륨 복원
         }
     }
 
@@ -858,18 +877,17 @@ extension AudioEngineManager {
         masterFadeTimer?.invalidate()
         let steps = 30
         let stepDuration = duration / Double(steps)
-        let increment = 1.0 / Float(steps)
         engine.mainMixerNode.outputVolume = 0
         var currentStep = 0
         masterFadeTimer = Timer.scheduledTimer(withTimeInterval: stepDuration, repeats: true) { [weak self] timer in
             guard let self = self else { timer.invalidate(); return }
             currentStep += 1
             if currentStep >= steps {
-                self.engine.mainMixerNode.outputVolume = 1.0
+                self.engine.mainMixerNode.outputVolume = self.masterVolume
                 timer.invalidate()
                 self.masterFadeTimer = nil
             } else {
-                self.engine.mainMixerNode.outputVolume = increment * Float(currentStep)
+                self.engine.mainMixerNode.outputVolume = self.masterVolume * Float(currentStep) / Float(steps)
             }
         }
     }
@@ -880,7 +898,7 @@ extension AudioEngineManager {
         let startVolume = engine.mainMixerNode.outputVolume
         guard startVolume > 0 else {
             stop()
-            engine.mainMixerNode.outputVolume = 1.0
+            engine.mainMixerNode.outputVolume = masterVolume
             return
         }
         let steps = 30
@@ -895,7 +913,7 @@ extension AudioEngineManager {
                 self.masterFadeTimer = nil
                 self.stop()
                 // 다음 재생을 위해 마스터 볼륨 복원 (play()에서 다시 0으로 시작)
-                self.engine.mainMixerNode.outputVolume = 1.0
+                self.engine.mainMixerNode.outputVolume = self.masterVolume
             } else {
                 self.engine.mainMixerNode.outputVolume = startVolume - (decrement * Float(currentStep))
             }

@@ -360,7 +360,9 @@ struct SubscriptionView: View {
                             .font(DS.Font.body())
                             .foregroundColor(DS.Colors.textPrimary)
                             .autocorrectionDisabled()
+                            #if os(iOS)
                             .textInputAutocapitalization(.characters)
+                            #endif
                             .padding(.horizontal, DS.Spacing.sm)
                             .padding(.vertical, DS.Spacing.xs)
                             .background(

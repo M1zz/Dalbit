@@ -824,6 +824,8 @@ enum L {
         static let autosaveDetail = "roadmap.autosave.detail"
         static let mixTimerTitle = "roadmap.mixtimer.title"
         static let mixTimerDetail = "roadmap.mixtimer.detail"
+        static let macTitle = "roadmap.mac.title"
+        static let macDetail = "roadmap.mac.detail"
     }
 
     // MARK: - App
@@ -878,5 +880,13 @@ enum L {
         static let mailCopiedMessage = "support.mail_copied_message" // %@ = 메일 주소
         static let review = "support.review"
         static let reviewHint = "support.review_hint"
+    }
+
+    // MARK: - Mac (메뉴 막대 · 큰 창 — 원본: Features/Mac/)
+    enum Mac {
+        static let openWindow = "mac.open_window"
+        static let quit = "mac.quit"
+        static let pickSound = "mac.pick_sound"
+        static let presets = "mac.presets"
     }
 }

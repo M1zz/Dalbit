@@ -11,9 +11,11 @@ import LeeoKit
 
 @main
 struct DalbitApp: App {
+    #if os(iOS)
     @UIApplicationDelegateAdaptor var delegate: AppDelegate
-    @Environment(\.scenePhase) private var scenePhase
     @StateObject private var appState = AppState()
+    #endif
+    @Environment(\.scenePhase) private var scenePhase
     @StateObject private var viewModel = CustomSoundViewModel.shared
     @StateObject private var subscriptionManager = SubscriptionManager()
 
@@ -59,9 +61,53 @@ struct DalbitApp: App {
         // 설치 스냅샷 갱신. "사람이 앱을 열었다"는 신호는 여기 두지 않는다 —
         // 알람·백그라운드 오디오로 깨어난 경우에도 이 경로는 돌기 때문이다.
         UsageReportingService.reportProcessStart()
+
+        #if os(macOS)
+        // 맥은 메뉴 막대가 먼저 열린다 — 아이폰 홈 화면이 하던 소리 목록 준비를 여기서 한다.
+        CustomSoundViewModel.shared.loadPresetSounds()
+        CustomSoundViewModel.shared.loadSound()
+        #endif
     }
 
     var body: some Scene {
+        #if os(macOS)
+        macScenes
+        #else
+        phoneScene
+        #endif
+    }
+
+    #if os(macOS)
+    /// 맥: 메뉴 막대가 주인공이다. 일하면서 저장해 둔 소리를 골라 켜고 끄고 음량을 맞춘다.
+    /// 큰 창은 소리를 새로 만들거나 둘러볼 때 연다.
+    @SceneBuilder private var macScenes: some Scene {
+        MenuBarExtra {
+            MacMenuBarView()
+                .environmentObject(viewModel)
+                .environmentObject(subscriptionManager)
+        } label: {
+            Image(systemName: viewModel.isPlaying ? "moon.stars.fill" : "moon.stars")
+        }
+        .menuBarExtraStyle(.window)
+
+        Window(L.App.name.localized, id: MacMainWindow.id) {
+            MacMainWindow()
+                .environmentObject(viewModel)
+                .environmentObject(subscriptionManager)
+                .leeoSatisfactionCheck(DalbitSpec.self)
+                .leeoFeedbackReplyNotice(DalbitSpec.self)
+                .leeoPaywallLink { SubscriptionView().environmentObject(subscriptionManager) }
+                .leeoCelebrations(appName: Bundle.main.localizedInfoDictionary?["CFBundleDisplayName"] as? String
+                                  ?? DalbitSpec.appName)
+        }
+        .defaultSize(width: 900, height: 620)
+        .onChange(of: scenePhase) { _, phase in
+            if phase == .active { UsageReportingService.reportForegroundOpen() }
+            if phase == .active || phase == .background { Task { await DalbitSoundEntity.reindex() } }
+        }
+    }
+    #else
+    private var phoneScene: some Scene {
         WindowGroup {
             MainTabView()
                 .environmentObject(appState)
@@ -87,6 +133,7 @@ struct DalbitApp: App {
             if phase == .active || phase == .background { Task { await DalbitSoundEntity.reindex() } }
         }
     }
+    #endif
 
     #if DEBUG
     /// 계약 감사. 오류(출시 불가)는 개발 중 즉시 멈춰 세우고, 경고는 로그로 남긴다.

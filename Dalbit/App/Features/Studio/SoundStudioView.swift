@@ -90,9 +90,11 @@ struct SoundStudioView: View {
             }
         }
         .navigationTitle(L.Studio.title.localized)
+        #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
+        #endif
         .toolbar {
-            ToolbarItem(placement: .navigationBarTrailing) {
+            ToolbarItem(placement: Self.doneButtonPlacement) {
                 Button(action: { showSaveAlert = true }) {
                     // 아이콘이 있어야 세로로 서는 툴바(아이폰 듀오)에서도 사라지지 않는다
                     Label(L.Common.done.localized, systemImage: "checkmark")
@@ -114,6 +116,15 @@ struct SoundStudioView: View {
             AudioEngineManager.shared.stopBackground()
             AudioEngineManager.shared.stopMetering()
         }
+    }
+
+    /// 완료 단추 자리 — 아이폰은 막대 오른쪽, 맥은 시트의 확인 자리.
+    private static var doneButtonPlacement: ToolbarItemPlacement {
+        #if os(iOS)
+        .navigationBarTrailing
+        #else
+        .confirmationAction
+        #endif
     }
 
     /// 저장 가능 여부: 배경음만 골라도, 효과음만 골라도 저장 가능

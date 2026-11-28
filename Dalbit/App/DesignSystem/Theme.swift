@@ -8,7 +8,11 @@
 //
 
 import SwiftUI
+#if canImport(UIKit)
 import UIKit
+#else
+import AppKit
+#endif
 
 // MARK: - Design System Namespace
 
@@ -129,15 +133,12 @@ enum DS {
 extension Color {
     /// 라이트/다크 모드용 16진수 색상으로 적응형 컬러 생성
     init(light: UInt, dark: UInt) {
-        self.init(uiColor: UIColor { trait in
-            trait.userInterfaceStyle == .dark
-                ? UIColor(rgb: dark)
-                : UIColor(rgb: light)
-        })
+        self.init(light: light, dark: dark, lightHighContrast: light, darkHighContrast: dark)
     }
 
     /// 손쉬운 사용 ▸ '대비 증가'(`accessibilityContrast == .high`)일 때 쓸 진한 색까지 받는 적응형 컬러.
     init(light: UInt, dark: UInt, lightHighContrast: UInt, darkHighContrast: UInt) {
+        #if canImport(UIKit)
         self.init(uiColor: UIColor { trait in
             let high = trait.accessibilityContrast == .high
             if trait.userInterfaceStyle == .dark {
@@ -145,10 +146,30 @@ extension Color {
             }
             return UIColor(rgb: high ? lightHighContrast : light)
         })
+        #else
+        // 맥: 외관(다크·대비 증가)을 NSAppearance 가 알려 준다.
+        self.init(nsColor: NSColor(name: nil) { appearance in
+            let match = appearance.bestMatch(from: [.aqua, .darkAqua,
+                                                    .accessibilityHighContrastAqua,
+                                                    .accessibilityHighContrastDarkAqua])
+            switch match {
+            case .darkAqua: return NSColor(rgb: dark)
+            case .accessibilityHighContrastDarkAqua: return NSColor(rgb: darkHighContrast)
+            case .accessibilityHighContrastAqua: return NSColor(rgb: lightHighContrast)
+            default: return NSColor(rgb: light)
+            }
+        })
+        #endif
     }
 }
 
-extension UIColor {
+#if canImport(UIKit)
+typealias PlatformColor = UIColor
+#else
+typealias PlatformColor = NSColor
+#endif
+
+extension PlatformColor {
     convenience init(rgb: UInt) {
         self.init(
             red: CGFloat((rgb >> 16) & 0xFF) / 255.0,

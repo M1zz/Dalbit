@@ -45,7 +45,11 @@ struct MainTabView: View {
         .onAppear(perform: decideWhatsNew)
         .fullScreenCover(isPresented: Binding(get: { !didShowOnboarding },
                                               set: { if !$0 { didShowOnboarding = true } })) {
-            OnboardingView { didShowOnboarding = true }
+            OnboardingView {
+                didShowOnboarding = true
+                // 허브 품질 탭의 온보딩 줄 — 새 설치 중 안내를 지나 들어온 몫.
+                UsageReportingService.record(event: "onboarding_completed")
+            }
                 .foldConfined()
         }
         // 우주 같은 검은 테마로 고정 (디자인 시스템의 다크 색이 대비까지 맞춰 적용됨)

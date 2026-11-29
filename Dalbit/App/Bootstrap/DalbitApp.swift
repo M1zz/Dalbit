@@ -79,17 +79,10 @@ struct DalbitApp: App {
 
     #if os(macOS)
     /// 맥: 메뉴 막대가 주인공이다. 일하면서 저장해 둔 소리를 골라 켜고 끄고 음량을 맞춘다.
-    /// 큰 창은 소리를 새로 만들거나 둘러볼 때 연다.
+    /// 큰 창은 소리를 새로 만들거나 둘러볼 때 연다(앱을 켤 때도 한 번 뜬다).
     @SceneBuilder private var macScenes: some Scene {
-        MenuBarExtra {
-            MacMenuBarView()
-                .environmentObject(viewModel)
-                .environmentObject(subscriptionManager)
-        } label: {
-            Image(systemName: viewModel.isPlaying ? "moon.stars.fill" : "moon.stars")
-        }
-        .menuBarExtraStyle(.window)
-
+        // 큰 창을 맨 앞에 둔다 — 독 아이콘이 있는 앱이라, 켜거나 독을 눌렀을 때 아무것도 안 뜨면 고장 난 것처럼 보였다.
+        // 앞의 창 장면은 SwiftUI 가 켤 때 열고, 창이 없을 때 독을 누르면 다시 연다.
         Window(L.App.name.localized, id: MacMainWindow.id) {
             MacMainWindow()
                 .environmentObject(viewModel)
@@ -105,6 +98,29 @@ struct DalbitApp: App {
             if phase == .active { UsageReportingService.reportForegroundOpen() }
             if phase == .active || phase == .background { Task { await DalbitSoundEntity.reindex() } }
         }
+
+        MenuBarExtra {
+            MacMenuBarView()
+                .environmentObject(viewModel)
+                .environmentObject(subscriptionManager)
+        } label: {
+            Image(systemName: viewModel.isPlaying ? "moon.stars.fill" : "moon.stars")
+                #if DEBUG
+                .modifier(MacShotScene())
+                #endif
+        }
+        .menuBarExtraStyle(.window)
+
+        #if DEBUG
+        // 스크린샷 장면에서 메뉴 막대 판을 보통 창에 띄워 찍는다 (→ scripts/capture_mac_screenshots.sh)
+        Window(L.App.name.localized, id: MacShotScene.panelID) {
+            MacMenuBarView()
+                .environmentObject(viewModel)
+                .environmentObject(subscriptionManager)
+        }
+        .windowResizability(.contentSize)
+        #endif
+
     }
     #else
     private var phoneScene: some Scene {

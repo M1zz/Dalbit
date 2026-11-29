@@ -2,6 +2,7 @@
 """App Store 마케팅 스크린샷: 원본 캡처 + 헤드라인 → 헤드리스 Chrome (appstore-assets 스킬 방식).
 
 사용법: python3 scripts/make_marketing_screenshots.py [ko en ...]   (없으면 전부)
+        MAC=1 python3 scripts/make_marketing_screenshots.py [ko ...]   맥 2880×1800 (mac-0N-….png)
 
 원본    docs/screenshots/raw/<언어>/0N-….png         아이폰 6.9" 캡처(1320×2868)
         docs/screenshots/raw/ipad/<언어>/0N-….png    아이패드 13" 캡처(2064×2752)
@@ -253,7 +254,107 @@ def render(lang, device):
         print("rendered", target.relative_to(ROOT))
 
 
+# ── 맥 (2880×1800) ─────────────────────────────────────────────
+# 원본: scripts/capture_mac_screenshots.sh → raw/mac/<언어>/01-menu.png · 02-main.png · 03-studio.png
+# 3 장은 아이폰 그림(02-studio)의 제목을 그대로, 1 장(메뉴 막대)은 맥 글을, 2 장은 아이폰 03 제목에 맥 보조 문장을 쓴다.
+MAC = {
+    # 언어: (메뉴 막대 제목, 메뉴 막대 보조, 큰 창 보조)
+    "ko": ("일하면서 듣는 소리,<br>메뉴 막대에서", "켜고 끄고 음량까지, 창을 열 필요 없이", "목록에서 고르면 바로 재생, 스페이스 바로 켜고 꺼요"),
+    "en": ("Background sound<br>from your menu bar", "Play, pause and set the volume without a window", "Pick from the list to play, press Space to pause"),
+    "en-GB": ("Background sound<br>from your menu bar", "Play, pause and set the volume without a window", "Pick from the list to play, press Space to pause"),
+    "ja": ("作業中のBGMは<br>メニューバーから", "再生も停止も音量も、ウインドウを開かずに", "リストから選べばすぐ再生、スペースキーで一時停止"),
+    "zh-Hans": ("工作时的背景音<br>就在菜单栏", "播放、暂停、调音量，不用打开窗口", "从列表中选择即可播放，按空格键暂停"),
+    "zh-Hant": ("工作時的背景音<br>就在選單列", "播放、暫停、調音量，不必打開視窗", "從列表中選擇即可播放，按空白鍵暫停"),
+    "ru": ("Фоновый звук<br>прямо из строки меню", "Включайте, ставьте на паузу и меняйте громкость без окон", "Выберите звук в списке, пробел ставит на паузу"),
+    "es": ("Sonido de fondo<br>desde la barra de menús", "Reproduce, pausa y ajusta el volumen sin abrir ventanas", "Elige en la lista para reproducir y pulsa Espacio para pausar"),
+    "de": ("Hintergrundklang<br>aus der Menüleiste", "Abspielen, pausieren, Lautstärke – ganz ohne Fenster", "In der Liste wählen und abspielen, Leertaste pausiert"),
+    "fr": ("Un fond sonore<br>dans la barre des menus", "Lecture, pause et volume sans ouvrir de fenêtre", "Choisissez dans la liste pour lancer, Espace pour mettre en pause"),
+    "it": ("Suoni di sottofondo<br>dalla barra dei menu", "Avvia, metti in pausa e regola il volume senza finestre", "Scegli dall’elenco per ascoltare, Spazio per mettere in pausa"),
+    "pt-BR": ("Som ambiente<br>na barra de menus", "Toque, pause e ajuste o volume sem abrir janela", "Escolha na lista para tocar e pressione Espaço para pausar"),
+    "th": ("เสียงประกอบตอนทำงาน<br>เปิดจากแถบเมนู", "เล่น หยุด และปรับเสียงได้โดยไม่ต้องเปิดหน้าต่าง", "เลือกจากรายการเพื่อเล่น กดสเปซบาร์เพื่อหยุดชั่วคราว"),
+    "vi": ("Âm thanh nền khi làm việc<br>ngay trên thanh menu", "Phát, dừng và chỉnh âm lượng mà không cần mở cửa sổ", "Chọn trong danh sách để phát, nhấn phím cách để tạm dừng"),
+    "cs": ("Zvuk do pozadí<br>z řádku nabídek", "Spusťte, pozastavte a nastavte hlasitost bez otevírání okna", "Vyberte ze seznamu a hraje, mezerníkem pozastavíte"),
+    "da": ("Baggrundslyd<br>fra menulinjen", "Afspil, sæt på pause og skru på lyden uden at åbne et vindue", "Vælg på listen for at afspille, tryk på mellemrum for pause"),
+    "el": ("Ήχος υποβάθρου<br>από τη γραμμή μενού", "Αναπαραγωγή, παύση και ένταση χωρίς να ανοίξετε παράθυρο", "Επιλέξτε από τη λίστα για αναπαραγωγή, Διάστημα για παύση"),
+    "fi": ("Taustaääni suoraan<br>valikkoriviltä", "Toista, keskeytä ja säädä äänenvoimakkuutta avaamatta ikkunaa", "Valitse listasta ja kuuntele, välilyönti keskeyttää"),
+    "id": ("Suara latar kerja<br>dari bar menu", "Putar, jeda, dan atur volume tanpa membuka jendela", "Pilih dari daftar untuk memutar, tekan Spasi untuk jeda"),
+    "nb": ("Bakgrunnslyd<br>fra menylinjen", "Spill av, sett på pause og juster volumet uten å åpne et vindu", "Velg i listen for å spille av, trykk mellomrom for pause"),
+    "nl": ("Achtergrondgeluid<br>vanuit de menubalk", "Afspelen, pauzeren en volume regelen zonder venster", "Kies uit de lijst om af te spelen, spatie om te pauzeren"),
+    "pl": ("Dźwięk w tle<br>prosto z paska menu", "Odtwarzaj, wstrzymuj i ustawiaj głośność bez otwierania okna", "Wybierz z listy, by odtworzyć, spacją wstrzymasz"),
+    "sv": ("Bakgrundsljud<br>från menyraden", "Spela upp, pausa och ändra volymen utan att öppna ett fönster", "Välj i listan för att spela upp, tryck på mellanslag för paus"),
+    "tr": ("Çalışırken arka plan sesi<br>menü çubuğunda", "Pencere açmadan çal, duraklat ve sesi ayarla", "Listeden seçip çalın, duraklatmak için boşluk tuşuna basın"),
+}
+
+MAC_CSS = """
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body { width:2880px; height:1800px; overflow:hidden; }
+body { background:#121019; position:relative;
+  font-family:-apple-system, "SF Pro Display", "Apple SD Gothic Neo", sans-serif; }
+.glow { position:absolute; right:-200px; top:200px; width:1800px; height:1800px; border-radius:50%;
+  filter:blur(220px); background:rgba(140,132,240,.30); }
+.row { position:relative; display:flex; align-items:center; gap:110px; height:100%; padding:0 160px; }
+.t { flex:1; min-width:0; }
+.headline { font-size:108px; font-weight:800; color:#F3F1FB; letter-spacing:-0.03em; line-height:1.14; }
+.sub { margin-top:44px; font-size:52px; font-weight:500; color:#9C98B3; line-height:1.3; }
+:lang(ko) .headline, :lang(ko) .sub { word-break:keep-all; }
+/* 한중일 제목은 줄을 <br> 에서만 바꾼다 (낱말 가운데서 끊기지 않게) */
+:lang(ja) .headline, :lang(zh-Hans) .headline, :lang(zh-Hant) .headline { white-space:nowrap; font-size:96px; }
+:lang(ja) .headline, :lang(ja) .sub { line-break:strict; font-family:-apple-system, "Hiragino Sans", sans-serif; }
+:lang(zh-Hans) .headline, :lang(zh-Hans) .sub { line-break:strict; font-family:-apple-system, "PingFang SC", sans-serif; }
+:lang(zh-Hant) .headline, :lang(zh-Hant) .sub { line-break:strict; font-family:-apple-system, "PingFang TC", sans-serif; }
+.shot { display:block; border-radius:30px; box-shadow:0 60px 160px rgba(0,0,0,.6); border:2px solid #3a3850; }
+.win { width:1540px; flex:none; }
+/* 메뉴 막대 장면: 밤하늘 바탕화면 위 메뉴 막대와 펼친 판 */
+.menubar { position:absolute; top:0; left:0; right:0; height:72px; display:flex; justify-content:flex-end; align-items:center;
+  gap:44px; padding:0 64px; background:rgba(255,255,255,.12); color:#F3F1FB; font-size:34px; font-weight:600; z-index:2; }
+.moon { width:72px; height:56px; border-radius:14px; background:rgba(255,255,255,.22); display:flex; align-items:center; justify-content:center; }
+.moon i { width:30px; height:30px; border-radius:50%; box-shadow:-9px 4px 0 0 #F3F1FB; transform:translate(8px,-3px); }
+.menu .row { align-items:flex-start; }
+.menu .t { align-self:center; }
+.panel { width:960px; flex:none; margin-top:96px; border-color:rgba(255,255,255,.35); }
+"""
+MAC_HTML = """<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><style>{css}</style></head>
+<body class="{cls}"><div class="glow"></div>{bar}<div class="row"><div class="t"><div class="headline">{h}</div><div class="sub">{s}</div></div>
+<img class="shot {img_cls}" src="{img}"></div></body></html>"""
+MAC_BAR = '<div class="menubar"><div class="moon"><i></i></div><div>9:41</div></div>'
+
+
+def render_mac(lang):
+    src = RAW / "mac" / lang
+    out = OUT / STORE.get(lang, lang)
+    out.mkdir(parents=True, exist_ok=True)
+    WORK.mkdir(exist_ok=True)
+    phone = {f: (h, s) for f, h, s in SHOTS[lang]}
+    menu_h, menu_s, main_s = MAC[lang]
+    scenes = [("mac-01-menu.png", "01-menu.png", "menu", "panel", menu_h, menu_s),
+              ("mac-02-main.png", "02-main.png", "", "win", phone["03-library.png"][0], main_s),
+              ("mac-03-studio.png", "03-studio.png", "", "win", *phone["02-studio.png"])]
+    for fname, raw, cls, img_cls, h, s in scenes:
+        html = WORK / f"{lang}-mac-{fname}.html"
+        html.write_text(MAC_HTML.format(lang=lang, css=MAC_CSS, cls=cls, bar=MAC_BAR if cls == "menu" else "",
+                                        h=h, s=s, img_cls=img_cls, img=(src / raw).as_uri()), encoding="utf-8")
+        target = out / fname
+        for attempt in range(4):
+            target.unlink(missing_ok=True)
+            try:
+                subprocess.run([CHROME, "--headless=new", f"--screenshot={target}", "--window-size=2880,1800",
+                                "--force-device-scale-factor=1", "--hide-scrollbars", "--disable-gpu",
+                                "--no-first-run", f"--user-data-dir={WORK / f'chrome-{attempt}'}", html.as_uri()],
+                               capture_output=True, timeout=40)
+            except subprocess.TimeoutExpired:
+                pass
+            if target.exists() and target.stat().st_size > 0:
+                break
+        else:
+            sys.exit(f"렌더 실패: {target}")
+        print("rendered", target.relative_to(ROOT))
+
+
 if __name__ == "__main__":
+    if os.environ.get("MAC"):
+        for lang in sys.argv[1:] or list(MAC):
+            render_mac(lang)
+        sys.exit()
     for lang in sys.argv[1:] or list(SHOTS):
         # DEVICES=iphone 처럼 기기를 골라 그릴 수 있다(아이패드 원본을 아직 안 찍었을 때).
         for device in os.environ.get("DEVICES", ",".join(DEVICES)).split(","):

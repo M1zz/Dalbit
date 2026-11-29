@@ -68,6 +68,9 @@ struct MacMainWindow: View {
                 }
                 .frame(minWidth: 560, minHeight: 640)
         }
+        #if DEBUG
+        .onAppear { if MacShotScene.scene == "studio" { sheet = .studio } }
+        #endif
     }
 
     /// 목록에서 고르면 바로 그 소리를 튼다 — 메뉴 막대와 같은 동작.

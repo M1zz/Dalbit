@@ -178,4 +178,24 @@ extension CustomSound {
     /// 목록 그림. 효과음이 없는 배경음 소리는 카테고리가 비어 있어 달 그림을 쓴다.
     var macSymbol: String { category == .none ? "moon.stars" : category.iconName }
 }
+#if DEBUG
+/// 스토어 스크린샷 장면(`-macShot menu | main | studio`)을 앱을 켜자마자 연다. 출시 빌드에는 없다.
+/// 메뉴 막대 앱은 켤 때 창이 없어서, 늘 그려지는 메뉴 막대 아이콘에 걸어 둔다 (→ DalbitApp).
+struct MacShotScene: ViewModifier {
+    static let panelID = "shot-panel"
+    static var scene: String? { UserDefaults.standard.string(forKey: "macShot") }
+    @Environment(\.openWindow) private var openWindow
+
+    func body(content: Content) -> some View {
+        content.task {
+            switch Self.scene {
+            case "menu": openWindow(id: Self.panelID)
+            case "main", "studio": openWindow(id: MacMainWindow.id)
+            default: return
+            }
+            NSApp.activate()
+        }
+    }
+}
+#endif
 #endif

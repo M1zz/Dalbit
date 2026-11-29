@@ -3,6 +3,200 @@
 이전 버전의 상세 노트는 RELEASE_NOTES_4.0.x.md 에 있다.
 DeployBar 는 이 파일의 `## <버전>` ▸ `### 앱스토어 (...)` 절을 스토어에 올린다.
 
+## 2026.48.1
+
+### 앱스토어 (한국어, ko)
+
+이제 Mac에서도 들을 수 있어요
+메뉴 막대에서 소리를 켜고 음량을 맞춰요
+큰 창에서 소리를 고르고 새로 만들어요
+아이폰 구독이 Mac에서도 그대로 이어져요
+첫 안내와 화면이 더 간결해졌어요
+
+### App Store (영어, en)
+
+Now on Mac too
+Play and adjust sounds from the menu bar
+Pick and create sounds in a big window
+Your subscription carries over to Mac
+Simpler onboarding and cleaner screens
+
+### 앱스토어 (일본어, ja)
+
+Macでも聴けるようになりました
+メニューバーで音の再生と音量調整
+大きなウインドウで音を選んで作れます
+サブスクリプションはMacでもそのまま
+最初の案内と画面がすっきりしました
+
+### App Store (영어(영국), en-GB)
+
+Now on Mac too
+Play and adjust sounds from the menu bar
+Pick and create sounds in a big window
+Your subscription carries over to Mac
+Simpler onboarding and cleaner screens
+
+### 앱스토어 (중국어 간체, zh-Hans)
+
+现在也能在 Mac 上收听
+在菜单栏播放声音并调节音量
+在大窗口中挑选和创作声音
+订阅在 Mac 上同样有效
+首次引导和页面更简洁了
+
+### 앱스토어 (중국어 번체, zh-Hant)
+
+現在也能在 Mac 上聆聽
+在選單列播放聲音並調整音量
+在大視窗中挑選和創作聲音
+訂閱在 Mac 上同樣有效
+首次引導和畫面更簡潔了
+
+### 앱스토어 (러시아어, ru)
+
+Теперь и на Mac
+Звуки и громкость в строке меню
+Выбор и создание звуков в большом окне
+Подписка действует и на Mac
+Короче знакомство, чище экраны
+
+### 앱스토어 (스페인어, es)
+
+Ahora también en Mac
+Sonido y volumen en la barra de menús
+Elige y crea sonidos en una gran ventana
+Tu suscripción también vale en Mac
+Inicio más breve y pantallas más claras
+
+### 앱스토어 (독일어, de)
+
+Jetzt auch auf dem Mac
+Klänge und Lautstärke in der Menüleiste
+Großes Fenster zum Wählen und Erstellen
+Dein Abo gilt auch auf dem Mac
+Kürzere Einführung, klarere Bildschirme
+
+### 앱스토어 (프랑스어, fr)
+
+Désormais aussi sur Mac
+Sons et volume depuis la barre des menus
+Choisissez et créez des sons en grand
+Votre abonnement vaut aussi sur Mac
+Accueil plus court, écrans plus clairs
+
+### 앱스토어 (이탈리아어, it)
+
+Ora anche su Mac
+Suoni e volume dalla barra dei menu
+Scegli e crea suoni nella finestra grande
+Il tuo abbonamento vale anche su Mac
+Introduzione breve, schermate più pulite
+
+### 앱스토어 (포르투갈어(브라질), pt-BR)
+
+Agora também no Mac
+Sons e volume direto na barra de menus
+Escolha e crie sons em uma janela grande
+Sua assinatura também vale no Mac
+Boas-vindas curtas e telas mais limpas
+
+### 앱스토어 (태국어, th)
+
+ฟังบน Mac ได้แล้ว
+เปิดเสียงและปรับระดับเสียงจากแถบเมนู
+เลือกและสร้างเสียงในหน้าต่างใหญ่
+การสมัครสมาชิกใช้บน Mac ได้ด้วย
+คำแนะนำแรกและหน้าจอกระชับขึ้น
+
+### 앱스토어 (베트남어, vi)
+
+Giờ đã có trên Mac
+Bật âm và chỉnh âm lượng từ thanh menu
+Chọn và tạo âm thanh trong cửa sổ lớn
+Gói đăng ký dùng được cả trên Mac
+Giới thiệu ngắn gọn, màn hình gọn hơn
+
+### 앱스토어 (체코어, cs)
+
+Nově i na Macu
+Zvuky a hlasitost z řádku nabídek
+Vybírejte a tvořte zvuky ve velkém okně
+Předplatné platí i na Macu
+Kratší úvod a přehlednější obrazovky
+
+### 앱스토어 (덴마크어, da)
+
+Nu også på Mac
+Lyde og lydstyrke fra menulinjen
+Vælg og lav lyde i et stort vindue
+Dit abonnement gælder også på Mac
+Kortere introduktion og enklere skærme
+
+### 앱스토어 (그리스어, el)
+
+Τώρα και σε Mac
+Ήχοι και ένταση από τη γραμμή μενού
+Νέοι ήχοι και επιλογή σε μεγάλο παράθυρο
+Η συνδρομή σας ισχύει και στο Mac
+Συντομότερη εισαγωγή, πιο καθαρές οθόνες
+
+### 앱스토어 (핀란드어, fi)
+
+Nyt myös Macilla
+Äänet ja voimakkuus valikkoriviltä
+Valitse ja luo ääniä isossa ikkunassa
+Tilauksesi toimii myös Macilla
+Lyhyempi aloitus ja selkeämmät näkymät
+
+### 앱스토어 (인도네시아어, id)
+
+Kini ada di Mac
+Putar suara dan atur volume di bar menu
+Pilih dan buat suara di jendela besar
+Langganan Anda berlaku juga di Mac
+Panduan awal singkat, layar lebih rapi
+
+### 앱스토어 (노르웨이어, nb)
+
+Nå også på Mac
+Lyder og volum fra menylinjen
+Velg og lag lyder i et stort vindu
+Abonnementet gjelder også på Mac
+Kortere intro og ryddigere skjermer
+
+### 앱스토어 (네덜란드어, nl)
+
+Nu ook op de Mac
+Geluiden en volume vanuit de menubalk
+Kies en maak geluiden in een groot venster
+Je abonnement geldt ook op de Mac
+Kortere intro en rustigere schermen
+
+### 앱스토어 (폴란드어, pl)
+
+Teraz także na Macu
+Dźwięki i głośność z paska menu
+Wybieraj i twórz dźwięki w dużym oknie
+Subskrypcja działa też na Macu
+Krótszy wstęp i czytelniejsze ekrany
+
+### 앱스토어 (스웨덴어, sv)
+
+Nu även på Mac
+Ljud och volym från menyraden
+Välj och skapa ljud i ett stort fönster
+Ditt abonnemang gäller även på Mac
+Kortare introduktion och lugnare skärmar
+
+### 앱스토어 (튀르키예어, tr)
+
+Artık Mac'te de
+Sesleri menü çubuğundan açıp ayarlayın
+Büyük pencerede ses seçin ve oluşturun
+Aboneliğiniz Mac'te de geçerli
+Daha kısa tanıtım, daha sade ekranlar
+
 ## 4.1.3
 
 ### 앱스토어 (한국어, ko)

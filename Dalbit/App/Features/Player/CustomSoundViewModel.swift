@@ -204,6 +204,18 @@ extension CustomSoundViewModel {
         audioEngineManager.masterFadeOutAndStop(duration: 1.0)
     }
     
+    /// 다른 앱이 넘긴 일을 받는다 — `com.leeo.lullabyrecipe://handoff/play`.
+    /// 달을 한 번 누른 것과 같다: 골라 둔(없으면 마지막) 소리를 튼다. 이미 나오고 있으면 그대로 둔다(끄지 않는다).
+    /// 소리 목록이 아직 비어 있으면 막 켜지는 중이다 — 홈이 뜨면서 스스로 틀기 때문에 여기서는 손대지 않는다.
+    func handoff(_ url: URL) {
+        guard url.scheme?.lowercased() == "com.leeo.lullabyrecipe",
+              url.host == "handoff", url.path == "/play" else { return }
+        guard !isPlaying, !customSounds.isEmpty else { return }
+        let sound = selectedSound ?? lastSound
+        selectedSound = sound
+        play(with: sound)
+    }
+
     func loadSound() {
         customSounds = userDefaults.customSounds
     }

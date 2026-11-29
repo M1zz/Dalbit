@@ -56,22 +56,6 @@ struct TimerView: View {
             // 배경의 별이 그대로 비쳐서 홈의 우주와 끊기지 않는다(CrescentGlyph 주석 참고).
             CrescentGlyph(size: 116)
 
-            VStack(spacing: DS.Spacing.xs) {
-                Text(L.Timer.forGoodSleep.localized)
-                    .font(DS.Font.title())
-                    .foregroundColor(DS.Colors.textPrimary)
-                    .multilineTextAlignment(.center)
-                    .lineLimit(2)
-                    .minimumScaleFactor(0.7)
-
-                Text(L.Timer.autoStopDescription.localized)
-                    .font(DS.Font.callout())
-                    .foregroundColor(DS.Colors.textSecondary)
-                    .multilineTextAlignment(.center)
-                    .minimumScaleFactor(0.8)
-            }
-            .padding(.horizontal, DS.Spacing.xl)
-
             Spacer()
 
             // 시간 선택

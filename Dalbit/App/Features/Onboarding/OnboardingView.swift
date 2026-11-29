@@ -9,7 +9,7 @@
 //     맥락 없이 먼저 읽은 조작법은 어차피 기억에 남지 않는다.
 //     여기(왜) → 코치마크(어떻게) 순서가 이 화면이 지키는 유일한 규칙이다.
 //
-//  ⚠️ 언제든 건너뛸 수 있어야 한다. 잠들려고 앱을 연 사람에게 네 장을 강제로 넘기게 하면
+//  ⚠️ 언제든 건너뛸 수 있어야 한다. 잠들려고 앱을 연 사람에게 세 장을 강제로 넘기게 하면
 //     그 자체가 이 앱이 없애려던 "잠들기 전에 낭비하는 시간"이 된다.
 //
 
@@ -31,8 +31,7 @@ struct OnboardingView: View {
     private let pages: [Page] = [
         Page(id: 0, titleKey: L.Onboarding.Page1.title, bodyKey: L.Onboarding.Page1.body),
         Page(id: 1, titleKey: L.Onboarding.Page2.title, bodyKey: L.Onboarding.Page2.body),
-        Page(id: 2, titleKey: L.Onboarding.Page3.title, bodyKey: L.Onboarding.Page3.body),
-        Page(id: 3, titleKey: L.Onboarding.Page4.title, bodyKey: L.Onboarding.Page4.body)
+        Page(id: 2, titleKey: L.Onboarding.Page3.title, bodyKey: L.Onboarding.Page3.body)
     ]
 
     private var isLast: Bool { page == pages.count - 1 }

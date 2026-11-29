@@ -105,11 +105,9 @@ struct SoundStudioView: View {
             }
         }
         .alert(L.Alert.soundName.localized, isPresented: $showSaveAlert) {
-            TextField(L.Alert.enterName.localized, text: $soundTitle)
+            TextField(L.SaveView.defaultSoundName.localized, text: $soundTitle)
             Button(L.Common.cancel.localized, role: .cancel) { }
             Button(L.Common.save.localized) { saveSound() }
-        } message: {
-            Text(L.CreateSound.enterSoundName.localized)
         }
         .onDisappear {
             viewModel.stopSound()

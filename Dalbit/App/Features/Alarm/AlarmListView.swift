@@ -92,7 +92,7 @@ struct AlarmListView: View {
         ).post()
     }
 
-    /// 알람이 하나도 없을 때 — 시스템 빈 화면 틀(제목·설명·행동)을 그대로 따른다.
+    /// 알람이 하나도 없을 때 — 시스템 빈 화면 틀(제목·행동)을 그대로 따른다.
     @ViewBuilder
     private func emptyState() -> some View {
         ContentUnavailableView {
@@ -103,9 +103,6 @@ struct AlarmListView: View {
                 Image(systemName: "alarm")
                     .foregroundColor(DS.Colors.accent)
             }
-        } description: {
-            Text(L.Alarm.emptyDesc.localized)
-                .foregroundColor(DS.Colors.textSecondary)
         } actions: {
             Button(L.Alarm.add.localized) {
                 if embedded { onRequestAdd?() } else { isPresentingNew = true }

@@ -85,9 +85,6 @@ struct ListenListView: View {
     /// 기우는 것은 나(시점)이므로 별·천체·달이 모두 같은 각도로 돈다.
     /// 레이어마다 다르게 돌리면 내가 아니라 저마다 따로 도는 것으로 읽힌다.
     private var swayRoll: Double { Double(swayX) * 6 }
-    // 모드 전환 안내 칩(타이머/보관함): 뉴비에게만 노출 — 써봤거나 몇 번 열면 숨김
-    @AppStorage("homeAppearCount") private var homeAppearCount = 0
-    @AppStorage("didUseModeSwitch") private var didUseModeSwitch = false
     // 첫 실행 1회 제스처 안내
     @AppStorage("didShowGestureCoach") private var didShowGestureCoach = false
     /// 첫 실행 안내(MainTabView 가 덮어 띄운다)를 아직 보고 있는지.
@@ -95,10 +92,11 @@ struct ListenListView: View {
     ///    안내를 닫는 순간 이미 떠 있는 상태로 발견된다. "달이 나오고 나서 알려 준다"는
     ///    순서가 깨지면 조작 설명이 무엇에 대한 것인지 알 수 없다.
     @AppStorage("didShowOnboarding") private var didShowOnboarding = false
-    // 효과음 끄기 안내 팁 (앱 실행 초반 최대 3회)
-    private let effectsOffTip = EffectsOffTip()
-    // 달 길게 누르기 = 즐겨찾기 안내 팁 (초보자에게만 가끔, 최대 3회)
-    private let favoriteTip = FavoriteLongPressTip()
+    // 홈 상단 팁 — 한 번에 한 장만. 효과음 끄기(최대 3회)가 끝난 뒤에 달 길게 누르기(최대 3회)가 나온다.
+    @State private var homeTips = TipGroup(.ordered) {
+        EffectsOffTip()
+        FavoriteLongPressTip()
+    }
     // 달 길게 누르기(1초) 즐겨찾기 — 터치 다운 시 예약, 움직이면 취소
     @State private var longPressWork: DispatchWorkItem?
     @State private var longPressFired = false
@@ -107,7 +105,6 @@ struct ListenListView: View {
     @State private var heartBurst = false
     @State private var heartBurstToken = 0
     @State private var showCoach = false
-    @State private var countedThisSession = false
     @StateObject private var timerManager = TimerManager(viewModel: CustomSoundViewModel())
     
     // MARK: - Body
@@ -162,22 +159,24 @@ struct ListenListView: View {
                 .clipped()
             }
 
-            // 효과음 끄기 안내 팁 (홈에서만, 앱 실행 초반 최대 3회) — 상단에 표시
+            // 홈 상단 팁 (홈에서만, 코치마크가 떠 있지 않을 때) — 한 번에 한 장만
             if page == 1 && !showCoach {
                 VStack {
-                    TipView(effectsOffTip) { action in
-                        if action.id == EffectsOffTip.openLibraryActionID {
-                            goTo(0)   // 아래로 굴러 보관함 열기
+                    Group {
+                        if let tip = homeTips.currentTip as? EffectsOffTip {
+                            TipView(tip) { action in
+                                if action.id == EffectsOffTip.openLibraryActionID {
+                                    goTo(0)   // 아래로 굴러 보관함 열기
+                                }
+                            }
+                        } else if let tip = homeTips.currentTip as? FavoriteLongPressTip {
+                            // 달 길게 누르기 = 즐겨찾기 안내 (초보자에게만 가끔)
+                            TipView(tip)
                         }
                     }
                     .tipBackground(.ultraThinMaterial)
                     .padding(.horizontal, DS.Spacing.screen)
                     .padding(.top, DS.Spacing.sm)
-                    // 달 길게 누르기 = 즐겨찾기 안내 (초보자에게만 가끔)
-                    TipView(favoriteTip)
-                        .tipBackground(.ultraThinMaterial)
-                        .padding(.horizontal, DS.Spacing.screen)
-                        .padding(.top, DS.Spacing.xxs)
                     Spacer()
                 }
                 .zIndex(9)
@@ -211,11 +210,6 @@ struct ListenListView: View {
         .onAppear {
             // 홈이 떴다 — 몇 초 더 살아 있으면 이번 실행은 무사히 뜬 것(크래시 루프 가드).
             LaunchSafety.homeAppeared()
-            // 앱 실행당 1회만 카운트 (뉴비 안내 칩 노출 판단용)
-            if !countedThisSession {
-                countedThisSession = true
-                homeAppearCount += 1
-            }
             startFloating()
             viewModel.loadSound()
             viewModel.loadPresetSounds() // 첫 설치 시 기본 소리(프리셋) 제공
@@ -364,11 +358,6 @@ struct ListenListView: View {
 
     // MARK: - Vertical Pager Pages
 
-    /// 모드 전환 안내 칩 노출 여부 — 아직 한 번도 안 써봤고, 앱을 3번 미만 열었을 때만
-    private var showModeHints: Bool {
-        !didUseModeSwitch && homeAppearCount < 3
-    }
-
     /// 등장 시작 위치/회전 계산: 기기가 기울어진 방향(중력)에서, 매번 다른 높이에서 굴러오게
     private func computeEntranceStart() -> (x: CGFloat, y: CGFloat, roll: Double, rollY: Double) {
         let distance = CGFloat.random(in: 340...440)
@@ -401,18 +390,8 @@ struct ListenListView: View {
     /// page 1 — 홈(구체). 탭=재생/일시정지, 좌우=다음 소리, 위/아래=모드 전환
     @ViewBuilder
     private func homePage() -> some View {
-        let timerActive = timerManager.textTimer != nil && timerManager.remainingSeconds > 0
         VStack(spacing: 0) {
             Spacer()
-
-            // 위로 굴리면 타이머 (탭으로도 열림) — 뉴비에게만 안내
-            if showModeHints {
-                modeHint(icon: "chevron.up", title: L.A11y.timerButton.localized, active: timerActive) {
-                    goTo(2)
-                }
-                .padding(.bottom, DS.Spacing.lg)
-                .transition(.opacity)
-            }
 
             // 메인 오브
             VStack(spacing: DS.Spacing.md) {
@@ -470,15 +449,6 @@ struct ListenListView: View {
                     .accessibilityHidden(true)
             }
 
-            // 아래로 굴리면 보관함 — 뉴비에게만 안내
-            if showModeHints {
-                modeHint(icon: "chevron.down", title: L.A11y.savedSoundsButton.localized, active: false) {
-                    goTo(0)
-                }
-                .padding(.top, DS.Spacing.lg)
-                .transition(.opacity)
-            }
-
             Spacer()
         }
         .dsConstrainedWidth()
@@ -487,30 +457,6 @@ struct ListenListView: View {
         .contentShape(Rectangle())
         .gesture(orbGesture())
         .allowsHitTesting(page == 1)
-    }
-
-    /// 위/아래 굴림 안내 + 탭 단축 (작은 글래스 칩)
-    @ViewBuilder
-    private func modeHint(icon: String, title: String, active: Bool, action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            HStack(spacing: DS.Spacing.xxs) {
-                Image(systemName: icon)
-                    .font(.system(size: 12, weight: .semibold))
-                Text(title)
-                    .font(DS.Font.caption().weight(.medium))
-            }
-            .foregroundColor(active ? DS.Colors.accent : DS.Colors.textSecondary.opacity(0.7))
-            .padding(.horizontal, DS.Spacing.md)
-            .padding(.vertical, DS.Spacing.xs)
-            .background(
-                Capsule().fill(DS.Colors.surfaceSunken.opacity(0.5))
-            )
-        }
-        .buttonStyle(.plain)
-        .accessibilityLabel(title)
-        // 음성 제어: 화면에 보이는 글 그대로 불러도, 짧게 '보관함'·'타이머'로 불러도 된다.
-        .accessibilityInputLabels([Text(title), Text(icon == "chevron.down" ? L.Voice.library.localized
-                                                                        : L.Voice.timer.localized)])
     }
 
     /// page 0 — 보관함 (위에서 내려옴). 자체 커스텀 헤더(닫기+제목+추가) 사용.
@@ -692,7 +638,6 @@ struct ListenListView: View {
         let from = page
         guard p != from else { return }
         Haptics.light()
-        didUseModeSwitch = true   // 한 번 써봤으면 안내 칩은 다음부터 숨김
         // VoiceOver 가 새로 들어온 페이지의 첫 요소부터 읽게 한다.
         defer {
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
@@ -887,7 +832,7 @@ struct ListenListView: View {
     /// 달을 지그시(1초) 누름 — 즐겨찾기 토글 + 담을 때는 달 위로 하트 팝
     private func favoriteLongPress() {
         toggleFavoriteCurrent()
-        favoriteTip.invalidate(reason: .actionPerformed)   // 직접 해봤으니 팁은 그만
+        FavoriteLongPressTip().invalidate(reason: .actionPerformed)   // 직접 해봤으니 팁은 그만
         // 옴폭 눌리는 촉감 (탭과 같은 시각 피드백)
         pressOrb()
         // 담을 때만 하트 팝 (뺄 때는 라벨만)

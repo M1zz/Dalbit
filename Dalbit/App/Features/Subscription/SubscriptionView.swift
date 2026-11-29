@@ -164,34 +164,16 @@ struct SubscriptionView: View {
 
     @ViewBuilder
     private func featureComparison() -> some View {
-        VStack(spacing: DS.Spacing.md) {
-            // Free tier
-            tierCard(
-                title: L.Subscription.freeTier.localized,
-                icon: "person.fill",
-                color: DS.Colors.textSecondary,
-                features: [
-                    (L.Subscription.freeSoundsLimit.localized, true),
-                    (L.Subscription.freeCategoriesLimit.localized, true),
-                    (L.Subscription.unlimitedSounds.localized, false),
-                    (L.Subscription.allCategories.localized, false)
-                ]
-            )
-
-            // Premium tier
-            tierCard(
-                title: L.Subscription.premiumTier.localized,
-                icon: "crown.fill",
-                color: DS.Colors.accent,
-                features: [
-                    (L.Subscription.unlimitedSounds.localized, true),
-                    (L.Subscription.allCategories.localized, true),
-                    (L.Subscription.freeSoundsLimit.localized, true),
-                    (L.Subscription.freeCategoriesLimit.localized, true)
-                ],
-                highlighted: true
-            )
-        }
+        tierCard(
+            title: L.Subscription.premiumTier.localized,
+            icon: "crown.fill",
+            color: DS.Colors.accent,
+            features: [
+                (L.Subscription.unlimitedSounds.localized, true),
+                (L.Subscription.allCategories.localized, true)
+            ],
+            highlighted: true
+        )
     }
 
     @ViewBuilder

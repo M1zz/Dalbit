@@ -31,9 +31,6 @@ struct AlarmListView: View {
                     if service.alarms.isEmpty {
                         emptyState()
                     } else {
-                        SectionHeader(title: L.Alarm.myAlarms.localized,
-                                      systemIcon: "alarm",
-                                      accessory: "\(service.alarms.count)")
                         ForEach(sortedAlarms) { alarm in
                             AlarmRow(alarm: alarm,
                                      onToggle: { enabled in

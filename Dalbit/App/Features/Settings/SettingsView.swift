@@ -222,7 +222,7 @@ struct SettingsView: View {
                     settingRow(icon: "moon.stars.fill",
                                iconColor: DS.Colors.accent,
                                title: L.Recap.entry.localized,
-                               subtitle: L.Recap.entryHint.localized) {
+                               subtitle: nil) {
                         Image(systemName: "chevron.right")
                             .font(.system(size: 13, weight: .semibold))
                             .foregroundColor(DS.Colors.textSecondary)
@@ -237,7 +237,7 @@ struct SettingsView: View {
                     settingRow(icon: "envelope",
                                iconColor: DS.Colors.accent,
                                title: L.Feedback.entry.localized,
-                               subtitle: L.Feedback.entryHint.localized) {
+                               subtitle: nil) {
                         Image(systemName: "chevron.right")
                             .font(.system(size: 13, weight: .semibold))
                             .foregroundColor(DS.Colors.textSecondary)
@@ -253,7 +253,7 @@ struct SettingsView: View {
                     settingRow(icon: "sparkles",
                                iconColor: DS.Colors.accent,
                                title: L.Roadmap.entry.localized,
-                               subtitle: L.Roadmap.entryHint.localized) {
+                               subtitle: nil) {
                         Image(systemName: "chevron.right")
                             .font(.system(size: 13, weight: .semibold))
                             .foregroundColor(DS.Colors.textSecondary)

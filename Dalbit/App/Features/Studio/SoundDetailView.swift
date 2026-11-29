@@ -43,15 +43,10 @@ struct SoundDetailView: View {
 
             ScrollView {
                 VStack(spacing: DS.Spacing.md) {
-                    VStack(spacing: DS.Spacing.xs) {
-                        Text(L.Customize.shapeSound.localized)
-                            .foregroundColor(DS.Colors.textPrimary)
-                            .font(DS.Font.title())
-                            .padding(.top, DS.Spacing.xs)
-                        Text(L.Customize.pickFeel.localized)
-                            .foregroundColor(DS.Colors.textSecondary)
-                            .font(DS.Font.subhead())
-                    }
+                    Text(L.Customize.shapeSound.localized)
+                        .foregroundColor(DS.Colors.textPrimary)
+                        .font(DS.Font.title())
+                        .padding(.top, DS.Spacing.xs)
 
                     // 사운드 이미지
                     soundImageView()
@@ -266,12 +261,6 @@ struct SoundDetailView: View {
                 Text(L.Customize.soundType.localized)
                     .font(DS.Font.headline())
                     .foregroundColor(DS.Colors.textPrimary)
-
-                Spacer()
-
-                Text(viewModel.filter.displayName)
-                    .font(DS.Font.subhead().weight(.semibold))
-                    .foregroundColor(DS.Colors.accent)
             }
 
             ScrollView(.horizontal, showsIndicators: false) {

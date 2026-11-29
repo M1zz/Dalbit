@@ -110,9 +110,11 @@ struct AlarmEditView: View {
                     .accessibilityAddTraits(selectedDays.contains(day) ? .isSelected : [])
                 }
             }
-            Text(repeatSummary)
-                .font(DS.Font.caption())
-                .foregroundColor(DS.Colors.textTertiary)
+            if selectedDays.isEmpty {
+                Text(L.Alarm.summaryOnce.localized)
+                    .font(DS.Font.caption())
+                    .foregroundColor(DS.Colors.textTertiary)
+            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .dsCard()
@@ -184,16 +186,6 @@ struct AlarmEditView: View {
     /// 월요일부터 시작하는 표시 순서
     private var orderedWeekdays: [AlarmItem.Weekday] {
         [.monday, .tuesday, .wednesday, .thursday, .friday, .saturday, .sunday]
-    }
-
-    private var repeatSummary: String {
-        if selectedDays.isEmpty { return L.Alarm.summaryOnce.localized }
-        if selectedDays.count == 7 { return L.Alarm.summaryEveryday.localized }
-        let weekdays: Set<AlarmItem.Weekday> = [.monday, .tuesday, .wednesday, .thursday, .friday]
-        if selectedDays == weekdays { return L.Alarm.summaryWeekdays.localized }
-        if selectedDays == [.saturday, .sunday] { return L.Alarm.summaryWeekend.localized }
-        let days = selectedDays.sorted().map { $0.shortLabel }.joined(separator: ", ")
-        return String(format: L.Alarm.summaryFormat.localized, days)
     }
 
     private func loadInitialState() {

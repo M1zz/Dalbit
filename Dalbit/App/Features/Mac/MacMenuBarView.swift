@@ -69,14 +69,9 @@ struct MacMenuBarView: View {
             .disabled(viewModel.currentMacSound == nil)
             .accessibilityLabel(viewModel.isPlaying ? L.A11y.pause.localized : L.A11y.play.localized)
 
-            VStack(alignment: .leading, spacing: 2) {
-                Text(L.App.name.localized)
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-                Text(viewModel.currentMacSound?.title ?? L.Mac.pickSound.localized)
-                    .font(.headline)
-                    .lineLimit(1)
-            }
+            Text(viewModel.currentMacSound?.title ?? L.Mac.pickSound.localized)
+                .font(.headline)
+                .lineLimit(1)
         }
     }
 }

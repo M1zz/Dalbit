@@ -59,7 +59,6 @@ struct ListenListView: View {
     @State private var showNameLabel = false
     @State private var nameLabelText = ""
     @State private var nameToken = 0
-    @AppStorage("didShowSwipeHint") private var didShowSwipeHint = false
     // 즐겨찾기만 재생 모드 (보관함 토글과 공유)
     @AppStorage("favoritesOnlyPlayback") private var favoritesOnlyPlayback = false
     // 달 중심의 화면(global) 좌표 — 달 길게 누르기(즐겨찾기) 판정용
@@ -232,15 +231,6 @@ struct ListenListView: View {
                 viewModel.selectedSound = startup
                 viewModel.lastSound = startup
                 viewModel.play(with: startup)
-            }
-
-            // 처음 한 번: 옆으로 넘기면 소리가 바뀐다는 힌트
-            if !didShowSwipeHint {
-                DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
-                    // 화면을 미는 안내라 VoiceOver 로는 읽지 않는다(달의 동작 메뉴가 대신한다).
-                    flashLabel(L.Listen.swipeHint.localized, duration: 3.5, announce: false)
-                    didShowSwipeHint = true
-                }
             }
 
             // 잠금화면/제어센터 컨트롤 연결

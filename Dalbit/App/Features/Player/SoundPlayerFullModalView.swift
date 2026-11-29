@@ -129,10 +129,6 @@ struct SoundPlayerFullModalView: View {
                 }
 
                 if audioManager.isSpatialAudioEnabled {
-                    Text(L.Player.spatialAudioEnabled.localized)
-                        .font(DS.Font.caption())
-                        .foregroundColor(DS.Colors.textSecondary)
-
                     // 위치 조정 버튼
                     Button {
                         withAnimation {

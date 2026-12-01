@@ -28,6 +28,9 @@ struct SettingsView: View {
     @State private var showRecap = false
     @State private var showRoadmap = false
     @State private var showWhatsNew = false
+    /// 요금제(페이월) 화면 · 구매 복원 중 표시
+    @State private var showSubscription = false
+    @State private var isRestoring = false
     /// 메일 앱이 없어 mailto 를 못 열었을 때 — 주소를 복사해 두었다고 알린다.
     @State private var showMailCopied = false
     /// 다시 보기용 — 설정에서 끄면 다음 진입 때 안내가 되살아난다.
@@ -60,6 +63,8 @@ struct SettingsView: View {
 
             ScrollView {
                 VStack(alignment: .leading, spacing: DS.Spacing.xl) {
+                    // 설정 화면에서 프리미엄 묶음은 언제나 맨 위다.
+                    proSection()
                     soundSection()
                     displaySection()
                     supportSection()
@@ -73,6 +78,10 @@ struct SettingsView: View {
         }
         .navigationTitle(L.Settings.title.localized)
         .navigationBarTitleDisplayMode(.inline)
+        .navigationDestination(isPresented: $showSubscription) {
+            SubscriptionView()
+                .environmentObject(subscriptionManager)
+        }
         .navigationDestination(isPresented: $showFeedback) {
             FeedbackView()
         }
@@ -115,6 +124,51 @@ struct SettingsView: View {
         }
         .navigationDestination(isPresented: $showStability) {
             CrashReportsView()
+        }
+    }
+
+    // MARK: - Pro Section (지금 등급 · 요금제 보기 · 구매 복원)
+
+    @ViewBuilder
+    private func proSection() -> some View {
+        VStack(alignment: .leading, spacing: DS.Spacing.sm) {
+            sectionTitle(L.Subscription.title.localized)
+
+            VStack(spacing: 0) {
+                // 프리미엄이어도 요금제 화면으로 갈 수 있어야 한다(연·평생으로 옮기기, 코드 입력).
+                Button { showSubscription = true } label: {
+                    settingRow(icon: "crown.fill",
+                               iconColor: DS.Colors.warm,
+                               title: subscriptionManager.isPremium
+                                   ? L.Subscription.premiumTier.localized
+                                   : L.Subscription.upgradeBadge.localized,
+                               subtitle: nil) {
+                        chevron()
+                    }
+                }
+                .buttonStyle(.plain)
+                .accessibilityIdentifier("settings.plan")
+
+                divider()
+
+                Button {
+                    isRestoring = true
+                    Task {
+                        await subscriptionManager.restorePurchases()
+                        isRestoring = false
+                    }
+                } label: {
+                    settingRow(icon: "arrow.clockwise",
+                               iconColor: DS.Colors.accent,
+                               title: L.Subscription.restore.localized,
+                               subtitle: nil) {
+                        if isRestoring { ProgressView() }
+                    }
+                }
+                .buttonStyle(.plain)
+                .disabled(isRestoring)
+            }
+            .dsGlassPanel(radius: DS.Radius.md)
         }
     }
 

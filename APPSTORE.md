@@ -342,7 +342,7 @@ Dalbit：睡眠白噪音與自然聲
 
 ### 키워드
 
-助眠,失眠,午睡,放鬆,冥想,頌缽,環境音,自然音,療癒,ASMR,專注,讀書,鬧鐘,計時器,安眠,哄睡,催眠,營火,雷雨,海浪,鋼琴,宇宙,星空,背景音樂,瑜伽,森林,貓頭鷹,舒眠,蟲鳴
+助眠,失眠,午睡,放鬆,冥想,頌缽,環境音,自然音,療癒,ASMR,專注,讀書,鬧鐘,計時器,安眠,哄睡,催眠,營火,雷雨,海浪,鋼琴,宇宙,星空,背景音樂,瑜伽,森林,貓頭鷹,舒眠,蟲鳴,深眠
 
 ### 프로모션 텍스트
 
@@ -606,7 +606,7 @@ Mixez pluie, oiseaux et piano
 
 ### 키워드
 
-insomnie,relaxation,méditation,ambiance,ASMR,berceuse,sieste,vagues,orage,minuteur,bruit,blanc
+insomnie,relaxation,méditation,ambiance,ASMR,berceuse,sieste,vagues,orage,minuteur,bruit,blanc,zen
 
 ### 프로모션 텍스트
 

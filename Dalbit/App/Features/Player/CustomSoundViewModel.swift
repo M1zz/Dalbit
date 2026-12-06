@@ -275,6 +275,8 @@ extension CustomSoundViewModel {
 
     func remove(at index: Int) {
         var customSounds = userDefaults.customSounds
+        // 화면의 목록과 저장본이 어긋나 있으면(다른 창 · 단축어가 먼저 지움) 없는 자리를 지우다 죽는다.
+        guard customSounds.indices.contains(index) else { loadSound(); return }
         let removedSound = customSounds[index]
         // 파일도 함께 삭제
         fileManager.deleteCustomSound(title: removedSound.title)

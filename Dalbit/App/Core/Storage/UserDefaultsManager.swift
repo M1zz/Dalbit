@@ -97,6 +97,7 @@ extension UserDefaultsManager {
     
     func removeOneCustomSound(at index: Int) {
         var customSounds = self.customSounds
+        guard customSounds.indices.contains(index) else { return }
         customSounds.remove(at: index)
         self.customSounds = customSounds
     }

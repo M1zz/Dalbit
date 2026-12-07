@@ -13,6 +13,13 @@ import LeeoKit
 
 struct SettingsView: View {
 
+    /// 새 짜임에서 이 화면이 그리는 쪽. 지금 화면(스위치 꺼짐)은 늘 `.main` 하나다.
+    enum Page { case main, supportInfo }
+    var page: Page = .main
+    /// 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인. 켜면 칸 셋 + "지원과 정보" 한 줄로 선다.
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
+    @State private var showSupportInfo = false
+
     @EnvironmentObject var viewModel: CustomSoundViewModel
     @EnvironmentObject private var subscriptionManager: SubscriptionManager
     @Environment(\.dismiss) private var dismiss
@@ -61,6 +68,15 @@ struct SettingsView: View {
             // 홈(메인)과 동일한 별이 움직이는 우주 배경
             StarryBackground()
 
+            if newDesign {
+                Group {
+                    if page == .main { compactMainList() } else { supportInfoList() }
+                }
+                .listStyle(.grouped)
+                .scrollContentBackground(.hidden)
+                .tint(DS.Colors.accent)
+                .dsConstrainedWidth()
+            } else {
             ScrollView {
                 VStack(alignment: .leading, spacing: DS.Spacing.xl) {
                     // 설정 화면에서 프리미엄 묶음은 언제나 맨 위다.
@@ -75,8 +91,13 @@ struct SettingsView: View {
                 .padding(.top, DS.Spacing.md)
             }
             .dsConstrainedWidth()
+            }
         }
-        .navigationTitle(L.Settings.title.localized)
+        .navigationTitle(newDesign && page == .supportInfo
+                         ? L.Settings.supportInfo.localized : L.Settings.title.localized)
+        .navigationDestination(isPresented: $showSupportInfo) {
+            SettingsView(page: .supportInfo)
+        }
         .navigationBarTitleDisplayMode(.inline)
         .navigationDestination(isPresented: $showSubscription) {
             SubscriptionView()
@@ -125,6 +146,150 @@ struct SettingsView: View {
         .navigationDestination(isPresented: $showStability) {
             CrashReportsView()
         }
+    }
+
+    // MARK: - 새 짜임: 칸 셋 (프리미엄 / 켜고 끄는 것 / 들어가는 줄)
+
+    @ViewBuilder
+    private func compactMainList() -> some View {
+        List {
+            // 설정 화면에서 프리미엄 묶음은 언제나 맨 위다.
+            Section {
+                linkRow(subscriptionManager.isPremium
+                            ? L.Subscription.premiumTier.localized
+                            : L.Subscription.upgradeBadge.localized,
+                        identifier: "settings.plan") { showSubscription = true }
+                Button {
+                    isRestoring = true
+                    Task {
+                        await subscriptionManager.restorePurchases()
+                        isRestoring = false
+                    }
+                } label: {
+                    HStack {
+                        Text(L.Subscription.restore.localized).foregroundColor(DS.Colors.textPrimary)
+                        Spacer()
+                        if isRestoring { ProgressView() }
+                    }
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                .disabled(isRestoring)
+                .listRowBackground(Color.clear)
+            }
+
+            Section {
+                let hasFavorites = !viewModel.customSounds.filter(\.isFavorite).isEmpty
+                toggleRow(L.Library.effectsToggle.localized,
+                          hint: L.Library.effectsToggleHint.localized,
+                          isOn: Binding(
+                            get: { audioManager.effectsMuted },
+                            set: { newValue in
+                                audioManager.effectsMuted = newValue
+                                if newValue { EffectsOffTip().invalidate(reason: .actionPerformed) }
+                            }))
+                toggleRow(L.Library.favoritesOnly.localized,
+                          hint: hasFavorites ? L.Library.favoritesOnlyHint.localized
+                                             : L.Library.favoritesOnlyEmpty.localized,
+                          isOn: $favoritesOnlyPlayback)
+                    .disabled(!hasFavorites)
+                toggleRow(L.Settings.idleDim.localized,
+                          hint: L.Settings.idleDimHint.localized,
+                          isOn: $idleDimmingEnabled)
+            }
+
+            Section {
+                linkRow(L.Recap.entry.localized) { showRecap = true }
+                linkRow(L.Roadmap.entry.localized) { showRoadmap = true }
+                linkRow(L.Settings.supportInfo.localized, identifier: "settings.supportInfo") { showSupportInfo = true }
+            }
+        }
+    }
+
+    /// "지원과 정보" — 달빛 이야기 · 의견 · 업데이트 소식 · 메일 · 리뷰 · 백업 · 버전이 여기 모인다.
+    @ViewBuilder
+    private func supportInfoList() -> some View {
+        List {
+            Section {
+                linkRow(L.About.entry.localized) { showAbout = true }
+                linkRow(L.WhatsNew.entry.localized) { showWhatsNew = true }
+            }
+
+            Section {
+                linkRow(L.Feedback.entry.localized) { showFeedback = true }
+                linkRow(L.Support.mail.localized, identifier: "settings.mail", action: writeMail)
+                linkRow(L.Support.review.localized, identifier: "settings.review", action: writeReview)
+                if let tipJar = subscriptionManager.tipJar {
+                    TipJarListRow(tipJar: tipJar)
+                }
+            }
+
+            Section {
+                // 같은 사람이 만든 다른 앱
+                LeeoFamilySettingsRow<DalbitSpec>()
+                    .leeoStyle(.dalbit)
+                    .foregroundColor(DS.Colors.textPrimary)
+                    .listRowBackground(Color.clear)
+                // 백업 및 복원 (LeeoKit 금고)
+                NavigationLink { LeeoVaultView(appName: DalbitSpec.displayName) } label: {
+                    Text(LeeoVaultText.entry).foregroundColor(DS.Colors.textPrimary)
+                }
+                .listRowBackground(Color.clear)
+                // 앱 버전 — 7번 연속 누르면 개발자 도구가 아래에 드러난다
+                Button(action: versionTapped) {
+                    HStack {
+                        Text(L.Settings.version.localized).foregroundColor(DS.Colors.textPrimary)
+                        Spacer()
+                        Text(appVersion).foregroundColor(DS.Colors.textSecondary)
+                    }
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                .listRowBackground(Color.clear)
+                .accessibilityLabel("\(L.Settings.version.localized) \(appVersion)")
+            }
+
+            if developerMode {
+                Section {
+                    developerSection()
+                        .listRowBackground(Color.clear)
+                        .listRowInsets(EdgeInsets())
+                }
+            }
+        }
+    }
+
+    /// 다른 화면으로 들어가는 한 줄. 아이콘 · 설명 글 없이 이름과 화살표만.
+    @ViewBuilder
+    private func linkRow(_ title: String, identifier: String? = nil, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            HStack {
+                Text(title).foregroundColor(DS.Colors.textPrimary)
+                Spacer()
+                Image(systemName: "chevron.right")
+                    .font(.system(size: 13, weight: .semibold))
+                    .foregroundColor(DS.Colors.textTertiary)
+                    .accessibilityHidden(true)
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .listRowBackground(Color.clear)
+        .accessibilityIdentifier(identifier ?? "")
+    }
+
+    /// 켜고 끄는 한 줄. 무엇이 달라지는지는 이름 아래 작은 글로 남긴다.
+    @ViewBuilder
+    private func toggleRow(_ title: String, hint: String, isOn: Binding<Bool>) -> some View {
+        Toggle(isOn: isOn) {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title).foregroundColor(DS.Colors.textPrimary)
+                Text(hint)
+                    .font(DS.Font.caption())
+                    .foregroundColor(DS.Colors.textSecondary)
+            }
+        }
+        .listRowBackground(Color.clear)
     }
 
     // MARK: - Pro Section (지금 등급 · 요금제 보기 · 구매 복원)
@@ -641,6 +806,20 @@ private struct TipJarPanel: View {
                 .padding(.horizontal, DS.Spacing.lg)
                 .padding(.vertical, DS.Spacing.sm)
                 .dsGlassPanel(radius: DS.Radius.md)
+        }
+    }
+}
+
+/// 새 짜임 "지원과 정보" 안의 응원하기 줄. 상품이 와야 선다.
+private struct TipJarListRow: View {
+    @ObservedObject var tipJar: LeeoTipJar
+
+    var body: some View {
+        if tipJar.isAvailable {
+            LeeoTipJarLink<DalbitSpec>(tipJar: tipJar)
+                .leeoStyle(.dalbit)
+                .foregroundColor(DS.Colors.textPrimary)
+                .listRowBackground(Color.clear)
         }
     }
 }

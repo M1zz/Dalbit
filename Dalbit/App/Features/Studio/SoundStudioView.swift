@@ -8,6 +8,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 // MARK: - Studio Layer (선택된 효과음 + 개인화 값)
 
@@ -43,6 +44,15 @@ struct SoundStudioView: View {
     @State private var dragBaseInterval: Float? = nil
     @State private var previewRestartWork: DispatchWorkItem?   // 미리듣기 재시작 디바운스
 
+    // 새 짜임(믹서) — 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인을 켰을 때. 맥은 지금 화면 그대로 둔다.
+    #if os(iOS)
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
+    #else
+    private let newDesign = false
+    #endif
+    @State private var openGroup: String? = nil            // "소리 더하기"에서 열린 분류
+    @State private var backgroundFaderOpen = false         // 배경 줄 아래 "빼기"가 열렸는지
+
     // 저장
     @State private var showSaveAlert = false
     @State private var soundTitle = ""
@@ -59,6 +69,44 @@ struct SoundStudioView: View {
         ZStack {
             ScreenBackground()
 
+            if newDesign { mixerList() } else { legacyContent() }
+        }
+        .navigationTitle(L.Studio.title.localized)
+        #if os(iOS)
+        .navigationBarTitleDisplayMode(.inline)
+        #endif
+        .toolbar {
+            ToolbarItem(placement: Self.doneButtonPlacement) {
+                Button(action: { showSaveAlert = true }) {
+                    if newDesign {
+                        Text(L.Common.save.localized)
+                            .fontWeight(.semibold)
+                            .foregroundColor(canSave ? DS.Colors.accent : DS.Colors.textTertiary)
+                    } else {
+                        // 아이콘이 있어야 세로로 서는 툴바(아이폰 듀오)에서도 사라지지 않는다
+                        Label(L.Common.done.localized, systemImage: "checkmark")
+                            .font(DS.Font.headline())
+                            .foregroundColor(canSave ? DS.Colors.accent : DS.Colors.textTertiary)
+                    }
+                }
+                .disabled(!canSave)
+            }
+        }
+        .alert(L.Alert.soundName.localized, isPresented: $showSaveAlert) {
+            TextField(L.SaveView.defaultSoundName.localized, text: $soundTitle)
+            Button(L.Common.cancel.localized, role: .cancel) { }
+            Button(L.Common.save.localized) { saveSound() }
+        }
+        .onDisappear {
+            viewModel.stopSound()
+            AudioEngineManager.shared.stopBackground()
+            AudioEngineManager.shared.stopMetering()
+        }
+    }
+
+    /// 지금 화면 — 배경을 먼저 고르고 그 위에 효과음 칩을 얹는 짜임.
+    @ViewBuilder
+    private func legacyContent() -> some View {
             ScrollViewReader { proxy in
                 ScrollView(.vertical, showsIndicators: false) {
                     VStack(spacing: DS.Spacing.lg) {
@@ -88,32 +136,6 @@ struct SoundStudioView: View {
                     }
                 }
             }
-        }
-        .navigationTitle(L.Studio.title.localized)
-        #if os(iOS)
-        .navigationBarTitleDisplayMode(.inline)
-        #endif
-        .toolbar {
-            ToolbarItem(placement: Self.doneButtonPlacement) {
-                Button(action: { showSaveAlert = true }) {
-                    // 아이콘이 있어야 세로로 서는 툴바(아이폰 듀오)에서도 사라지지 않는다
-                    Label(L.Common.done.localized, systemImage: "checkmark")
-                        .font(DS.Font.headline())
-                        .foregroundColor(canSave ? DS.Colors.accent : DS.Colors.textTertiary)
-                }
-                .disabled(!canSave)
-            }
-        }
-        .alert(L.Alert.soundName.localized, isPresented: $showSaveAlert) {
-            TextField(L.SaveView.defaultSoundName.localized, text: $soundTitle)
-            Button(L.Common.cancel.localized, role: .cancel) { }
-            Button(L.Common.save.localized) { saveSound() }
-        }
-        .onDisappear {
-            viewModel.stopSound()
-            AudioEngineManager.shared.stopBackground()
-            AudioEngineManager.shared.stopMetering()
-        }
     }
 
     /// 완료 단추 자리 — 아이폰은 막대 오른쪽, 맥은 시트의 확인 자리.
@@ -403,6 +425,13 @@ struct SoundStudioView: View {
                     .foregroundColor(DS.Colors.accent)
             }
 
+            rhythmPadBody(idx)
+        }
+    }
+
+    /// 두드리는 판 자체(파형 + 안내 한 줄). 새 짜임의 겹친 소리 줄도 이 판을 그대로 쓴다.
+    @ViewBuilder
+    private func rhythmPadBody(_ idx: Int) -> some View {
             ZStack {
                 RoundedRectangle(cornerRadius: DS.Radius.md, style: .continuous)
                     .fill(DS.Colors.surface)
@@ -452,7 +481,6 @@ struct SoundStudioView: View {
                 selectedLayers[idx].variation.interval = min(8.0, max(0.2, selectedLayers[idx].variation.interval + step))
                 schedulePreviewRestart()
             }
-        }
     }
 
     /// 두드린 간격을 평균내어 해당 효과음의 재생 간격으로 반영
@@ -480,6 +508,250 @@ struct SoundStudioView: View {
         let work = DispatchWorkItem { restartPreview() }
         previewRestartWork = work
         DispatchQueue.main.asyncAfter(deadline: .now() + delay, execute: work)
+    }
+
+    // MARK: - 새 짜임: 믹서 (지금 겹친 소리 + 소리 더하기)
+
+    /// 위에는 지금 겹친 소리(한 줄 = 이름 · 음량 · 숫자), 아래에는 분류별 한 줄.
+    /// 달빛 색은 "지금 울리는 것"에만, 등불 색은 "빼기"에만 쓴다.
+    @ViewBuilder
+    private func mixerList() -> some View {
+        List {
+            if canSave {
+                Section {
+                    if let bg = selectedBackground { backgroundFader(bg) }
+                    ForEach(selectedLayers) { layerFader($0) }
+                } header: {
+                    Text(L.Studio.mixNow.localized)
+                }
+            }
+
+            Section {
+                addGroupRow(id: "background", title: L.Studio.backgroundGroup.localized,
+                            count: BackgroundSound.allCases.count)
+                if openGroup == "background" {
+                    ForEach(BackgroundSound.allCases, id: \.self) { bg in
+                        pickRow(name: bg.displayName, on: selectedBackground == bg,
+                                identifier: "studio.bg.\(bg.rawValue)") { pickBackground(bg) }
+                    }
+                }
+                ForEach(categoryOrder, id: \.self) { cat in
+                    if let filters = viewModel.filterDictionary[cat], !filters.isEmpty {
+                        addGroupRow(id: cat.rawValue, title: cat.displayName, count: filters.count)
+                        if openGroup == cat.rawValue {
+                            ForEach(filters, id: \.self) { f in
+                                pickRow(name: f.displayName,
+                                        on: selectedLayers.contains(where: { $0.filter == f }),
+                                        identifier: "studio.effect.\(f.rawValue)") { pickEffect(f, category: cat) }
+                            }
+                        }
+                    }
+                }
+            } header: {
+                Text(L.Studio.addSound.localized)
+            }
+        }
+        .listStyle(.plain)
+        .scrollContentBackground(.hidden)
+    }
+
+    /// 겹친 소리 한 줄의 윗부분: 이름과 음량 숫자. 누르면 그 아래가 열린다.
+    @ViewBuilder
+    private func faderHead(name: String, volume: Float, open: Bool, toggle: @escaping () -> Void) -> some View {
+        Button(action: toggle) {
+            HStack(spacing: DS.Spacing.xs) {
+                Text(name)
+                    .font(DS.Font.callout().weight(.semibold))
+                    .foregroundColor(DS.Colors.textPrimary)
+                    .lineLimit(1)
+                Spacer(minLength: DS.Spacing.xs)
+                Text(Double(volume).formatted(.percent.precision(.fractionLength(0))))
+                    .font(DS.Font.caption())
+                    .monospacedDigit()
+                    .foregroundColor(DS.Colors.textSecondary)
+                    .contentTransition(.numericText())
+                Image(systemName: "chevron.down")
+                    .font(.system(size: 11, weight: .semibold))
+                    .foregroundColor(DS.Colors.textTertiary)
+                    .rotationEffect(.degrees(open ? 180 : 0))
+                    .accessibilityHidden(true)
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(name)
+        .accessibilityAddTraits(.isHeader)
+    }
+
+    @ViewBuilder
+    private func removeButton(_ action: @escaping () -> Void) -> some View {
+        Button(L.Studio.remove.localized, action: action)
+            .buttonStyle(.borderless)
+            .font(DS.Font.subhead())
+            .foregroundColor(DS.Colors.warm)
+            .frame(maxWidth: .infinity, alignment: .trailing)
+    }
+
+    @ViewBuilder
+    private func backgroundFader(_ bg: BackgroundSound) -> some View {
+        VStack(alignment: .leading, spacing: DS.Spacing.xs) {
+            faderHead(name: bg.displayName, volume: backgroundVolume, open: backgroundFaderOpen) {
+                withAnimation(.easeInOut(duration: 0.2)) { backgroundFaderOpen.toggle() }
+            }
+            Slider(value: $backgroundVolume, in: 0.0...1.0) { editing in
+                if !editing { restartPreview() }
+            }
+            .tint(DS.Colors.accent)
+            .accessibilityLabel("\(bg.displayName), \(L.Customize.volume.localized)")
+            if backgroundFaderOpen {
+                removeButton { pickBackground(bg) }
+            }
+        }
+        .padding(.vertical, 4)
+        .listRowBackground(Color.clear)
+        .listRowSeparatorTint(DS.Colors.separator)
+    }
+
+    @ViewBuilder
+    private func layerFader(_ layer: StudioLayer) -> some View {
+        let open = editingFilter == layer.filter
+        VStack(alignment: .leading, spacing: DS.Spacing.xs) {
+            faderHead(name: layer.filter.displayName, volume: layer.variation.volume, open: open) {
+                withAnimation(.easeInOut(duration: 0.2)) { editingFilter = open ? nil : layer.filter }
+            }
+            Slider(value: layerBinding(layer.filter, \.volume, fallback: 0.7), in: 0.1...1.0) { editing in
+                if !editing { restartPreview() }
+            }
+            .tint(DS.Colors.accent)
+            .accessibilityLabel("\(layer.filter.displayName), \(L.Customize.volume.localized)")
+
+            if open, let idx = selectedLayers.firstIndex(where: { $0.filter == layer.filter }) {
+                faderDetailLabel(L.Studio.interval.localized,
+                                 value: String(format: "%.1f%@", layer.variation.interval, L.Customize.seconds.localized))
+                rhythmPadBody(idx)
+
+                faderDetailLabel(L.Studio.space.localized,
+                                 value: Double(layer.variation.pitch)
+                                    .formatted(.number.precision(.fractionLength(1)).sign(strategy: .always())))
+                Slider(value: layerBinding(layer.filter, \.pitch, fallback: 0), in: -5.0...5.0) { editing in
+                    if !editing { restartPreview() }
+                }
+                .tint(DS.Colors.accent)
+                .accessibilityLabel(L.Studio.space.localized)
+
+                removeButton { removeLayer(layer.filter) }
+            }
+        }
+        .padding(.vertical, 4)
+        .listRowBackground(Color.clear)
+        .listRowSeparatorTint(DS.Colors.separator)
+    }
+
+    @ViewBuilder
+    private func faderDetailLabel(_ title: String, value: String) -> some View {
+        HStack {
+            Text(title)
+            Spacer()
+            Text(value).monospacedDigit()
+        }
+        .font(DS.Font.caption())
+        .foregroundColor(DS.Colors.textSecondary)
+        .padding(.top, DS.Spacing.xxs)
+    }
+
+    /// 줄이 사라지는 순간에도 안전한 바인딩 — 자리(index)가 아니라 소리(filter)로 찾는다.
+    private func layerBinding(_ filter: AudioFilter, _ keyPath: WritableKeyPath<AudioVariation, Float>,
+                              fallback: Float) -> Binding<Float> {
+        Binding(get: { selectedLayers.first(where: { $0.filter == filter })?.variation[keyPath: keyPath] ?? fallback },
+                set: { value in
+                    if let i = selectedLayers.firstIndex(where: { $0.filter == filter }) {
+                        selectedLayers[i].variation[keyPath: keyPath] = value
+                    }
+                })
+    }
+
+    /// "소리 더하기"의 분류 한 줄. 누르면 그 분류의 소리가 아래에 열린다(한 번에 하나).
+    @ViewBuilder
+    private func addGroupRow(id: String, title: String, count: Int) -> some View {
+        let open = openGroup == id
+        Button {
+            withAnimation(.easeInOut(duration: 0.2)) { openGroup = open ? nil : id }
+        } label: {
+            HStack(spacing: DS.Spacing.xs) {
+                Text(title)
+                    .font(DS.Font.callout())
+                    .foregroundColor(DS.Colors.textPrimary)
+                Spacer(minLength: DS.Spacing.xs)
+                Text("\(count)")
+                    .font(DS.Font.caption())
+                    .monospacedDigit()
+                    .foregroundColor(DS.Colors.textSecondary)
+                Image(systemName: "chevron.right")
+                    .font(.system(size: 11, weight: .semibold))
+                    .foregroundColor(DS.Colors.textTertiary)
+                    .rotationEffect(.degrees(open ? 90 : 0))
+                    .accessibilityHidden(true)
+            }
+            .padding(.vertical, 4)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .listRowBackground(Color.clear)
+        .listRowSeparatorTint(DS.Colors.separator)
+        .accessibilityLabel(title)
+        .accessibilityValue("\(count)")
+        .accessibilityIdentifier("studio.group.\(id)")
+    }
+
+    /// 열린 분류 안의 소리 한 줄. 겹쳐 둔 소리는 달빛 색과 체크로 보인다. 다시 누르면 빠진다.
+    @ViewBuilder
+    private func pickRow(name: String, on: Bool, identifier: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            HStack(spacing: DS.Spacing.xs) {
+                Text(name)
+                    .font(DS.Font.subhead())
+                    .foregroundColor(on ? DS.Colors.accent : DS.Colors.textSecondary)
+                    .lineLimit(1)
+                Spacer(minLength: DS.Spacing.xs)
+                if on {
+                    Image(systemName: "checkmark")
+                        .font(.system(size: 12, weight: .bold))
+                        .foregroundColor(DS.Colors.accent)
+                        .accessibilityHidden(true)
+                }
+            }
+            .padding(.leading, DS.Spacing.lg)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .listRowBackground(Color.clear)
+        .listRowSeparatorTint(DS.Colors.separator)
+        .accessibilityLabel(name)
+        .accessibilityAddTraits(on ? [.isButton, .isSelected] : .isButton)
+        .accessibilityIdentifier(identifier)
+    }
+
+    /// 배경은 하나만. 같은 배경을 다시 누르면 빠진다.
+    private func pickBackground(_ bg: BackgroundSound) {
+        withAnimation(.easeInOut(duration: 0.2)) {
+            selectedBackground = (selectedBackground == bg) ? nil : bg
+            backgroundChosen = true
+            backgroundFaderOpen = false
+        }
+        restartPreview()
+    }
+
+    /// 안 겹쳤으면 더하고, 겹쳐 있으면 뺀다.
+    private func pickEffect(_ filter: AudioFilter, category: SoundCategory) {
+        if selectedLayers.contains(where: { $0.filter == filter }) {
+            withAnimation(.easeInOut(duration: 0.2)) { removeLayer(filter) }
+        } else {
+            withAnimation(.easeInOut(duration: 0.2)) {
+                selectedLayers.append(StudioLayer(filter: filter, category: category,
+                                                  variation: AudioVariation(volume: 0.7, interval: 1.0)))
+            }
+            restartPreview()
+        }
     }
 
     // MARK: - Actions

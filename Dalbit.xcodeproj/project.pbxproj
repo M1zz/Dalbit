@@ -156,6 +156,7 @@
 		SPL110965346300B /* CosmicBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = SPL110965346300F /* CosmicBackground.swift */; };
 		SPL149102626800B /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = SPL149102626800F /* Haptics.swift */; };
 		SPL237534525200B /* SavedSoundsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SPL237534525200F /* SavedSoundsListView.swift */; };
+		TRK237534525200B /* TrackLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = TRK237534525200F /* TrackLibraryView.swift */; };
 		SPL359627028900B /* GestureCoachmark.swift in Sources */ = {isa = PBXBuildFile; fileRef = SPL359627028900F /* GestureCoachmark.swift */; };
 		SPL530412011000B /* MoonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SPL530412011000F /* MoonView.swift */; };
 		SPL791298438500B /* NowPlayingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = SPL791298438500F /* NowPlayingManager.swift */; };
@@ -375,6 +376,7 @@
 		SPL110965346300F /* CosmicBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmicBackground.swift; sourceTree = "<group>"; };
 		SPL149102626800F /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
 		SPL237534525200F /* SavedSoundsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedSoundsListView.swift; sourceTree = "<group>"; };
+		TRK237534525200F /* TrackLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackLibraryView.swift; sourceTree = "<group>"; };
 		SPL359627028900F /* GestureCoachmark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureCoachmark.swift; sourceTree = "<group>"; };
 		SPL530412011000F /* MoonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoonView.swift; sourceTree = "<group>"; };
 		SPL791298438500F /* NowPlayingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingManager.swift; sourceTree = "<group>"; };
@@ -839,6 +841,7 @@
 				SPL530412011000F /* MoonView.swift */,
 				SPL791298438500F /* NowPlayingManager.swift */,
 				SPL237534525200F /* SavedSoundsListView.swift */,
+				TRK237534525200F /* TrackLibraryView.swift */,
 				8F5A0EBE2A15FBDD0061F42C /* SoundPlayerFullModalView.swift */,
 				99AA00012EF1960000000001 /* SoundThumbnailView.swift */,
 				BA47F0AC6836518D071B83FD /* SoundIntents.swift */,
@@ -1145,6 +1148,7 @@
 				MN3000022FB000000000C /* Moon3DView.swift in Sources */,
 				SPL530412011000B /* MoonView.swift in Sources */,
 				SPL237534525200B /* SavedSoundsListView.swift in Sources */,
+				TRK237534525200B /* TrackLibraryView.swift in Sources */,
 				SPL359627028900B /* GestureCoachmark.swift in Sources */,
 				CC04E26328BDA3F800509C60 /* AppDelegate.swift in Sources */,
 				8FCB23EF2A15F73500188024 /* String+Extension.swift in Sources */,
@@ -1445,6 +1449,7 @@
 					"SoundPlayerFullModalView.swift",
 					"SoundThumbnailView.swift",
 					"SavedSoundsListView.swift",
+					"TrackLibraryView.swift",
 					"ListenTips.swift",
 					"NowPlayingManager.swift",
 					"SettingsView.swift",
@@ -1527,6 +1532,7 @@
 					"SoundPlayerFullModalView.swift",
 					"SoundThumbnailView.swift",
 					"SavedSoundsListView.swift",
+					"TrackLibraryView.swift",
 					"ListenTips.swift",
 					"NowPlayingManager.swift",
 					"SettingsView.swift",

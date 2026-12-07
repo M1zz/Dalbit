@@ -506,6 +506,11 @@ enum L {
         static let interval = "studio.interval"
         static let intervalHint = "studio.interval_hint"
         static let space = "studio.space"
+        // 새 짜임(믹서)
+        static let mixNow = "studio.mix_now"
+        static let addSound = "studio.add_sound"
+        static let remove = "studio.remove"
+        static let backgroundGroup = "studio.background_group"
     }
 
     // MARK: - Alarm (알람 시계)
@@ -555,6 +560,7 @@ enum L {
         static let sectionSupport = "settings.section_support"
         static let sectionAbout = "settings.section_about"
         static let version = "settings.version"
+        static let supportInfo = "settings.support_info"
     }
 
     // MARK: - Feedback (사용자 의견 보내기)

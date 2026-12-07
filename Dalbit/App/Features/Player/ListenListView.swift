@@ -10,6 +10,7 @@ import UIKit
 import MediaPlayer
 import CoreMotion
 import TipKit
+import LeeoKit
 
 struct ListenListView: View {
 
@@ -105,6 +106,8 @@ struct ListenListView: View {
     @State private var heartBurstToken = 0
     @State private var showCoach = false
     @StateObject private var timerManager = TimerManager(viewModel: CustomSoundViewModel())
+    /// 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인. 켜면 보관함 · 만들기 · 설정이 새 짜임으로 선다(달 화면은 그대로).
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
     
     // MARK: - Body
     var body: some View {
@@ -452,8 +455,14 @@ struct ListenListView: View {
     /// page 0 — 보관함 (위에서 내려옴). 자체 커스텀 헤더(닫기+제목+추가) 사용.
     @ViewBuilder
     private func libraryPage() -> some View {
-        SavedSoundsListView(onClose: { goTo(1) })
-            .allowsHitTesting(page == 0)
+        Group {
+            if newDesign {
+                TrackLibraryView(onClose: { goTo(1) })
+            } else {
+                SavedSoundsListView(onClose: { goTo(1) })
+            }
+        }
+        .allowsHitTesting(page == 0)
     }
 
     /// page 2 — 타이머/알람 (아래에서 올라옴). 세그먼트로 [수면타이머 | 알람] 구분.

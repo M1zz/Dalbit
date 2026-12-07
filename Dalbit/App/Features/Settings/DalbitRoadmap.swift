@@ -16,7 +16,17 @@ import SwiftUI
 import LeeoKit
 
 extension DalbitSpec {
-    static var roadmap: [LeeoRoadmapItem] {[
+    static var roadmap: [LeeoRoadmapItem] {
+        // 보관함 · 만들기 · 설정의 새 짜임. 스위치를 켠 사람만 먼저 본다(기본은 꺼짐).
+        // 맥 화면은 바꾸지 않았으므로 맥에는 스위치를 내지 않는다.
+        #if os(iOS)
+        [.newDesign()] + plannedItems
+        #else
+        plannedItems
+        #endif
+    }
+
+    private static var plannedItems: [LeeoRoadmapItem] {[
         // MARK: 다음에 만들어요
         .init(id: "a11y.voiceover", status: .building,
               title: L.Roadmap.voiceoverTitle.localized,

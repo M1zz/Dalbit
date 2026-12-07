@@ -105,7 +105,7 @@ struct ListenListView: View {
     @State private var heartBurst = false
     @State private var heartBurstToken = 0
     @State private var showCoach = false
-    @StateObject private var timerManager = TimerManager(viewModel: CustomSoundViewModel())
+    @StateObject private var timerManager = TimerManager.shared
     /// 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인. 켜면 보관함 · 만들기 · 설정이 새 짜임으로 선다(달 화면은 그대로).
     @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
     

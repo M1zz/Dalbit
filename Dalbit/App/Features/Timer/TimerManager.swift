@@ -13,7 +13,10 @@ import OSLog
  Timer의 시간을 감지하는 객체
  */
 class TimerManager: ObservableObject {
-    
+
+    /// 홈 화면과 Siri 가 같은 수면 타이머를 쓴다 (→ SoundIntents.swift)
+    @MainActor static let shared = TimerManager(viewModel: CustomSoundViewModel.shared)
+
     var viewModel: CustomSoundViewModel?
     var timerDidFinish: (() -> Void)?
 
@@ -62,6 +65,16 @@ class TimerManager: ObservableObject {
             }
         }
     }
+    /// 분으로 수면 타이머를 건다 — 타이머 화면의 [시작] 과 같다. 흐르던 타이머가 있으면 새 시간으로 바꾼다.
+    func start(minutes: Int) {
+        textTimer?.invalidate()
+        progressTimer?.invalidate()
+        progress = 1.0
+        selectedTimeIndexHours = minutes / 60
+        selectedTimeIndexMinutes = minutes % 60
+        startTimer(timerManager: self)
+    }
+
     /// 타이머가 끝까지 흘렀다 — 소리를 멈추고, 화면을 못 보는 사람에게도 끝났다고 말한다.
     /// 글자 타이머와 진행바 타이머가 거의 같은 순간에 끝나므로 이미 끝낸 뒤면 아무것도 하지 않는다.
     private var didFinishCurrentRun = false

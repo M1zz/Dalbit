@@ -125,3 +125,32 @@ final class ReleaseContractTests: XCTestCase {
         XCTAssertTrue(alarm.timeText.contains("7"), alarm.timeText)
     }
 }
+
+// MARK: - Siri
+
+/// Siri 가 이름으로 부르는 소리 · 수면 타이머 분
+final class SiriSoundTests: XCTestCase {
+
+    /// Siri 가 고를 수 있는 기본 소리는 모두 실제로 틀 수 있는 소리로 바뀐다 (아니면 "그 소리를 찾지 못했어요")
+    func testEveryPresetEntityIsPlayable() {
+        let presets = DalbitSoundEntity.all().filter { $0.id.hasPrefix("preset:") }
+        XCTAssertEqual(presets.count, PresetSound.allPresets.count)
+        for entity in presets {
+            XCTAssertNotNil(entity.sound(), entity.id)
+            XCTAssertFalse(entity.title.isEmpty, entity.id)
+        }
+    }
+
+    /// Siri 로 건 분은 타이머 화면의 시 · 분 칸에 그대로 들어간다 (90분 = 1시간 30분)
+    @MainActor
+    func testTimerMinutesSplitIntoHoursAndMinutes() {
+        let timer = TimerManager(viewModel: CustomSoundViewModel())
+        timer.start(minutes: 90)
+        defer { timer.textTimer?.invalidate() }
+        XCTAssertEqual(timer.selectedTimeIndexHours, 1)
+        XCTAssertEqual(timer.selectedTimeIndexMinutes, 30)
+        XCTAssertEqual(timer.remainingSeconds, 90 * 60)
+        XCTAssertTrue(DalbitPlayback.minutes.contains(720))
+        XCTAssertFalse(DalbitPlayback.minutes.contains(0))
+    }
+}

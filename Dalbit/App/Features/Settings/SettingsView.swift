@@ -235,6 +235,11 @@ struct SettingsView: View {
                     Text(LeeoVaultText.entry).foregroundColor(DS.Colors.textPrimary)
                 }
                 .listRowBackground(Color.clear)
+                // Siri와 단축어 (LeeoKit)
+                NavigationLink { LeeoShortcutsView(appName: DalbitSpec.displayName) } label: {
+                    Text(LeeoShortcutsText.entry).foregroundColor(DS.Colors.textPrimary)
+                }
+                .listRowBackground(Color.clear)
                 // 앱 버전 — 7번 연속 누르면 개발자 도구가 아래에 드러난다
                 Button(action: versionTapped) {
                     HStack {
@@ -596,6 +601,20 @@ struct SettingsView: View {
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel(LeeoVaultText.entry)
+
+                divider()
+
+                // Siri와 단축어 — 말로 틀고 · 끄고 · 타이머를 거는 문장을 보여 준다 (LeeoKit)
+                NavigationLink { LeeoShortcutsView(appName: DalbitSpec.displayName) } label: {
+                    settingRow(icon: "mic",
+                               iconColor: DS.Colors.accent,
+                               title: LeeoShortcutsText.entry,
+                               subtitle: nil) {
+                        chevron()
+                    }
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(LeeoShortcutsText.entry)
 
                 divider()
 

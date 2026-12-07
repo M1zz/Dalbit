@@ -200,8 +200,8 @@ struct SoundThumbnailView: View {
         switch category {
         case .WaterDrop: return .blue
         case .SingingBowl: return .purple
-        case .Bird: return .green
-        case .Rain: return .cyan
+        case .Bird: return DS.Colors.success
+        case .Rain: return DS.Colors.mist
         case .Ambient: return .indigo
         case .ASMR: return .pink
         case .none: return .gray

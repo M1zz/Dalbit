@@ -54,12 +54,13 @@ enum DS {
         /// 은은하게 눌린 표면 (입력창, 칩 비선택 등)
         static let surfaceSunken = Color(light: 0xEDEBF6, dark: 0x201D30)
 
-        /// 포인트 컬러 (부드러운 라벤더/페리윙클)
-        static let accent = Color(light: 0x6F6AD6, dark: 0xA8A4F2)
+        /// 포인트 컬러 '달빛' — 부드러운 라벤더/페리윙클.
+        /// 에셋(Moonlight)이 라이트·다크·대비 증가 네 모양을 가진다. 배경·표면 위 글자 4.5:1, 대비 증가 7:1 이상.
+        static let accent = Color("Moonlight")
         /// 포인트의 옅은 배경
         static let accentSoft = Color(light: 0xECEAFB, dark: 0x2B2742)
-        /// 보조 포인트 (따뜻한 살구)
-        static let warm = Color(light: 0xE9A77C, dark: 0xE9A77C)
+        /// 보조 포인트 '등불' — 따뜻한 살구빛(프리미엄 왕관 · 즐겨찾기). 에셋 Lamplight.
+        static let warm = Color("Lamplight")
 
         /// **채워진 면 위에 흰 글씨를 올릴 때 쓰는 진한 포인트.**
         ///
@@ -67,8 +68,9 @@ enum DS {
         ///    라벤더라 흰 글씨와의 명도 대비가 2.2:1 밖에 안 나온다(WCAG AA 4.5:1 미달).
         ///    큰 파스텔 덩어리가 우주 배경 위에 얹히면 값싸 보이기도 한다.
         ///    아래 두 색은 흰 글씨 기준 4.8:1 이상을 확보한다.
-        static let accentFillTop = Color(light: 0x7B75E4, dark: 0x6A5FE0)
-        static let accentFillBottom = Color(light: 0x5B55C7, dark: 0x5B4FD0)
+        ///    대비 증가에서는 7:1 이상이 되도록 더 짙어진다(에셋 MoonFillTop · MoonFillBottom).
+        static let accentFillTop = Color("MoonFillTop")
+        static let accentFillBottom = Color("MoonFillBottom")
 
         /// 채워진 포인트 면. 위→아래로 살짝 어두워져 평평한 판때기로 보이지 않게 한다.
         static var accentFill: LinearGradient {
@@ -100,8 +102,12 @@ enum DS {
                                      lightHighContrast: 0xA9A6BD, darkHighContrast: 0x6E6987)
 
         /// 상태색
-        static let success = Color(light: 0x4FAE84, dark: 0x6FD3A6)
-        static let danger = Color(light: 0xE0685F, dark: 0xF08A82)
+        /// '새잎' — 잘 됐어요 · 새소리 · 명상. 에셋 Leaf.
+        static let success = Color("Leaf")
+        /// '불씨' — 지우기 · 오류. 에셋 Ember.
+        static let danger = Color("Ember")
+        /// '새벽안개' — 빗소리 카테고리. 에셋 Mist.
+        static let mist = Color("Mist")
     }
 
     // MARK: Shadow

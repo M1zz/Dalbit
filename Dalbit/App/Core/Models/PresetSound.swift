@@ -160,9 +160,9 @@ enum PresetCategory: String, CaseIterable, Codable {
 
     var color: Color {
         switch self {
-        case .sleep: return Color(.PrimaryPurple)
-        case .focus: return .orange
-        case .meditation: return .green
+        case .sleep: return DS.Colors.accent
+        case .focus: return DS.Colors.warm
+        case .meditation: return DS.Colors.success
         case .nature: return .brown
         case .rain: return .blue
         }

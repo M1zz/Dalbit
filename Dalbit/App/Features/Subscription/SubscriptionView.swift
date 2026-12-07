@@ -378,7 +378,7 @@ struct SubscriptionView: View {
                         case .invalid:
                             Text(L.Subscription.promoInvalid.localized)
                                 .font(DS.Font.caption())
-                                .foregroundColor(.red)
+                                .foregroundColor(DS.Colors.danger)
                         }
                     }
                 }

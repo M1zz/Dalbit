@@ -396,9 +396,9 @@ extension SoundCategory {
         case .SingingBowl:
             return .purple
         case .Bird:
-            return .green
+            return DS.Colors.success
         case .Rain:
-            return .cyan
+            return DS.Colors.mist
         case .Ambient:
             return .indigo
         case .ASMR:

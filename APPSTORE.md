@@ -8,11 +8,11 @@
 
 ### 부제
 
-빗소리를 겹쳐 만드는 나만의 잠
+빗소리, 새소리 섞어 꿀잠 자요
 
 ### 키워드
 
-장작소리,잠오는소리,새소리,파도소리,앰비언트,싱잉볼,수면유도,화이트노이즈,수면음악,수면타이머,낮잠,로파이,숲소리,물방울소리,우주소리,정글소리,잔잔한피아노,동굴소리,부엉이,뻐꾸기
+장작소리,잠오는소리,파도소리,앰비언트,싱잉볼,수면유도,화이트노이즈,수면음악,수면타이머,낮잠,로파이,숲소리,물방울소리,우주소리,정글소리,잔잔한피아노,동굴소리,부엉이,뻐꾸기
 
 ### 프로모션 텍스트
 
@@ -20,7 +20,8 @@
 
 ### 설명
 
-잠들 때 틀어 둘 소리를 찾느라 한 시간을 보낸 적 있나요? 달빛은 그 시간을 없애려고 만든 앱입니다.
+빗소리, 백색소음, 새소리를 겹쳐 나만의 수면 소리를 만들고, 서서히 꺼지는 타이머와 함께 잠드는 앱입니다.
+잠들 때 틀어 둘 소리를 찾느라 한 시간을 보낸 적 있나요? 달빛은 그 시간을 없애려고 만들었습니다.
 빗소리 위에 물방울, 그 위에 피아노. 마음에 드는 소리를 겹쳐 한 번 저장해 두면, 다음 날 밤부터는 달을 한 번 누르면 됩니다.
 
 달 하나로 다 합니다
@@ -74,7 +75,7 @@ Dalbit: Sleep Sounds & Noise
 
 ### 부제
 
-Layer rain, birds and piano
+Mix rain sounds, fall asleep
 
 ### 키워드
 
@@ -86,6 +87,7 @@ Long winter nights deserve better than hunting for a sleep sound. Layer the soun
 
 ### 설명
 
+Dalbit layers rain, white noise and birdsong into your own sleep sound, then fades it out on a timer while you drift off.
 Ever lost an hour looking for something to fall asleep to? Dalbit exists to take that search away.
 Water drops over rain, piano over that. Layer the sounds you like, save the mix once, and from the next night on it is one tap on the moon.
 
@@ -206,7 +208,7 @@ Dalbit: Sleep Sounds & Noise
 
 ### 부제
 
-Layer rain, birds and piano
+Mix rain sounds, fall asleep
 
 ### 키워드
 
@@ -218,6 +220,7 @@ Long winter nights deserve better than hunting for a sleep sound. Layer the soun
 
 ### 설명
 
+Dalbit layers rain, white noise and birdsong into your own sleep sound, then fades it out on a timer while you drift off.
 Ever lost an hour looking for something to fall asleep to? Dalbit exists to take that search away.
 Water drops over rain, piano over that. Layer the sounds you like, save the mix once, and from the next night on it is one tap on the moon.
 

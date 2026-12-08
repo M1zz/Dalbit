@@ -3,6 +3,176 @@
 이전 버전의 상세 노트는 RELEASE_NOTES_4.0.x.md 에 있다.
 DeployBar 는 이 파일의 `## <버전>` ▸ `### 앱스토어 (...)` 절을 스토어에 올린다.
 
+## 2026.50.1
+
+### 앱스토어 (한국어, ko)
+
+Siri에게 빗소리 30분 틀어 달라고 말해요
+앱을 열지 않아도 소리와 타이머가 시작돼요
+색을 다듬어 글자가 더 또렷하게 보여요
+저장한 소리를 지울 때 멈추던 문제를 고쳤어요
+
+### App Store (English, en)
+
+Ask Siri to play rain for 30 minutes
+Starts playing without opening the app
+Refined colors make text easier to read
+Fixed a crash when deleting saved sounds
+
+### App Store (Japanese, ja)
+
+Siriに頼んで雨音を30分だけ流せます
+アプリを開かなくても再生が始まります
+色を見直して文字が読みやすくなりました
+保存した音を削除すると止まる問題を修正
+
+### App Store (en-GB)
+
+Ask Siri to play rain for 30 minutes
+Starts playing without opening the app
+Refined colours make text easier to read
+Fixed a crash when deleting saved sounds
+
+### App Store (Chinese Simplified, zh-Hans)
+
+让 Siri 播放 30 分钟雨声
+无需打开 App 就能开始播放
+优化了配色，文字更清晰易读
+修复了删除已存声音时闪退的问题
+
+### App Store (Chinese Traditional, zh-Hant)
+
+請 Siri 播放 30 分鐘雨聲
+不必打開 App 就能開始播放
+調整了配色，文字更清楚易讀
+修正了刪除已儲存聲音時閃退的問題
+
+### App Store (Russian, ru)
+
+Siri включит шум дождя на 30 минут
+Звук запускается без открытия приложения
+Новые цвета, текст читается легче
+Исправлен сбой при удалении звуков
+
+### App Store (Spanish, es)
+
+Pide a Siri 30 minutos de lluvia
+Empieza a sonar sin abrir la app
+Colores retocados para leer mejor
+Corregido un fallo al borrar sonidos
+
+### App Store (German, de)
+
+Bitte Siri um 30 Minuten Regen
+Startet, ohne die App zu öffnen
+Neue Farben machen Text besser lesbar
+Absturz beim Löschen von Klängen behoben
+
+### App Store (French, fr)
+
+Demandez à Siri 30 minutes de pluie
+La lecture démarre sans ouvrir l’app
+Couleurs retouchées, texte plus lisible
+Plantage corrigé en supprimant un son
+
+### App Store (Italian, it)
+
+Chiedi a Siri 30 minuti di pioggia
+La riproduzione parte senza aprire l’app
+Nuovi colori, testo più leggibile
+Risolto un arresto eliminando un suono
+
+### App Store (Portuguese Brazil, pt-BR)
+
+Peça à Siri 30 minutos de chuva
+O som começa sem abrir o app
+Cores ajustadas para ler melhor o texto
+Corrigida uma falha ao apagar sons
+
+### App Store (Thai, th)
+
+บอก Siri ให้เปิดเสียงฝน 30 นาที
+เริ่มเล่นได้โดยไม่ต้องเปิดแอป
+ปรับสีใหม่ให้อ่านตัวอักษรง่ายขึ้น
+แก้ปัญหาแอปค้างตอนลบเสียงที่บันทึกไว้
+
+### App Store (Vietnamese, vi)
+
+Bảo Siri phát tiếng mưa trong 30 phút
+Phát ngay mà không cần mở ứng dụng
+Chỉnh lại màu để chữ dễ đọc hơn
+Sửa lỗi treo khi xóa âm thanh đã lưu
+
+### App Store (Czech, cs)
+
+Požádejte Siri o 30 minut deště
+Přehrávání začne i bez otevření aplikace
+Upravené barvy pro čitelnější text
+Opraven pád při mazání uložených zvuků
+
+### App Store (Danish, da)
+
+Bed Siri om 30 minutters regn
+Lyden starter uden at åbne appen
+Nye farver gør teksten lettere at læse
+Rettede et nedbrud ved sletning af lyde
+
+### App Store (Greek, el)
+
+Ζητήστε από το Siri 30 λεπτά βροχής
+Ξεκινά χωρίς να ανοίξετε την εφαρμογή
+Νέα χρώματα για πιο ευανάγνωστο κείμενο
+Διορθώθηκε σφάλμα στη διαγραφή ήχων
+
+### App Store (Finnish, fi)
+
+Pyydä Siriltä 30 minuuttia sadetta
+Toisto alkaa avaamatta appia
+Uudet värit tekevät tekstistä selkeämpää
+Korjattu kaatuminen ääniä poistettaessa
+
+### App Store (Indonesian, id)
+
+Minta Siri memutar suara hujan 30 menit
+Mulai diputar tanpa membuka app
+Warna diperbarui agar teks mudah dibaca
+Memperbaiki masalah saat menghapus suara
+
+### App Store (Norwegian, nb)
+
+Be Siri om 30 minutter med regn
+Lyden starter uten å åpne appen
+Nye farger gjør teksten lettere å lese
+Rettet en krasj ved sletting av lyder
+
+### App Store (Dutch, nl)
+
+Vraag Siri om 30 minuten regen
+Het geluid start zonder de app te openen
+Nieuwe kleuren, beter leesbare tekst
+Crash bij wissen van geluiden verholpen
+
+### App Store (Polish, pl)
+
+Poproś Siri o 30 minut deszczu
+Dźwięk rusza bez otwierania aplikacji
+Poprawione kolory, czytelniejszy tekst
+Naprawiono błąd przy usuwaniu dźwięków
+
+### App Store (Swedish, sv)
+
+Be Siri om 30 minuters regn
+Ljudet startar utan att du öppnar appen
+Nya färger gör texten lättare att läsa
+Åtgärdade en krasch när ljud raderas
+
+### App Store (Turkish, tr)
+
+Siri’den 30 dakika yağmur sesi isteyin
+Uygulamayı açmadan çalmaya başlar
+Yenilenen renklerle metin daha okunaklı
+Kayıtlı ses silinirken çökme giderildi
+
 ## 2026.48.1
 
 ### 앱스토어 (한국어, ko)

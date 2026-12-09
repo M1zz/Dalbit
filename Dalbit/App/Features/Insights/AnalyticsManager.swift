@@ -22,7 +22,6 @@ enum AnalyticsEvent {
     case timerCancel
     case subscriptionView
     case subscriptionPurchase(productId: String)
-    case promoRedeem
 
     var name: String {
         switch self {
@@ -35,7 +34,6 @@ enum AnalyticsEvent {
         case .timerCancel: return "timer_cancel"
         case .subscriptionView: return "subscription_view"
         case .subscriptionPurchase: return "subscription_purchase"
-        case .promoRedeem: return "promo_redeem"
         }
     }
 
@@ -50,7 +48,7 @@ enum AnalyticsEvent {
         case .soundSave: return UsageReportingService.mixCreateEvent
         case .timerStart: return UsageReportingService.timerStartEvent
         case .subscriptionView: return UsageReportingService.paywallViewEvent
-        case .subscriptionPurchase, .promoRedeem: return UsageReportingService.paywallPurchaseEvent
+        case .subscriptionPurchase: return UsageReportingService.paywallPurchaseEvent
         // 해제는 올리지 않는다 — "다시 듣고 싶은 소리를 찾았다"는 신호가 있는 건 켠 쪽뿐이다.
         case let .favoriteToggle(isOn): return isOn ? UsageReportingService.favoriteAddEvent : nil
         case .soundPlay, .soundStop, .soundDelete, .timerCancel: return nil
@@ -69,7 +67,7 @@ enum AnalyticsEvent {
             return ["product_id": productId]
         case let .favoriteToggle(isOn):
             return ["is_on": isOn]
-        case .soundStop, .soundDelete, .timerCancel, .subscriptionView, .promoRedeem:
+        case .soundStop, .soundDelete, .timerCancel, .subscriptionView:
             return nil
         }
     }

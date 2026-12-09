@@ -177,7 +177,16 @@
 - [x] AnalyticsManager: promo_redeem 이벤트 추가
 - [x] 로컬라이제이션 5키 (ko/en) string catalog 추가
 - [x] 시뮬레이터 빌드 검증 (BUILD SUCCEEDED)
-- 참고: 코드 변경은 SubscriptionManager.promoCode 상수 한 곳
+- ~~참고: 코드 변경은 SubscriptionManager.promoCode 상수 한 곳~~ → 아래로 없어짐
+
+### 거절 3.1.1 → 자체 코드 입력칸 없앰 (2026-12-09)
+> iOS v2026.50.1 이 2026-12-09 지침 3.1.1 로 거절: "the app uses access code to unlock or enable paid digital content". 원인은 위 `DALBIT-MOON` 입력칸. 클립키보드 5.1.16 과 같은 거절이라 같은 답을 썼다 — **프리미엄을 여는 것은 App Store 뿐.**
+- [x] 페이월의 "무료 사용 코드가 있나요?" 입력칸 · 적용 단추 · `redeemPromoCode` · `promoCode` 상수 · `promo_redeem` 이벤트 삭제
+- [x] 그 자리에 새로 넣은 것은 없다(사용자 결정: 그냥 없앤다). 전부터 있던 "App Store 오퍼 코드 사용" 단추(애플의 코드 사용 시트 `offerCodeRedemption`)는 손대지 않았다
+- [x] 이미 코드를 쓴 사람: 저장된 만료일(`promoExpiryDate`)까지는 그대로 프리미엄 — `SubscriptionManager.hasActiveLegacyPromo` 가 **읽기만** 한다. 마지막 만료일(2027-01 초)이 지나면 그 절을 지워도 된다
+- [x] 번역 키 `subscription.promo_*` 5개 삭제(24개 언어), 시험 3개 추가(입력칸 글 없음 · 코드 문자열로 안 열림 · 예전 만료일 존중)
+- [x] 릴리즈노트 2026.50.1 은 그대로(코드 이야기는 쓰지 않는다)
+- ⚠️ 앱이 코드를 받아 권한을 여는 칸을 다시 만들지 말 것. 나눠 줄 코드는 App Store Connect 의 오퍼 코드로 만든다
 
 ## GitHub 저장소 RelaxOn → Dalbit 리네임 반영 - 완료 (2026-07-14)
 - [x] README 리브랜딩: 제목 달빛(Dalbit), App Store 링크 새 앱명, 스크린샷/지원/개인정보 링크 새 URL

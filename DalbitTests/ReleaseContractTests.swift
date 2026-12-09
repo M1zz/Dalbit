@@ -63,6 +63,45 @@ final class ReleaseContractTests: XCTestCase {
         }
     }
 
+    // MARK: - 프리미엄을 여는 것은 App Store 뿐 (지침 3.1.1)
+
+    /// 앱이 받는 코드 입력칸은 없다 — 그 칸의 글이 카탈로그에 남아 있으면 칸도 되살아난 것이다.
+    func testNoInAppCodeFieldStringsRemain() {
+        let bundle = Bundle(for: CustomSoundViewModel.self)
+        let removed = ["subscription.promo_title", "subscription.promo_placeholder", "subscription.promo_apply",
+                       "subscription.promo_success", "subscription.promo_invalid"]
+        let languages = bundle.localizations.filter { $0 != "Base" }
+        XCTAssertGreaterThanOrEqual(languages.count, 24)
+        for lang in languages {
+            guard let path = bundle.path(forResource: lang, ofType: "lproj"),
+                  let lproj = Bundle(path: path) else { continue }
+            for key in removed {
+                XCTAssertEqual(lproj.localizedString(forKey: key, value: "⛔️", table: nil), "⛔️",
+                               "\(lang): 자체 코드 입력칸의 글 \(key) 가 남아 있다")
+            }
+        }
+    }
+
+    /// 예전 고정 코드를 어디에 적어 두어도 프리미엄은 열리지 않는다 — 읽는 것은 날짜뿐이다.
+    func testOldCodeStringNeverOpensPremium() throws {
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: #function))
+        defer { defaults.removePersistentDomain(forName: #function) }
+        XCTAssertFalse(SubscriptionManager.hasActiveLegacyPromo(defaults: defaults))
+        defaults.set("DALBIT-MOON", forKey: SubscriptionManager.legacyPromoExpiryKey)
+        XCTAssertFalse(SubscriptionManager.hasActiveLegacyPromo(defaults: defaults))
+    }
+
+    /// 이미 코드를 쓴 사람은 저장된 만료일까지 그대로 프리미엄이고, 그날이 지나면 끝난다.
+    func testLegacyPromoExpiryIsHonoredUntilItPasses() throws {
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: #function))
+        defer { defaults.removePersistentDomain(forName: #function) }
+        let now = Date(timeIntervalSince1970: 1_800_000_000)
+        defaults.set(now.addingTimeInterval(86_400), forKey: SubscriptionManager.legacyPromoExpiryKey)
+        XCTAssertTrue(SubscriptionManager.hasActiveLegacyPromo(defaults: defaults, now: now))
+        XCTAssertFalse(SubscriptionManager.hasActiveLegacyPromo(defaults: defaults,
+                                                                now: now.addingTimeInterval(2 * 86_400)))
+    }
+
     // MARK: - 무료 문턱 (내가 만든 소리 3개)
 
     func testFreeUserCanCreateUpToThreeSounds() {

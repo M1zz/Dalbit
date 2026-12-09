@@ -6,7 +6,7 @@
 //
 //  StoreKit 2 엔진(상품 로드·구매·복원·권한 추적·트랜잭션 리스너·오프라인 캐시)은
 //  이제 LeeoKit 의 LeeoStore 가 공용으로 담당한다. 이 파일은 그 위에 이 앱 고유의
-//  로직(무료 카테고리/사운드 개수 게이트, 무료 사용 코드(promo), 애널리틱스)만 얹은
+//  로직(무료 카테고리/사운드 개수 게이트, 애널리틱스)만 얹은
 //  얇은 파사드로, 기존 호출부·SubscriptionView 는 그대로 동작한다.
 //
 
@@ -28,9 +28,8 @@ class SubscriptionManager: ObservableObject {
     nonisolated static let productIDs = [productId, yearlyProductId, lifetimeProductId]
     /// 무료로 만들 수 있는 내 소리 개수 — 원본은 계약(`DalbitSpec.gatePolicy`).
     static let freeMaxCustomSounds = DalbitSpec.gatePolicy.freeLimits[DalbitSpec.GateKey.customSound] ?? 3
-    /// 무료 사용 코드 (고정) — 리딤하면 1개월간 프리미엄
-    static let promoCode = "DALBIT-MOON"
-    private static let promoExpiryKey = "promoExpiryDate"
+    /// 예전 '무료 사용 코드' 가 남긴 만료일 키. **읽기만 한다** — 아래 "예전 무료 사용 코드" 절 참고.
+    nonisolated static let legacyPromoExpiryKey = "promoExpiryDate"
     // 무료로 개방된 사운드 카테고리 (6개 중 5개 — ASMR만 프리미엄)
     static let freeCategories: Set<SoundCategory> = [.WaterDrop, .SingingBowl, .Bird, .Rain, .Ambient]
 
@@ -64,14 +63,14 @@ class SubscriptionManager: ObservableObject {
 
     /// 사용 통계가 읽는 프리미엄 상태 캐시 키.
     ///
-    /// ⚠️ 이 값은 **접근 권한**이다(구독 ∪ 무료 코드). 결제 지표로 쓰면 안 된다 —
+    /// ⚠️ 이 값은 **접근 권한**이다(구독 ∪ 예전 무료 코드의 남은 기간). 결제 지표로 쓰면 안 된다 —
     ///    아래 `didPayCacheKey` 가 결제만 담는다.
     nonisolated static let isPremiumCacheKey = "dalbit.flag.isPro"
 
     /// 실제로 돈을 낸 상태(구독 권한)만 담는 캐시 키.
     nonisolated static let didPayCacheKey = "dalbit.flag.isPaid"
 
-    /// 무료 사용 코드로 열린 상태만 담는 캐시 키.
+    /// 예전 무료 사용 코드의 남은 기간으로 열린 상태만 담는 캐시 키.
     nonisolated static let compedCacheKey = "dalbit.flag.isComped"
 
     /// **인트로 무료 기간**으로 열린 상태만 담는 캐시 키.
@@ -90,7 +89,7 @@ class SubscriptionManager: ObservableObject {
     func cachePremiumFlag() {
         let defaults = UserDefaults.standard
         defaults.set(isPremium, forKey: Self.isPremiumCacheKey)
-        defaults.set(hasActivePromo, forKey: Self.compedCacheKey)
+        defaults.set(hasActiveLegacyPromo, forKey: Self.compedCacheKey)
 
         // 결제와 체험은 **함께** 정해야 한다 — 아래 `currentlyInIntroOffer` 머리말 참고.
         // 거래를 훑어야 알 수 있어 비동기다. 앞의 두 줄을 막지 않는다: 스냅샷은 12시간에
@@ -131,8 +130,8 @@ class SubscriptionManager: ObservableObject {
 
     // MARK: - 공개 상태 (기존 API 유지)
 
-    /// 프리미엄 여부 = 실제 구독 권한(또는 DEBUG 언락) 이거나 유효한 무료 사용 코드 보유.
-    var isPremium: Bool { store.hasPro || hasActivePromo }
+    /// 프리미엄 여부 = App Store 권한(또는 DEBUG 언락) 이거나, 예전 무료 사용 코드의 기간이 아직 남았거나.
+    var isPremium: Bool { store.hasPro || hasActiveLegacyPromo }
 
     /// 팁(응원) 엔진. 프리미엄과 상관없다. 상품 로드·결제 갱신은 LeeoStore 가 맡는다.
     var tipJar: LeeoTipJar? { store.tipJar }
@@ -169,7 +168,7 @@ class SubscriptionManager: ObservableObject {
 
     func restorePurchases() async {
         await store.restore()
-        // isPremium 은 store.hasPro 또는 hasActivePromo 로 계산되므로 별도 처리가 필요 없다.
+        // isPremium 은 store.hasPro 로 계산되므로 별도 처리가 필요 없다.
     }
 
     // MARK: - Check Entitlements
@@ -178,32 +177,22 @@ class SubscriptionManager: ObservableObject {
         await store.refreshEntitlements()
     }
 
-    // MARK: - Promo Code (무료 사용 코드)
+    // MARK: - 예전 무료 사용 코드 (읽기 전용)
+    //
+    // 2026.50.1 까지는 앱 안 입력칸에 고정 코드를 넣으면 한 달 프리미엄이 열렸다. 그 입력칸이
+    // 지침 3.1.1 로 거절돼(2026-12-09) **코드를 넣는 길은 없앴다** — 이제 프리미엄을 여는 것은
+    // App Store 뿐이다(구매 · 복원 · App Store 오퍼 코드 시트).
+    // ⚠️ 여기에 만료일을 **쓰는** 코드를 다시 넣지 말 것. 같은 이유로 또 거절된다.
+    // 이미 코드를 쓴 사람이 쓰던 것을 잃지 않도록, 저장된 만료일까지만 그대로 읽어 준다.
+    // 마지막 만료일(2027-01 초)이 지나면 이 절과 `isPremium` 의 뒤쪽 항을 지워도 된다.
 
-    /// 저장된 무료 사용 코드 만료일
-    var promoExpiryDate: Date? {
-        UserDefaults.standard.object(forKey: Self.promoExpiryKey) as? Date
+    /// 예전 코드가 남긴 만료일이 아직 안 지났는가.
+    nonisolated static func hasActiveLegacyPromo(defaults: UserDefaults = .standard, now: Date = Date()) -> Bool {
+        guard let expiry = defaults.object(forKey: legacyPromoExpiryKey) as? Date else { return false }
+        return expiry > now
     }
 
-    /// 무료 사용 코드가 아직 유효한지
-    var hasActivePromo: Bool {
-        guard let expiry = promoExpiryDate else { return false }
-        return expiry > Date()
-    }
-
-    /// 무료 사용 코드 리딤 — 성공 시 1개월간 프리미엄
-    @discardableResult
-    func redeemPromoCode(_ code: String) -> Bool {
-        let normalized = code.trimmingCharacters(in: .whitespacesAndNewlines).uppercased()
-        guard normalized == Self.promoCode else { return false }
-
-        let expiry = Calendar.current.date(byAdding: .month, value: 1, to: Date()) ?? Date().addingTimeInterval(30 * 24 * 3600)
-        UserDefaults.standard.set(expiry, forKey: Self.promoExpiryKey)
-        // isPremium 이 hasActivePromo 를 참조하므로, 뷰가 갱신되도록 변경을 통지한다.
-        objectWillChange.send()
-        AnalyticsManager.shared.log(.promoRedeem)
-        return true
-    }
+    var hasActiveLegacyPromo: Bool { Self.hasActiveLegacyPromo() }
 
     // MARK: - Helpers
 
@@ -229,8 +218,8 @@ class SubscriptionManager: ObservableObject {
         return !Self.freeCategories.contains(category)
     }
 
-    /// 지금 권한(구독 ∪ 무료 사용 코드)을 반영한 게이트 판정기.
-    /// `LeeoStore.gate` 는 구독만 알아서, 무료 사용 코드로 열린 사람까지 보려면 여기서 만든다.
+    /// 지금 권한(구독 ∪ 예전 무료 사용 코드의 남은 기간)을 반영한 게이트 판정기.
+    /// `LeeoStore.gate` 는 구독만 알아서, 예전 코드의 기간이 남은 사람까지 보려면 여기서 만든다.
     var gate: LeeoGate {
         LeeoGate(policy: DalbitSpec.gatePolicy, hasPro: isPremium, isTrialActive: false)
     }

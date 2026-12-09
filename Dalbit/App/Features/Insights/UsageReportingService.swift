@@ -232,7 +232,7 @@ enum UsageReportingService {
         // SubscriptionManager 는 @MainActor 라 여기서 직접 못 읽는다 — 그쪽이 남긴 캐시를 본다.
         // 권한은 **나눠서** 보낸다 — 허브 규약: flag.isPaid(실제 결제) ·
         // flag.isTrial(체험) · flag.isComped(돈 안 내고 열린 접근). 셋 다 0이면 무료.
-        // 이 앱의 무료 사용 코드는 결제가 아니라 무상이므로 isComped 로 간다.
+        // 예전 무료 사용 코드의 남은 기간은 결제가 아니라 무상이므로 isComped 로 간다(새로 넣는 길은 없다).
         // 인트로 무료 기간(첫 주)은 isTrial 로 따로 나가고, isPaid 에서는 빠진다 —
         // 아직 돈이 나가지 않은 사람이라 결제에 섞이면 전환율이 부푼다
         // (`SubscriptionManager.currentlyInIntroOffer`).

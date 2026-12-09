@@ -21,18 +21,8 @@ struct SubscriptionView: View {
     @State private var showError = false
     @State private var errorMessage = ""
 
-    // 무료 사용 코드 입력
-    @State private var showPromoField = false
-    @State private var promoInput = ""
-    @State private var promoResult: PromoResult?
-
     // App Store 오퍼 코드(구독 할인·무료 기간 코드) — 애플 시트로 받는다.
     @State private var showOfferCodeSheet = false
-
-    private enum PromoResult {
-        case success(expiry: Date)
-        case invalid
-    }
 
     // 법적 링크 (App Store 가이드라인 3.1.2 필수)
     private let termsOfUseURL = URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!
@@ -84,16 +74,15 @@ struct SubscriptionView: View {
                         }
 
                         // App Store 오퍼 코드 — App Store Connect 에서 만든 구독 코드(할인·무료 기간)를 쓰는 곳.
-                        // 아래 '무료 사용 코드'(앱 자체 코드)와 다르다: 이쪽은 애플이 검증하고 결제가 따라온다.
+                        // App Store 의 코드 사용 시트를 열 뿐이다: 애플이 검증하고 결제가 따라온다.
+                        // ⚠️ 앱이 직접 코드를 받아 프리미엄을 여는 칸('무료 사용 코드')은 지침 3.1.1 로 거절돼
+                        //    없앴다(2026-12-09) — 다시 만들지 말 것.
                         Button(action: { showOfferCodeSheet = true }) {
                             Label(L.Subscription.offerCode.localized, systemImage: "giftcard")
                                 .font(DS.Font.subhead())
                                 .foregroundColor(DS.Colors.textSecondary)
                         }
                         .accessibilityIdentifier("subscription.offerCode")
-
-                        // 무료 사용 코드 입력
-                        promoCodeSection()
 
                         // 법적 고지 및 약관/개인정보 링크
                         legalSection()
@@ -317,85 +306,6 @@ struct SubscriptionView: View {
                 showError = true
             }
             isPurchasing = false
-        }
-    }
-
-    // MARK: - Promo Code Section (무료 사용 코드)
-
-    @ViewBuilder
-    private func promoCodeSection() -> some View {
-        VStack(spacing: DS.Spacing.sm) {
-            if !showPromoField {
-                Button(action: {
-                    withAnimation { showPromoField = true }
-                }) {
-                    Text(L.Subscription.promoTitle.localized)
-                        .font(DS.Font.subhead())
-                        .foregroundColor(DS.Colors.textSecondary)
-                        .underline()
-                }
-            } else {
-                VStack(spacing: DS.Spacing.sm) {
-                    HStack(spacing: DS.Spacing.xs) {
-                        TextField(L.Subscription.promoPlaceholder.localized, text: $promoInput)
-                            .textFieldStyle(.plain)
-                            .font(DS.Font.body())
-                            .foregroundColor(DS.Colors.textPrimary)
-                            .autocorrectionDisabled()
-                            #if os(iOS)
-                            .textInputAutocapitalization(.characters)
-                            #endif
-                            .padding(.horizontal, DS.Spacing.sm)
-                            .padding(.vertical, DS.Spacing.xs)
-                            .background(
-                                RoundedRectangle(cornerRadius: DS.Radius.sm, style: .continuous)
-                                    .fill(DS.Colors.surface)
-                            )
-                            .onSubmit { redeemPromo() }
-
-                        Button(action: { redeemPromo() }) {
-                            Text(L.Subscription.promoApply.localized)
-                                .font(DS.Font.subhead().weight(.semibold))
-                                .foregroundColor(DS.Colors.onAccent)
-                                .padding(.horizontal, DS.Spacing.md)
-                                .padding(.vertical, DS.Spacing.xs)
-                                .background(
-                                    RoundedRectangle(cornerRadius: DS.Radius.sm, style: .continuous)
-                                        .fill(DS.Colors.accentFillBottom)
-                                )
-                        }
-                        .disabled(promoInput.trimmingCharacters(in: .whitespaces).isEmpty)
-                    }
-
-                    if let result = promoResult {
-                        switch result {
-                        case .success(let expiry):
-                            Text(String(format: L.Subscription.promoSuccess.localized,
-                                        expiry.formatted(date: .abbreviated, time: .omitted)))
-                                .font(DS.Font.caption())
-                                .foregroundColor(DS.Colors.success)
-                                .multilineTextAlignment(.center)
-                        case .invalid:
-                            Text(L.Subscription.promoInvalid.localized)
-                                .font(DS.Font.caption())
-                                .foregroundColor(DS.Colors.danger)
-                        }
-                    }
-                }
-            }
-        }
-    }
-
-    private func redeemPromo() {
-        if subscriptionManager.redeemPromoCode(promoInput) {
-            Haptics.soft()
-            promoResult = .success(expiry: subscriptionManager.promoExpiryDate ?? Date())
-            // 성공 메시지를 잠깐 보여준 뒤 페이월 닫기
-            DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
-                dismiss()
-            }
-        } else {
-            promoResult = .invalid
         }
     }
 

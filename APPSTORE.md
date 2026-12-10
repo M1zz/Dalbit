@@ -79,7 +79,7 @@ Mix rain sounds, fall asleep
 
 ### 키워드
 
-soundscape,nature,stream,mixer,calm,forest,ambient,brown,tibetan,lullaby,insomnia,thunderstorm,ocean
+tinnitus,rainfall,singing,bowl,campfire,timer,baby,brown,tibetan,thunderstorm,ocean,lullaby,insomnia
 
 ### 프로모션 텍스트
 
@@ -146,7 +146,7 @@ Dalbit：睡眠用ホワイトノイズ
 
 ### 키워드
 
-シンギングボウル,鳥のさえずり,ブラウンノイズ,ピンクノイズ,波の音,川の音,睡眠導入,焚き火,寝る前,自然の音,睡眠アプリ,作業用,昼寝,子守唄,不眠,水の音,宇宙,環境音,ヒーリング,BGM,瞑想
+シンギングボウル,鳥のさえずり,扇風機の音,胎内音,雷の音,焚き火の音,寝かしつけ,睡眠用BGM,ブラウンノイズ,ピンクノイズ,波の音,川の音,水の音,睡眠導入,子守唄,昼寝,不眠,ASMR,作業用
 
 ### 프로모션 텍스트
 
@@ -279,7 +279,7 @@ Dalbit：助眠白噪音与自然声
 
 ### 키워드
 
-棕色噪音,篝火声,雨声助眠,白噪声,睡眠音乐,下雨声,催眠,助眠音乐,森林,冥想音乐,颂钵,哄娃,环境音,海浪,粉红噪音,鸟鸣,ASMR,雷雨,午睡,定时,放松,疗愈,闹钟,减压,轻音乐,深度睡眠
+篝火声,棕色噪音,颂钵音疗,雷声,宝宝哄睡,安眠,粉噪音,失眠,下雨声,粉红噪音,鸟鸣,海浪,颂钵,哄娃,深度睡眠,催眠,雷雨,午睡,冥想音乐,ASMR,睡眠音乐,雨声助眠,白噪声,助眠音乐,放松
 
 ### 프로모션 텍스트
 

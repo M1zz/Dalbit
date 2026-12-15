@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-16",
+  "commit": "adb7609",
+  "verdict": "fail",
+  "passed": 12,
+  "failed": 2,
+  "bugs": [
+    {"id": "free-limit-not-enforced", "title": "무료 사용자가 4번째 소리도 저장됨 (스토어: 3개까지)", "severity": "high", "locale": "ko", "test": "QACoreTests/test09_FreeLimitOfThreeSounds"},
+    {"id": "en-studio-names-truncated", "title": "영어 소리 만들기에서 배경 이름이 잘려 Space Cinematic I·II·III 등이 구분되지 않음", "severity": "medium", "locale": "en-US", "test": "QALocalizationEnTests/testWalkEnglish (스크린샷)"},
+    {"id": "whats-new-stale-version", "title": "업데이트 소식이 '버전 4.1.1'을 가리킴 (앱은 2026.50.1)", "severity": "low", "locale": "ko,en-US", "test": "QALocalizationKoTests/testWalkKorean (스크린샷)"},
+    {"id": "back-button-a11y-label", "title": "설정·소리 만들기의 뒤로 버튼 접근성 이름이 '수면 타이머'", "severity": "low", "locale": "ko", "test": "QAExploreTests/testDumpScreens"}
+  ],
+  "suspects": [
+    {"id": "current-sound-changes", "title": "보관함을 열었다 닫으면(또는 잠시 뒤) 듣던 소리가 '우주'에서 '보이드'로 바뀜", "severity": "medium", "locale": "ko", "test": "QACoreTests/test05b_OpeningLibraryKeepsCurrentSound"},
+    {"id": "swipe-not-reversible", "title": "왼쪽으로 밀었다 오른쪽으로 밀어도 앞 소리로 돌아오지 않음", "severity": "low", "locale": "ko", "test": "QACoreTests/test04_SwipeSidewaysChangesSound"},
+    {"id": "paywall-copy-mismatch", "title": "요금제 화면은 '모든 사운드 잠금 해제', 스토어는 '무료로 모든 소리'", "severity": "low", "locale": "ko", "test": "QACoreTests/test09_FreeLimitOfThreeSounds"},
+    {"id": "tip-sheet-during-uitesting", "title": "-uiTesting으로 켜도 후원(팁) 창이 소리 만들기 위에 뜸", "severity": "low", "locale": "ko", "test": "QAExploreTests/testDumpScreens"}
+  ],
+  "notChecked": [
+    "실제 소리 출력·레이어 믹스·타이머 페이드 아웃 (귀로)",
+    "화면 잠금 뒤 백그라운드 재생",
+    "알람이 실제로 울리는지",
+    "구독 구매·복원·오퍼 코드·무료 체험 (상품 정보 로딩도)",
+    "Siri로 빗소리 30분 틀기",
+    "바깥 링크·메일·리뷰",
+    "ja, en-GB, zh-Hans, zh-Hant, ru, es, de, fr, it, pt-BR, th, vi, cs, da, el, fi, id, nb, nl, pl, sv, tr",
+    "아이패드·맥 판",
+    "소리 만들기 슬라이더 값 저장 유지",
+    "알람 편집·온보딩 화면 버튼",
+    "en-US 다국어 시험 재실행 (시험 수정 후)"
+  ],
+  "device": "iPhone 16 Plus (실기기, iOS 27.2.1)",
+  "locales": ["ko", "en-US"],
+  "failures": [
+    {"feature": "무료 3개 한도", "what": "무료 상태에서 소리를 4개째 만들어 저장했는데 요금제 안내 없이 보관함에 저장됐다", "test": "QACoreTests/test09_FreeLimitOfThreeSounds", "locale": "ko"},
+    {"feature": "듣던 소리 유지", "what": "'우주'를 듣다가 보관함을 열었다 닫았더니 달의 소리가 '보이드'로 바뀌어 있었다", "test": "QACoreTests/test05b_OpeningLibraryKeepsCurrentSound", "locale": "ko"}
+  ]
+}

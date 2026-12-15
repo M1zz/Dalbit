@@ -7,8 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		MAC000022F2A0000000000A2 /* MacMenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MAC000012F2A0000000000A1 /* MacMenuBarView.swift */; };
-		MAC000022F2A0000000000B2 /* MacMainWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = MAC000012F2A0000000000B1 /* MacMainWindow.swift */; };
 		00FBBC03CD1238D45921E028 /* Keyboard.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A9FDD1DB550B335455F5A721 /* Keyboard.mp3 */; };
 		0F874E616060AD39A4935B29 /* IndigoMusic.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 18F787B9DFE4DC8F447491C3 /* IndigoMusic.mp3 */; };
 		21706CE4C8B7EBA02D7029C1 /* BowlDeep.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 367F0E20D89EE7F0F06671CC /* BowlDeep.mp3 */; };
@@ -130,6 +128,8 @@
 		FIN000022F2800000000000A /* FileInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = FIN000012F28000000000009 /* FileInfo.swift */; };
 		IDM000022FB0000000002 /* IdleDimming.swift in Sources */ = {isa = PBXBuildFile; fileRef = IDM000012FB0000000001 /* IdleDimming.swift */; };
 		INS000022F2C0000000000H2 /* InsightComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = INS000012F2C0000000000H1 /* InsightComponents.swift */; };
+		MAC000022F2A0000000000A2 /* MacMenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MAC000012F2A0000000000A1 /* MacMenuBarView.swift */; };
+		MAC000022F2A0000000000B2 /* MacMainWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = MAC000012F2A0000000000B1 /* MacMainWindow.swift */; };
 		MJ0000022FB000000000E /* MoonDrift.swift in Sources */ = {isa = PBXBuildFile; fileRef = MJ0000012FB000000000D /* MoonDrift.swift */; };
 		MN3000022FB000000000C /* Moon3DView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MN3000012FB000000000B /* Moon3DView.swift */; };
 		ONB489283305800B /* AboutDalbitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ONB489283305800F /* AboutDalbitView.swift */; };
@@ -156,7 +156,6 @@
 		SPL110965346300B /* CosmicBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = SPL110965346300F /* CosmicBackground.swift */; };
 		SPL149102626800B /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = SPL149102626800F /* Haptics.swift */; };
 		SPL237534525200B /* SavedSoundsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SPL237534525200F /* SavedSoundsListView.swift */; };
-		TRK237534525200B /* TrackLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = TRK237534525200F /* TrackLibraryView.swift */; };
 		SPL359627028900B /* GestureCoachmark.swift in Sources */ = {isa = PBXBuildFile; fileRef = SPL359627028900F /* GestureCoachmark.swift */; };
 		SPL530412011000B /* MoonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SPL530412011000F /* MoonView.swift */; };
 		SPL791298438500B /* NowPlayingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = SPL791298438500F /* NowPlayingManager.swift */; };
@@ -165,6 +164,7 @@
 		STV000022F2800000000000C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = STV000012F2800000000000B /* SettingsView.swift */; };
 		SUB000022F29000000000002 /* SubscriptionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = SUB000012F29000000000001 /* SubscriptionManager.swift */; };
 		SUB000042F29000000000004 /* SubscriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SUB000032F29000000000003 /* SubscriptionView.swift */; };
+		TRK237534525200B /* TrackLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = TRK237534525200F /* TrackLibraryView.swift */; };
 		TST000000000000000B01 /* ListeningTrackerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TST000000000000000F01 /* ListeningTrackerTests.swift */; };
 		TST000000000000000B02 /* UsageInsightsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TST000000000000000F02 /* UsageInsightsTests.swift */; };
 		TST000000000000000B03 /* UsageReportingServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TST000000000000000F03 /* UsageReportingServiceTests.swift */; };
@@ -219,8 +219,6 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		MAC000012F2A0000000000A1 /* MacMenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacMenuBarView.swift; sourceTree = "<group>"; };
-		MAC000012F2A0000000000B1 /* MacMainWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacMainWindow.swift; sourceTree = "<group>"; };
 		03C047869B83EAF5E36D4BC3 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; name = Localizable.xcstrings; path = App/Resources/Localizable.xcstrings; sourceTree = "<group>"; };
 		0B8A77712079DB40B0C16ED8 /* BowlLoud.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = BowlLoud.mp3; sourceTree = "<group>"; };
 		112453472BCA55EAB2BF1D31 /* DalbitUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DalbitUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -350,6 +348,8 @@
 		FIN000012F28000000000009 /* FileInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileInfo.swift; sourceTree = "<group>"; };
 		IDM000012FB0000000001 /* IdleDimming.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdleDimming.swift; sourceTree = "<group>"; };
 		INS000012F2C0000000000H1 /* InsightComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightComponents.swift; sourceTree = "<group>"; };
+		MAC000012F2A0000000000A1 /* MacMenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacMenuBarView.swift; sourceTree = "<group>"; };
+		MAC000012F2A0000000000B1 /* MacMainWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacMainWindow.swift; sourceTree = "<group>"; };
 		MJ0000012FB000000000D /* MoonDrift.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoonDrift.swift; sourceTree = "<group>"; };
 		MN3000012FB000000000B /* Moon3DView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Moon3DView.swift; sourceTree = "<group>"; };
 		ONB489283305800F /* AboutDalbitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutDalbitView.swift; sourceTree = "<group>"; };
@@ -376,7 +376,6 @@
 		SPL110965346300F /* CosmicBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmicBackground.swift; sourceTree = "<group>"; };
 		SPL149102626800F /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
 		SPL237534525200F /* SavedSoundsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedSoundsListView.swift; sourceTree = "<group>"; };
-		TRK237534525200F /* TrackLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackLibraryView.swift; sourceTree = "<group>"; };
 		SPL359627028900F /* GestureCoachmark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureCoachmark.swift; sourceTree = "<group>"; };
 		SPL530412011000F /* MoonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoonView.swift; sourceTree = "<group>"; };
 		SPL791298438500F /* NowPlayingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingManager.swift; sourceTree = "<group>"; };
@@ -385,6 +384,7 @@
 		STV000012F2800000000000B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		SUB000012F29000000000001 /* SubscriptionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionManager.swift; sourceTree = "<group>"; };
 		SUB000032F29000000000003 /* SubscriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionView.swift; sourceTree = "<group>"; };
+		TRK237534525200F /* TrackLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackLibraryView.swift; sourceTree = "<group>"; };
 		TST000000000000000F01 /* ListeningTrackerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListeningTrackerTests.swift; sourceTree = "<group>"; };
 		TST000000000000000F02 /* UsageInsightsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageInsightsTests.swift; sourceTree = "<group>"; };
 		TST000000000000000F03 /* UsageReportingServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageReportingServiceTests.swift; sourceTree = "<group>"; };
@@ -394,6 +394,16 @@
 		USG000052F2C0000000000D5 /* UsageInsights.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageInsights.swift; sourceTree = "<group>"; };
 		USG000072F2C0000000000D7 /* UsageStatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageStatsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		DA5D7754D26D07CF4F910400 /* DalbitUITests/QA */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = DalbitUITests/QA;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		2F67F8028F38CF350A35DB0C /* Frameworks */ = {
@@ -422,15 +432,6 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		MAC000002F2A000000000G01 /* Mac */ = {
-			isa = PBXGroup;
-			children = (
-				MAC000012F2A0000000000A1 /* MacMenuBarView.swift */,
-				MAC000012F2A0000000000B1 /* MacMainWindow.swift */,
-			);
-			path = Mac;
-			sourceTree = "<group>";
-		};
 		4305EB9BC117E8533A571E15 /* Ambient */ = {
 			isa = PBXGroup;
 			children = (
@@ -454,6 +455,7 @@
 				TST000000000000000T03 /* DalbitTests */,
 				58DE61802839C13900F25769 /* Products */,
 				E661D597B2546A824995E497 /* DalbitUITests */,
+				DA5D7754D26D07CF4F910400 /* DalbitUITests/QA */,
 			);
 			sourceTree = "<group>";
 		};
@@ -896,6 +898,15 @@
 			path = Features;
 			sourceTree = "<group>";
 		};
+		MAC000002F2A000000000G01 /* Mac */ = {
+			isa = PBXGroup;
+			children = (
+				MAC000012F2A0000000000A1 /* MacMenuBarView.swift */,
+				MAC000012F2A0000000000B1 /* MacMainWindow.swift */,
+			);
+			path = Mac;
+			sourceTree = "<group>";
+		};
 		TST000000000000000T03 /* DalbitTests */ = {
 			isa = PBXGroup;
 			children = (
@@ -922,6 +933,9 @@
 			);
 			dependencies = (
 				1AF78BBB6B3ADE0D7A54434D /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DA5D7754D26D07CF4F910400 /* DalbitUITests/QA */,
 			);
 			name = DalbitUITests;
 			productName = DalbitUITests;
@@ -1406,9 +1420,52 @@
 				CURRENT_PROJECT_VERSION = 22;
 				DEVELOPMENT_ASSET_PATHS = "\"Dalbit/Preview Content\"";
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				"ENABLE_APP_SANDBOX[sdk=macosx*]" = YES;
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				"ENABLE_OUTGOING_NETWORK_CONNECTIONS[sdk=macosx*]" = YES;
 				ENABLE_PREVIEWS = YES;
+				"EXCLUDED_SOURCE_FILE_NAMES[sdk=macosx*]" = (
+					"Launch\\ Screen.storyboard",
+					AppDelegate.swift,
+					AppState.swift,
+					SceneDelegate.swift,
+					MainTabView.swift,
+					IdleDimming.swift,
+					AlarmService.swift,
+					AlarmEditView.swift,
+					TimerAlarmPagerView.swift,
+					AlarmListView.swift,
+					SoundSaveView.swift,
+					SoundDetailView.swift,
+					TimerView.swift,
+					TimePickerView.swift,
+					WhatsNewView.swift,
+					AboutDalbitView.swift,
+					OnboardingView.swift,
+					ListenListView.swift,
+					MoonView.swift,
+					Moon3DView.swift,
+					MoonDrift.swift,
+					GestureCoachmark.swift,
+					SoundPlayerFullModalView.swift,
+					SoundThumbnailView.swift,
+					SavedSoundsListView.swift,
+					TrackLibraryView.swift,
+					ListenTips.swift,
+					NowPlayingManager.swift,
+					SettingsView.swift,
+					ListeningRecapView.swift,
+					CrashReportsView.swift,
+					UsageStatsView.swift,
+					SolarSystem.swift,
+					InsightComponents.swift,
+					PlanetTextureFactory.swift,
+					PlanetPrototypeView.swift,
+					GalaxyMapView.swift,
+				);
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Dalbit/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -1418,58 +1475,15 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 2026.50.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.LullabyRecipe;
-				"ENABLE_APP_SANDBOX[sdk=macosx*]" = YES;
-				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
-				"ENABLE_OUTGOING_NETWORK_CONNECTIONS[sdk=macosx*]" = YES;
-				"EXCLUDED_SOURCE_FILE_NAMES[sdk=macosx*]" = (
-					"Launch\\ Screen.storyboard",
-					"AppDelegate.swift",
-					"AppState.swift",
-					"SceneDelegate.swift",
-					"MainTabView.swift",
-					"IdleDimming.swift",
-					"AlarmService.swift",
-					"AlarmEditView.swift",
-					"TimerAlarmPagerView.swift",
-					"AlarmListView.swift",
-					"SoundSaveView.swift",
-					"SoundDetailView.swift",
-					"TimerView.swift",
-					"TimePickerView.swift",
-					"WhatsNewView.swift",
-					"AboutDalbitView.swift",
-					"OnboardingView.swift",
-					"ListenListView.swift",
-					"MoonView.swift",
-					"Moon3DView.swift",
-					"MoonDrift.swift",
-					"GestureCoachmark.swift",
-					"SoundPlayerFullModalView.swift",
-					"SoundThumbnailView.swift",
-					"SavedSoundsListView.swift",
-					"TrackLibraryView.swift",
-					"ListenTips.swift",
-					"NowPlayingManager.swift",
-					"SettingsView.swift",
-					"ListeningRecapView.swift",
-					"CrashReportsView.swift",
-					"UsageStatsView.swift",
-					"SolarSystem.swift",
-					"InsightComponents.swift",
-					"PlanetTextureFactory.swift",
-					"PlanetPrototypeView.swift",
-					"GalaxyMapView.swift",
-				);
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_DISABLE_SAFETY_CHECKS = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -1489,9 +1503,52 @@
 				CURRENT_PROJECT_VERSION = 22;
 				DEVELOPMENT_ASSET_PATHS = "\"Dalbit/Preview Content\"";
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				"ENABLE_APP_SANDBOX[sdk=macosx*]" = YES;
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				"ENABLE_OUTGOING_NETWORK_CONNECTIONS[sdk=macosx*]" = YES;
 				ENABLE_PREVIEWS = YES;
+				"EXCLUDED_SOURCE_FILE_NAMES[sdk=macosx*]" = (
+					"Launch\\ Screen.storyboard",
+					AppDelegate.swift,
+					AppState.swift,
+					SceneDelegate.swift,
+					MainTabView.swift,
+					IdleDimming.swift,
+					AlarmService.swift,
+					AlarmEditView.swift,
+					TimerAlarmPagerView.swift,
+					AlarmListView.swift,
+					SoundSaveView.swift,
+					SoundDetailView.swift,
+					TimerView.swift,
+					TimePickerView.swift,
+					WhatsNewView.swift,
+					AboutDalbitView.swift,
+					OnboardingView.swift,
+					ListenListView.swift,
+					MoonView.swift,
+					Moon3DView.swift,
+					MoonDrift.swift,
+					GestureCoachmark.swift,
+					SoundPlayerFullModalView.swift,
+					SoundThumbnailView.swift,
+					SavedSoundsListView.swift,
+					TrackLibraryView.swift,
+					ListenTips.swift,
+					NowPlayingManager.swift,
+					SettingsView.swift,
+					ListeningRecapView.swift,
+					CrashReportsView.swift,
+					UsageStatsView.swift,
+					SolarSystem.swift,
+					InsightComponents.swift,
+					PlanetTextureFactory.swift,
+					PlanetPrototypeView.swift,
+					GalaxyMapView.swift,
+				);
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Dalbit/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -1501,58 +1558,15 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 2026.50.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.LullabyRecipe;
-				"ENABLE_APP_SANDBOX[sdk=macosx*]" = YES;
-				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
-				"ENABLE_OUTGOING_NETWORK_CONNECTIONS[sdk=macosx*]" = YES;
-				"EXCLUDED_SOURCE_FILE_NAMES[sdk=macosx*]" = (
-					"Launch\\ Screen.storyboard",
-					"AppDelegate.swift",
-					"AppState.swift",
-					"SceneDelegate.swift",
-					"MainTabView.swift",
-					"IdleDimming.swift",
-					"AlarmService.swift",
-					"AlarmEditView.swift",
-					"TimerAlarmPagerView.swift",
-					"AlarmListView.swift",
-					"SoundSaveView.swift",
-					"SoundDetailView.swift",
-					"TimerView.swift",
-					"TimePickerView.swift",
-					"WhatsNewView.swift",
-					"AboutDalbitView.swift",
-					"OnboardingView.swift",
-					"ListenListView.swift",
-					"MoonView.swift",
-					"Moon3DView.swift",
-					"MoonDrift.swift",
-					"GestureCoachmark.swift",
-					"SoundPlayerFullModalView.swift",
-					"SoundThumbnailView.swift",
-					"SavedSoundsListView.swift",
-					"TrackLibraryView.swift",
-					"ListenTips.swift",
-					"NowPlayingManager.swift",
-					"SettingsView.swift",
-					"ListeningRecapView.swift",
-					"CrashReportsView.swift",
-					"UsageStatsView.swift",
-					"SolarSystem.swift",
-					"InsightComponents.swift",
-					"PlanetTextureFactory.swift",
-					"PlanetPrototypeView.swift",
-					"GalaxyMapView.swift",
-				);
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";

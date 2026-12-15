@@ -10,9 +10,7 @@
     ]
   },
   "identifier" : "459F229A",
-  "nonRenewingSubscriptions" : [
-
-  ],
+  "nonRenewingSubscriptions" : [],
   "products" : [
     {
       "displayPrice" : "17.99",
@@ -73,6 +71,46 @@
       "productID" : "com.leeo.LullabyRecipe.tip.large",
       "referenceName" : "Large Tip",
       "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "gift_pro_month",
+      "localizations" : [
+        {
+          "description" : "A gift of 달빛 Pro 1 month for someone else.",
+          "displayName" : "Gift Pro 1 Month",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "다른 사람에게 보내는 달빛 Pro 1개월 선물",
+          "displayName" : "Pro 1개월 선물",
+          "locale" : "ko"
+        }
+      ],
+      "productID" : "com.leeo.LullabyRecipe.gift.month",
+      "referenceName" : "Gift month",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "gift_pro_year",
+      "localizations" : [
+        {
+          "description" : "A gift of 달빛 Pro 1 year for someone else.",
+          "displayName" : "Gift Pro 1 Year",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "다른 사람에게 보내는 달빛 Pro 1년 선물",
+          "displayName" : "Pro 1년 선물",
+          "locale" : "ko"
+        }
+      ],
+      "productID" : "com.leeo.LullabyRecipe.gift.pro.yearly",
+      "referenceName" : "Gift pro.yearly",
+      "type" : "Consumable"
     }
   ],
   "settings" : {
@@ -83,30 +121,22 @@
     "_developerTeamID" : "QGAQ3AY3R3",
     "_disableDialogs" : false,
     "_failTransactionsEnabled" : false,
-    "_lastSynchronizedDate" : 791211041.41230702,
+    "_lastSynchronizedDate" : 791211041.412307,
     "_locale" : "en_US",
     "_renewalBillingIssuesEnabled" : false,
     "_storefront" : "USA",
-    "_storeKitErrors" : [
-
-    ],
+    "_storeKitErrors" : [],
     "_timeRate" : 0
   },
   "subscriptionGroups" : [
     {
       "id" : "21907361",
-      "localizations" : [
-
-      ],
+      "localizations" : [],
       "name" : "basic",
       "subscriptions" : [
         {
-          "adHocOffers" : [
-
-          ],
-          "codeOffers" : [
-
-          ],
+          "adHocOffers" : [],
+          "codeOffers" : [],
           "displayPrice" : "0.99",
           "familyShareable" : true,
           "groupNumber" : 1,
@@ -129,17 +159,11 @@
           "referenceName" : "month",
           "subscriptionGroupID" : "21907361",
           "type" : "RecurringSubscription",
-          "winbackOffers" : [
-
-          ]
+          "winbackOffers" : []
         },
         {
-          "adHocOffers" : [
-
-          ],
-          "codeOffers" : [
-
-          ],
+          "adHocOffers" : [],
+          "codeOffers" : [],
           "displayPrice" : "5.99",
           "familyShareable" : true,
           "groupNumber" : 1,
@@ -156,9 +180,7 @@
           "referenceName" : "Premium Yearly",
           "subscriptionGroupID" : "21907361",
           "type" : "RecurringSubscription",
-          "winbackOffers" : [
-
-          ]
+          "winbackOffers" : []
         }
       ]
     }

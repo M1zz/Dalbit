@@ -52,6 +52,17 @@ enum DalbitSpec: LeeoAppSpec {
             productIDs: SubscriptionManager.productIDs,
             termsURL: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!,
             gate: gatePolicy,
+            // 선물하기 — 프리미엄 1개월 · 1년 구독 선물. 보내는 사람이 소모성 선물 상품을 사면 허브 공개 DB 의
+            // 오퍼 코드 묶음에서 한 장을 App Store 사용 링크로 보낸다. 여는 것은 App Store 다(지침 3.1.1).
+            // ⚠️ 선물 상품은 productIDs 에 넣지 않는다.
+            moreGifts: [
+                (SubscriptionManager.monthlyGiftProductId, SubscriptionManager.productId, LeeoGiftTerm.month),
+                (SubscriptionManager.yearlyGiftProductId, SubscriptionManager.yearlyProductId, .year),
+            ].map { gift, grants, term in
+                LeeoGiftConfig(productID: gift, grantsProductID: grants,
+                               containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                               sellsGifts: true, term: term)
+            },
             tipJar: tipJar
         )
     )

@@ -26,6 +26,10 @@ class SubscriptionManager: ObservableObject {
     nonisolated static let lifetimeProductId = "com.leeo.LullabyRecipe.pro.lifetime"
     /// 페이월이 파는 상품 — 화면 순서와 같다(월 · 연 · 평생).
     nonisolated static let productIDs = [productId, yearlyProductId, lifetimeProductId]
+    /// 구독 선물(소모성). 사면 받는 사람에게 그 구독의 무료 기간(1개월 · 1년)이 App Store 오퍼 코드로 간다.
+    /// 값은 같은 구독보다 20% 싸다(2026-12-15 결정). ⚠️ `productIDs` 에 넣지 않는다 — 넣으면 선물을 산 사람이 프리미엄이 된다.
+    nonisolated static let monthlyGiftProductId = "com.leeo.LullabyRecipe.gift.month"
+    nonisolated static let yearlyGiftProductId = "com.leeo.LullabyRecipe.gift.pro.yearly"
     /// 무료로 만들 수 있는 내 소리 개수 — 원본은 계약(`DalbitSpec.gatePolicy`).
     static let freeMaxCustomSounds = DalbitSpec.gatePolicy.freeLimits[DalbitSpec.GateKey.customSound] ?? 3
     /// 예전 '무료 사용 코드' 가 남긴 만료일 키. **읽기만 한다** — 아래 "예전 무료 사용 코드" 절 참고.
@@ -135,6 +139,9 @@ class SubscriptionManager: ObservableObject {
 
     /// 팁(응원) 엔진. 프리미엄과 상관없다. 상품 로드·결제 갱신은 LeeoStore 가 맡는다.
     var tipJar: LeeoTipJar? { store.tipJar }
+
+    /// 선물 엔진(1개월 · 1년), Spec 에 적은 순서. 화면이 따로 지켜본다 — 상품은 앱이 뜬 뒤에 온다.
+    var gifts: [LeeoGiftStore] { store.gifts }
 
     /// 로드된 판매 상품.
     var products: [Product] { store.products }

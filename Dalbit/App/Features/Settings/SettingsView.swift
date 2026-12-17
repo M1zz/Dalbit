@@ -238,6 +238,9 @@ struct SettingsView: View {
                     .leeoStyle(.dalbit)
                     .foregroundColor(DS.Colors.textPrimary)
                     .listRowBackground(Color.clear)
+                LeeoShareAppLink<DalbitSpec>()
+                    .foregroundColor(DS.Colors.textPrimary)
+                    .listRowBackground(Color.clear)
                 // 백업 및 복원 (LeeoKit 금고)
                 NavigationLink { LeeoVaultView(appName: DalbitSpec.displayName) } label: {
                     Text(LeeoVaultText.entry).foregroundColor(DS.Colors.textPrimary)
@@ -555,6 +558,12 @@ struct SettingsView: View {
                 // 눌러 들어간 '함께 쓰는 앱' 화면도 이 앱의 밤하늘 색을 입는다.
                 .leeoStyle(.dalbit)
                 .foregroundColor(DS.Colors.textPrimary)
+                .padding(.horizontal, DS.Spacing.lg)
+                .padding(.vertical, DS.Spacing.sm)
+                .dsGlassPanel(radius: DS.Radius.md)
+            LeeoShareAppLink<DalbitSpec>()
+                .foregroundColor(DS.Colors.textPrimary)
+                .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.horizontal, DS.Spacing.lg)
                 .padding(.vertical, DS.Spacing.sm)
                 .dsGlassPanel(radius: DS.Radius.md)

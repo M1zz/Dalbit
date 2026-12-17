@@ -159,6 +159,15 @@ struct SettingsView: View {
                             ? L.Subscription.premiumTier.localized
                             : L.Subscription.upgradeBadge.localized,
                         identifier: "settings.plan") { showSubscription = true }
+                if let tipJar = subscriptionManager.tipJar {
+                    TipJarListRow(tipJar: tipJar)
+                }
+                if let first = subscriptionManager.gifts.first, let last = subscriptionManager.gifts.last {
+                    GiftLink(first: first, last: last, gifts: subscriptionManager.gifts)
+                        .leeoStyle(.dalbit)
+                        .foregroundColor(DS.Colors.textPrimary)
+                        .listRowBackground(Color.clear)
+                }
                 Button {
                     isRestoring = true
                     Task {
@@ -176,6 +185,8 @@ struct SettingsView: View {
                 .buttonStyle(.plain)
                 .disabled(isRestoring)
                 .listRowBackground(Color.clear)
+            } header: {
+                Text(LeeoTipText.planSection)
             }
 
             Section {
@@ -219,15 +230,6 @@ struct SettingsView: View {
                 linkRow(L.Feedback.entry.localized) { showFeedback = true }
                 linkRow(L.Support.mail.localized, identifier: "settings.mail", action: writeMail)
                 linkRow(L.Support.review.localized, identifier: "settings.review", action: writeReview)
-                if let tipJar = subscriptionManager.tipJar {
-                    TipJarListRow(tipJar: tipJar)
-                }
-                if let first = subscriptionManager.gifts.first, let last = subscriptionManager.gifts.last {
-                    GiftLink(first: first, last: last, gifts: subscriptionManager.gifts)
-                        .leeoStyle(.dalbit)
-                        .foregroundColor(DS.Colors.textPrimary)
-                        .listRowBackground(Color.clear)
-                }
             }
 
             Section {
@@ -303,12 +305,12 @@ struct SettingsView: View {
         .listRowBackground(Color.clear)
     }
 
-    // MARK: - Pro Section (지금 등급 · 요금제 보기 · 구매 복원)
+    // MARK: - Pro Section (지금 등급 · 요금제 보기 · 응원 · 선물 · 구매 복원)
 
     @ViewBuilder
     private func proSection() -> some View {
         VStack(alignment: .leading, spacing: DS.Spacing.sm) {
-            sectionTitle(L.Subscription.title.localized)
+            sectionTitle(LeeoTipText.planSection)
 
             VStack(spacing: 0) {
                 // 프리미엄이어도 요금제 화면으로 갈 수 있어야 한다(연·평생으로 옮기기, 코드 입력).
@@ -324,6 +326,16 @@ struct SettingsView: View {
                 }
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("settings.plan")
+
+                // 개발자 응원하기(팁) · 선물하기: 상품이 와야 서고, 설 때만 앞에 구분선을 단다.
+                if let tipJar = subscriptionManager.tipJar {
+                    TipJarPanelRow(tipJar: tipJar)
+                }
+                if let first = subscriptionManager.gifts.first, let last = subscriptionManager.gifts.last {
+                    GiftLink(first: first, last: last, gifts: subscriptionManager.gifts, inPanel: true)
+                        .leeoStyle(.dalbit)
+                        .foregroundColor(DS.Colors.textPrimary)
+                }
 
                 divider()
 
@@ -546,19 +558,6 @@ struct SettingsView: View {
                 .padding(.horizontal, DS.Spacing.lg)
                 .padding(.vertical, DS.Spacing.sm)
                 .dsGlassPanel(radius: DS.Radius.md)
-
-            // 개발자 응원하기(팁) — 판매 중인 팁이 있어야 선다.
-            if let tipJar = subscriptionManager.tipJar {
-                TipJarPanel(tipJar: tipJar)
-            }
-            if let first = subscriptionManager.gifts.first, let last = subscriptionManager.gifts.last {
-                GiftLink(first: first, last: last, gifts: subscriptionManager.gifts)
-                    .leeoStyle(.dalbit)
-                    .foregroundColor(DS.Colors.textPrimary)
-                    .padding(.horizontal, DS.Spacing.lg)
-                    .padding(.vertical, DS.Spacing.sm)
-                    .dsGlassPanel(radius: DS.Radius.md)
-            }
         }
     }
 
@@ -809,10 +808,7 @@ struct SettingsView: View {
 
     @ViewBuilder
     private func divider() -> some View {
-        Rectangle()
-            .fill(DS.Colors.separator)
-            .frame(height: 1)
-            .padding(.leading, DS.Spacing.lg + 22 + DS.Spacing.sm)
+        RowDivider()
     }
 }
 
@@ -827,23 +823,33 @@ struct SettingsView_Previews: PreviewProvider {
 
 // MARK: - 응원하기 (팁)
 
-/// 설정의 '개발자 응원하기' 줄. 상품이 와야 서므로 `LeeoTipJar` 를 따로 관찰한다 — 빈 유리판이 남지 않게.
-private struct TipJarPanel: View {
+/// 설정 판 안의 줄 사이 구분선.
+private struct RowDivider: View {
+    var body: some View {
+        Rectangle()
+            .fill(DS.Colors.separator)
+            .frame(height: 1)
+            .padding(.leading, DS.Spacing.lg + 22 + DS.Spacing.sm)
+    }
+}
+
+/// 요금제 판 안의 '개발자 응원하기' 줄. 상품이 와야 서므로 `LeeoTipJar` 를 따로 관찰한다. 설 때만 앞에 구분선을 단다.
+private struct TipJarPanelRow: View {
     @ObservedObject var tipJar: LeeoTipJar
 
     var body: some View {
         if tipJar.isAvailable {
+            RowDivider()
             LeeoTipJarLink<DalbitSpec>(tipJar: tipJar)
                 .leeoStyle(.dalbit)
                 .foregroundColor(DS.Colors.textPrimary)
                 .padding(.horizontal, DS.Spacing.lg)
                 .padding(.vertical, DS.Spacing.sm)
-                .dsGlassPanel(radius: DS.Radius.md)
         }
     }
 }
 
-/// 새 짜임 "지원과 정보" 안의 응원하기 줄. 상품이 와야 선다.
+/// 새 짜임 첫 칸(요금제와 응원) 안의 응원하기 줄. 상품이 와야 선다.
 private struct TipJarListRow: View {
     @ObservedObject var tipJar: LeeoTipJar
 
@@ -865,6 +871,8 @@ private struct GiftLink: View {
     @ObservedObject var first: LeeoGiftStore
     @ObservedObject var last: LeeoGiftStore
     let gifts: [LeeoGiftStore]
+    /// 지금 짜임의 요금제 판 안에 설 때: 앞에 구분선을 달고 판 안쪽 여백을 준다.
+    var inPanel = false
     @State private var showSupport = false
 
     private var senders: [LeeoGiftStore] {
@@ -874,6 +882,7 @@ private struct GiftLink: View {
     var body: some View {
         let senders = self.senders
         if !senders.isEmpty {
+            if inPanel { RowDivider() }
             NavigationLink {
                 LeeoGiftPickerView<DalbitSpec>(gifts: senders, showsRedeemLink: false,
                                                onContactSupport: { showSupport = true })
@@ -887,6 +896,8 @@ private struct GiftLink: View {
             } label: {
                 Label(LeeoGiftText.sendEntry, systemImage: "gift")
             }
+            .padding(.horizontal, inPanel ? DS.Spacing.lg : 0)
+            .padding(.vertical, inPanel ? DS.Spacing.sm : 0)
         }
     }
 }

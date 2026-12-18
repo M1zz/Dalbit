@@ -251,6 +251,11 @@ struct SettingsView: View {
                     Text(LeeoShortcutsText.entry).foregroundColor(DS.Colors.textPrimary)
                 }
                 .listRowBackground(Color.clear)
+                // 내 데이터는 어디에 (LeeoKit)
+                NavigationLink { LeeoDataPromiseView<DalbitSpec>() } label: {
+                    Text(LeeoDataPromiseText.entry).foregroundColor(DS.Colors.textPrimary)
+                }
+                .listRowBackground(Color.clear)
                 // 앱 버전 — 7번 연속 누르면 개발자 도구가 아래에 드러난다
                 Button(action: versionTapped) {
                     HStack {
@@ -637,6 +642,20 @@ struct SettingsView: View {
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel(LeeoShortcutsText.entry)
+
+                divider()
+
+                // 내 데이터는 어디에 — 무엇이 어디에 있는지, 개발자에게 보내는 것을 끄는 스위치 (LeeoKit)
+                NavigationLink { LeeoDataPromiseView<DalbitSpec>() } label: {
+                    settingRow(icon: "lock.shield",
+                               iconColor: DS.Colors.accent,
+                               title: LeeoDataPromiseText.entry,
+                               subtitle: nil) {
+                        chevron()
+                    }
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(LeeoDataPromiseText.entry)
 
                 divider()
 

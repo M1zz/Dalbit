@@ -6,7 +6,7 @@
 //  그리고 위로 굴려 수면 타이머. 화면마다 손쉬운 사용 감사(performAccessibilityAudit)를 건다.
 //
 //  ⚠️ 첫 실행 안내·업데이트 소식·제스처 안내·팁은 시험을 가리므로 실행 인자로 '이미 봤다'를 넣는다.
-//     `-uiTesting` 은 앱이 CloudKit 보고를 건너뛰고(서명 없는 시뮬레이터 빌드 보호) 팁을 숨기는 표식이다.
+//     `-uiTesting` 은 앱이 CloudKit 보고를 건너뛰고(서명 없는 시뮬레이터 빌드 보호) 팁 · 업데이트 소식을 숨기는 표식이다.
 //
 
 import XCTest
@@ -23,7 +23,6 @@ final class DalbitUITests: XCTestCase {
             "-didShowOnboarding", "YES",
             "-didShowGestureCoach", "YES",
             "-didShowSwipeHint", "YES",
-            "-whatsNew.lastSeenVersion", "4.1.1",
             "-AppleLanguages", "(ko)",
             "-AppleLocale", "ko_KR"
         ]
@@ -93,8 +92,10 @@ final class DalbitUITests: XCTestCase {
         XCTAssertTrue(app.buttons["settings.review"].exists)
         try audit()
 
-        // 돌아와서 보관함 닫기 → 홈
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        // 돌아와서 보관함 닫기 → 홈. 뒤로 버튼이 화면 밖 타이머의 제목을 이름으로 쓰면 안 된다.
+        let back = app.navigationBars.buttons.element(boundBy: 0)
+        XCTAssertNotEqual(back.label, "수면 타이머")
+        back.tap()
         let close = app.buttons["library.close"]
         XCTAssertTrue(close.waitForExistence(timeout: 5))
         close.tap()

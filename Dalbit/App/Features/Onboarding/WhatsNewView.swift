@@ -16,7 +16,7 @@ import SwiftUI
 
 /// 이 안내가 소개하는 버전. 무관한 버전 올림에서는 다시 뜨지 않도록 앱 버전이 아니라 내용 기준으로 고정한다.
 enum WhatsNewContent {
-    static let version = "4.1.1"
+    static let version = "2026.51.1"
 
     /// 마지막으로 본 안내 버전을 담는 키 (`@AppStorage`).
     static let lastSeenKey = "whatsNew.lastSeenVersion"
@@ -30,16 +30,12 @@ enum WhatsNewContent {
 
     /// 이번 버전에 실제로 들어간, 쓰는 사람이 알아챌 만한 것만.
     static let items: [Item] = [
-        Item(id: "moon3d", symbol: "moon.stars.fill",
-             titleKey: L.WhatsNew.moonTitle, detailKey: L.WhatsNew.moonDetail),
-        Item(id: "dimming", symbol: "moon.zzz.fill",
-             titleKey: L.WhatsNew.dimTitle, detailKey: L.WhatsNew.dimDetail),
-        Item(id: "comfort", symbol: "accessibility",
-             titleKey: L.WhatsNew.comfortTitle, detailKey: L.WhatsNew.comfortDetail),
-        Item(id: "japanese", symbol: "character.bubble",
-             titleKey: L.WhatsNew.japaneseTitle, detailKey: L.WhatsNew.japaneseDetail),
-        Item(id: "contact", symbol: "envelope",
-             titleKey: L.WhatsNew.contactTitle, detailKey: L.WhatsNew.contactDetail)
+        Item(id: "bedtime", symbol: "bell.fill",
+             titleKey: L.Reminder.toggle, detailKey: L.WhatsNew.bedtimeDetail),
+        Item(id: "siri", symbol: "mic.fill",
+             titleKey: L.WhatsNew.siriTitle, detailKey: L.WhatsNew.siriDetail),
+        Item(id: "mac", symbol: "macbook",
+             titleKey: L.WhatsNew.macTitle, detailKey: L.WhatsNew.macDetail)
     ]
 }
 

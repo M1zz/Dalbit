@@ -32,8 +32,7 @@ struct TimerView: View {
             }
             .dsConstrainedWidth()
         }
-        .navigationTitle(L.Timer.sleepTimer.localized)
-        .navigationBarTitleDisplayMode(.inline)
+        // 제목을 달지 않는다 — 홈과 한 NavigationStack 에 있어, 달면 설정 · 소리 만들기의 뒤로 버튼 이름이 된다.
         .onAppear {
             isTimerRunning = timerManager.textTimer != nil && timerManager.remainingSeconds > 0
         }

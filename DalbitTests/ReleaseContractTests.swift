@@ -156,6 +156,29 @@ final class ReleaseContractTests: XCTestCase {
         }
     }
 
+    /// 소리 만들기의 배경 칸은 세 줄 · 글자 70% 까지 줄인다. 가장 좁은 아이폰(375pt)에서도 이름이 잘리면 안 된다 —
+    /// 'Space Cinematic I · II · III' 가 모두 'Space Cine…' 로 보여 구분되지 않았다(QA 2026-12-16).
+    func testBackgroundNamesFitTheStudioTile() throws {
+        let tile = (375 - DS.Spacing.screen * 2 - DS.Spacing.sm) / 2
+        let width = tile - DS.Spacing.sm * 2 - 40 - DS.Spacing.sm
+        let base = UIFont.systemFont(ofSize: 17 * 0.7, weight: .semibold)
+        let font = UIFont(descriptor: base.fontDescriptor.withDesign(.rounded) ?? base.fontDescriptor, size: 0)
+        let bundle = Bundle(for: CustomSoundViewModel.self)
+        let keys = [L.PresetSpace.Cinematic.name, L.PresetSpace.Cinematic2.name, L.PresetSpace.Cinematic3.name,
+                    L.PresetSpace.Ambient1.name, L.PresetSpace.Ambient2.name, L.PresetSpace.Ambient3.name,
+                    L.PresetSpace.Drift.name, L.PresetSpace.Shuttle.name, L.Background.meditation]
+        for lang in bundle.localizations where lang != "Base" {
+            let lproj = try XCTUnwrap(bundle.path(forResource: lang, ofType: "lproj").flatMap(Bundle.init(path:)))
+            for key in keys {
+                let name = lproj.localizedString(forKey: key, value: nil, table: nil)
+                let height = (name as NSString).boundingRect(
+                    with: CGSize(width: width, height: .greatestFiniteMagnitude),
+                    options: .usesLineFragmentOrigin, attributes: [.font: font], context: nil).height
+                XCTAssertLessThanOrEqual(height, font.lineHeight * 3 + 1, "\(lang): '\(name)' 이 세 줄을 넘는다")
+            }
+        }
+    }
+
     // MARK: - 지역 맞춤 표기
 
     func testAlarmTimeFollowsLocaleClock() {

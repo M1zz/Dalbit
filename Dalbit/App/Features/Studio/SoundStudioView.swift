@@ -189,7 +189,8 @@ struct SoundStudioView: View {
                 Text(name)
                     .font(DS.Font.headline())
                     .foregroundColor(selected ? DS.Colors.onAccent : DS.Colors.textPrimary)
-                    .lineLimit(1)
+                    .multilineTextAlignment(.leading)
+                    .lineLimit(3)
                     .minimumScaleFactor(0.7)
                 Spacer(minLength: 0)
                 if selected && differentiateWithoutColor {

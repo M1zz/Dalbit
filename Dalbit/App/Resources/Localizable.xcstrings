@@ -46540,7 +46540,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Στην απεραντοσύνη του διαστήματος"
+            "value" : "Αιώρηση στο διάστημα"
           }
         },
         "fi" : {
@@ -88093,1482 +88093,747 @@
         }
       }
     },
-    "whats_new.moon.title" : {
+    "whats_new.bedtime.detail" : {
+      "extractionState" : "manual",
       "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The moon is now a 3D sphere"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "月が立体的な球体になりました"
-          }
-        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "달이 입체적인 구체가 되었어요"
+            "value" : "설정에서 시각을 정해 두면 마지막으로 들은 소리를 알려 줘요. 알림을 누르면 바로 흘러나와요."
           }
         },
-        "en-GB" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The moon is now a 3D sphere"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "月亮变成了立体的球体"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "月亮變成立體的球體了"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Луна стала объёмным шаром"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La luna ahora es una esfera en 3D"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Mond ist jetzt eine 3D-Kugel"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La lune devient une sphère en 3D"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La luna è ora una sfera in 3D"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A lua agora é uma esfera 3D"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ดวงจันทร์กลายเป็นทรงกลมสามมิติ"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mặt trăng giờ là một khối cầu 3D"
+            "value" : "Pick a time in Settings and Dalbit suggests the last sound you played. Tap the notification to start it."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Měsíc je nyní trojrozměrná koule"
+            "value" : "V nastavení si zvolte čas a aplikace vám připomene poslední poslouchaný zvuk. Klepnutím na oznámení ho spustíte."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Månen er nu en 3D-kugle"
+            "value" : "Vælg et tidspunkt i indstillingerne, og få foreslået den sidste lyd, du hørte. Tryk på notifikationen for at afspille den."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lege in den Einstellungen eine Uhrzeit fest und du wirst an deinen letzten Klang erinnert. Tippe auf die Mitteilung, um ihn abzuspielen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το φεγγάρι είναι πλέον τρισδιάστατη σφαίρα"
+            "value" : "Ορίστε μια ώρα στις ρυθμίσεις και θα σας προταθεί ο τελευταίος ήχος που ακούσατε. Αγγίξτε την ειδοποίηση για να ξεκινήσει."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pick a time in Settings and Dalbit suggests the last sound you played. Tap the notification to start it."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige una hora en Ajustes y te propondremos el último sonido que escuchaste. Toca la notificación para reproducirlo."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kuusta tuli kolmiulotteinen pallo"
+            "value" : "Valitse aika asetuksista, niin saat ehdotuksen viimeksi kuuntelemastasi äänestä. Aloita toisto napauttamalla ilmoitusta."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez une heure dans les réglages et retrouvez le dernier son écouté. Touchez la notification pour le lancer."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bulan kini berbentuk bola 3D"
+            "value" : "Pilih waktu di Pengaturan, dan suara terakhir yang Anda dengar akan disarankan. Ketuk notifikasi untuk memutarnya."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli un orario nelle impostazioni e ti verrà proposto l’ultimo suono ascoltato. Tocca la notifica per avviarlo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定で時刻を決めておくと、最後に聴いた音をお知らせします。通知をタップするとすぐに流れます。"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Månen er nå en 3D-kule"
+            "value" : "Velg et tidspunkt i innstillingene, så får du forslag om den siste lyden du hørte på. Trykk på varselet for å spille den av."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "De maan is nu een 3D-bol"
+            "value" : "Kies een tijd in de instellingen en krijg het laatst beluisterde geluid voorgesteld. Tik op de melding om het af te spelen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Księżyc stał się trójwymiarową kulą"
+            "value" : "Wybierz godzinę w ustawieniach, a aplikacja podpowie ostatnio słuchany dźwięk. Stuknij powiadomienie, aby go włączyć."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escolha um horário nos Ajustes e receba a sugestão do último som que ouviu. Toque na notificação para tocar."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите время в настройках, и приложение предложит последний звук. Нажмите на уведомление, чтобы включить его."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Månen är nu en 3D-sfär"
+            "value" : "Välj en tid i inställningarna så föreslås ljudet du senast lyssnade på. Tryck på notisen för att spela upp det."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตั้งเวลาไว้ในการตั้งค่า แล้วแอปจะแนะนำเสียงล่าสุดที่คุณฟัง แตะการแจ้งเตือนเพื่อเปิดฟังได้เลย"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ay artık üç boyutlu bir küre"
+            "value" : "Ayarlardan bir saat seçin, en son dinlediğiniz ses önerilsin. Çalmak için bildirime dokunun."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn giờ trong Cài đặt, ứng dụng sẽ gợi ý âm thanh bạn nghe gần nhất. Chạm vào thông báo để phát ngay."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在设置中选好时间，就会提醒你上次听的声音。点一下通知即可播放。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在設定中選好時間，就會提醒你上次聽的聲音。點一下通知即可播放。"
           }
         }
       }
     },
-    "whats_new.moon.detail" : {
+    "whats_new.siri.title" : {
+      "extractionState" : "manual",
       "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "You can see its craters as it slowly turns and drifts across the night sky."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "クレーターが見え、ゆっくり自転しながら夜空を漂います。"
-          }
-        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "분화구가 보이고, 아주 천천히 자전하며 밤하늘을 떠다녀요."
+            "value" : "Siri에게 빗소리 30분 틀어 달라고 말해요"
           }
         },
-        "en-GB" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "You can see its craters as it slowly turns and drifts across the night sky."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "能看见环形山，还会非常缓慢地自转，漂浮在夜空中。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "看得見環形山，並且緩緩自轉，在夜空中漂浮。"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Видны кратеры: она медленно вращается и плывёт по ночному небу."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se ven sus cráteres mientras gira muy despacio y flota por el cielo nocturno."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Du siehst seine Krater, während er sich langsam dreht und über den Nachthimmel schwebt."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "On y voit les cratères, et elle tourne lentement en flottant dans le ciel nocturne."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Si vedono i crateri mentre ruota lentamente e fluttua nel cielo notturno."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dá para ver as crateras enquanto ela gira devagar e flutua pelo céu noturno."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "มองเห็นหลุมบนผิวดวงจันทร์ ขณะที่หมุนช้า ๆ และล่องลอยไปบนท้องฟ้ายามค่ำคืน"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bạn sẽ thấy các miệng hố khi mặt trăng chầm chậm xoay và trôi qua bầu trời đêm."
+            "value" : "Ask Siri to play rain for 30 minutes"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vidíte jeho krátery, jak se pomalu otáčí a pluje noční oblohou."
+            "value" : "Požádejte Siri o 30 minut deště"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du kan se dens kratere, mens den langsomt drejer og driver over nattehimlen."
+            "value" : "Bed Siri om 30 minutters regn"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitte Siri um 30 Minuten Regen"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Βλέπετε τους κρατήρες του καθώς γυρίζει αργά και παρασύρεται στον νυχτερινό ουρανό."
+            "value" : "Ζητήστε από το Siri 30 λεπτά βροχής"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ask Siri to play rain for 30 minutes"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pide a Siri 30 minutos de lluvia"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kraatterit näkyvät, kun se pyörii hitaasti ja ajelehtii yötaivaalla."
+            "value" : "Pyydä Siriltä 30 minuuttia sadetta"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demandez à Siri 30 minutes de pluie"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kawahnya terlihat saat bulan berputar pelan dan melayang melintasi langit malam."
+            "value" : "Minta Siri memutar suara hujan 30 menit"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiedi a Siri 30 minuti di pioggia"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siriに頼んで雨音を30分だけ流せます"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du ser kraterne mens den langsomt roterer og driver over nattehimmelen."
+            "value" : "Be Siri om 30 minutter med regn"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Je ziet de kraters terwijl hij langzaam draait en over de nachthemel drijft."
+            "value" : "Vraag Siri om 30 minuten regen"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widać na nim kratery, a on bardzo powoli się obraca i dryfuje po nocnym niebie."
+            "value" : "Poproś Siri o 30 minut deszczu"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peça à Siri 30 minutos de chuva"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siri включит шум дождя на 30 минут"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du ser kratrarna när den sakta snurrar och glider över natthimlen."
+            "value" : "Be Siri om 30 minuters regn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บอก Siri ให้เปิดเสียงฝน 30 นาที"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kraterleri görünüyor; çok yavaş dönerek gece gökyüzünde süzülüyor."
+            "value" : "Siri’den 30 dakika yağmur sesi isteyin"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bảo Siri phát tiếng mưa trong 30 phút"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "让 Siri 播放 30 分钟雨声"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請 Siri 播放 30 分鐘雨聲"
           }
         }
       }
     },
-    "whats_new.dim.title" : {
+    "whats_new.siri.detail" : {
+      "extractionState" : "manual",
       "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The screen dims when left alone"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "触らずにいると画面が暗くなります"
-          }
-        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "가만히 두면 화면이 어두워져요"
+            "value" : "앱을 열지 않아도 소리와 타이머가 시작돼요"
           }
         },
-        "en-GB" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The screen dims when left alone"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "放着不管，屏幕会变暗"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "閒置時螢幕會自動變暗"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Экран темнеет, если его не трогать"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La pantalla se atenúa si no la tocas"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Bildschirm dunkelt ab, wenn du ihn nicht berührst"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L’écran s’assombrit quand on n’y touche pas"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lo schermo si attenua se lo lasci stare"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A tela escurece quando fica parada"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ปล่อยไว้เฉย ๆ หน้าจอจะมืดลง"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Màn hình tối dần khi để yên"
+            "value" : "Starts playing without opening the app"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Displej se bez doteku ztlumí"
+            "value" : "Přehrávání začne i bez otevření aplikace"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skærmen dæmpes, når du lader den være"
+            "value" : "Lyden starter uden at åbne appen"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startet, ohne die App zu öffnen"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Η οθόνη σκουραίνει όταν την αφήνετε"
+            "value" : "Ξεκινά χωρίς να ανοίξετε την εφαρμογή"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starts playing without opening the app"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empieza a sonar sin abrir la app"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Näyttö himmenee, kun et koske siihen"
+            "value" : "Toisto alkaa avaamatta appia"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La lecture démarre sans ouvrir l’app"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Layar meredup saat dibiarkan"
+            "value" : "Mulai diputar tanpa membuka app"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La riproduzione parte senza aprire l’app"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリを開かなくても再生が始まります"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skjermen dimmes når du lar den være"
+            "value" : "Lyden starter uten å åpne appen"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Het scherm dimt als je niets aanraakt"
+            "value" : "Het geluid start zonder de app te openen"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ekran przyciemnia się, gdy go nie dotykasz"
+            "value" : "Dźwięk rusza bez otwierania aplikacji"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O som começa sem abrir o app"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Звук запускается без открытия приложения"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skärmen dämpas när du låter den vara"
+            "value" : "Ljudet startar utan att du öppnar appen"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เริ่มเล่นได้โดยไม่ต้องเปิดแอป"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dokunmazsanız ekran kararır"
+            "value" : "Uygulamayı açmadan çalmaya başlar"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phát ngay mà không cần mở ứng dụng"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无需打开 App 就能开始播放"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不必打開 App 就能開始播放"
           }
         }
       }
     },
-    "whats_new.dim.detail" : {
+    "whats_new.mac.title" : {
+      "extractionState" : "manual",
       "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "It fades gently so it won’t glare while you fall asleep, and brightens again at a touch. You can turn it off under Display in Settings."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "眠りにつくあいだまぶしくないよう少しずつ暗くなり、触れると元に戻ります。設定の「画面」でオフにできます。"
-          }
-        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "잠드는 동안 눈부시지 않게 서서히 어두워지고, 만지면 다시 밝아져요. 설정의 화면에서 끌 수 있어요."
+            "value" : "이제 Mac에서도 들을 수 있어요"
           }
         },
-        "en-GB" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "It fades gently so it won’t glare while you fall asleep, and brightens again at a touch. You can turn it off under Display in Settings."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "入睡时屏幕会慢慢变暗，不再刺眼，一碰又会亮起。可以在设置的“显示”中关闭。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "入睡時會慢慢變暗，不會刺眼，碰一下又會恢復明亮。可在設定的「顯示」中關閉。"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Он плавно гаснет, чтобы не слепить, пока вы засыпаете, и снова светлеет от касания. Отключить можно в «Настройки» → «Экран»."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se oscurece poco a poco para no deslumbrarte mientras te duermes y vuelve a iluminarse al tocarla. Puedes desactivarlo en Pantalla, dentro de Ajustes."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Er wird sanft dunkler, damit er beim Einschlafen nicht blendet, und bei Berührung wieder heller. In den Einstellungen unter „Anzeige“ lässt es sich ausschalten."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il baisse en douceur pour ne pas éblouir pendant que vous vous endormez, et se rallume au toucher. Désactivable dans Réglages, sous Affichage."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sfuma piano per non abbagliarti mentre ti addormenti e torna luminoso al tocco. Puoi disattivarlo in Impostazioni, sotto Schermo."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ela escurece aos poucos para não ofuscar enquanto você pega no sono e volta a clarear ao toque. Dá para desativar em Tela, nos Ajustes."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "หน้าจอค่อย ๆ หรี่ลงไม่ให้แสบตาตอนกำลังหลับ และสว่างขึ้นอีกครั้งเมื่อสัมผัส ปิดได้ที่การแสดงผลในการตั้งค่า"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Màn hình mờ dần để không chói mắt lúc bạn thiếp đi, và sáng lại khi bạn chạm vào. Bạn có thể tắt trong Màn hình ở Cài đặt."
+            "value" : "Now on Mac too"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pozvolna ztmavne, aby vás při usínání nerušil, a dotykem se opět rozjasní. Vypnout ho můžete v Nastavení v části Displej."
+            "value" : "Nově i na Macu"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Den toner blidt ned, så den ikke blænder, mens du falder i søvn, og bliver lys igen, når du rører den. Du kan slå det fra under Skærm i Indstillinger."
+            "value" : "Nu også på Mac"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jetzt auch auf dem Mac"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σβήνει απαλά ώστε να μην θαμπώνει καθώς αποκοιμιέστε και φωτίζει ξανά με ένα άγγιγμα. Μπορείτε να το απενεργοποιήσετε στις Ρυθμίσεις, στην ενότητα Οθόνη."
+            "value" : "Τώρα και σε Mac"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Now on Mac too"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ahora también en Mac"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se himmenee hiljalleen, ettei häikäise nukahtaessasi, ja kirkastuu taas kosketuksesta. Asetusten Näyttö-osiossa sen voi poistaa käytöstä."
+            "value" : "Nyt myös Macilla"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Désormais aussi sur Mac"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Layar memudar lembut agar tidak menyilaukan saat kamu terlelap, dan terang lagi saat disentuh. Bisa dimatikan di Tampilan pada Pengaturan."
+            "value" : "Kini ada di Mac"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ora anche su Mac"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Macでも聴けるようになりました"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Den toner sakte ned så den ikke blender mens du sovner, og blir lys igjen når du berører den. Du kan slå det av under Skjerm i Innstillinger."
+            "value" : "Nå også på Mac"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Het dimt rustig, zodat het niet verblindt terwijl je indommelt, en wordt bij aanraking weer helder. Je kunt dit uitzetten onder Weergave in Instellingen."
+            "value" : "Nu ook op de Mac"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przyciemnia się powoli, żeby nie raził podczas zasypiania, a po dotknięciu znów się rozjaśnia. Wyłączysz to w Ustawieniach, w sekcji Ekran."
+            "value" : "Teraz także na Macu"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agora também no Mac"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Теперь и на Mac"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Den tonas ner sakta så att den inte bländar när du somnar, och lyser upp igen vid en beröring. Du kan stänga av det under Skärm i Inställningar."
+            "value" : "Nu även på Mac"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ฟังบน Mac ได้แล้ว"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uykuya dalarken gözünüzü almasın diye yavaşça kararır, dokunduğunuzda yeniden aydınlanır. Ayarlar'daki Ekran bölümünden kapatabilirsiniz."
+            "value" : "Artık Mac'te de"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giờ đã có trên Mac"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "现在也能在 Mac 上收听"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在也能在 Mac 上聆聽"
           }
         }
       }
     },
-    "whats_new.comfort.title" : {
+    "whats_new.mac.detail" : {
+      "extractionState" : "manual",
       "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Follows your Accessibility settings"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "アクセシビリティ設定に合わせます"
-          }
-        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "손쉬운 사용 설정을 따라요"
+            "value" : "메뉴 막대에서 소리를 켜고 음량을 맞춰요"
           }
         },
-        "en-GB" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Follows your Accessibility settings"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "遵循你的辅助功能设置"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "遵循你的輔助使用設定"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Учитываются настройки универсального доступа"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Respeta tus ajustes de accesibilidad"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Folgt deinen Bedienungshilfen"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Respecte vos réglages d’accessibilité"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Segue le tue impostazioni di Accessibilità"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Respeita seus ajustes de Acessibilidade"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ทำตามการตั้งค่าการช่วยการเข้าถึง"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Theo cài đặt Trợ năng của bạn"
+            "value" : "Play and adjust sounds from the menu bar"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Respektuje nastavení Zpřístupnění"
+            "value" : "Zvuky a hlasitost z řádku nabídek"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Følger dine indstillinger for Tilgængelighed"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ακολουθεί τις ρυθμίσεις προσβασιμότητας"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Noudattaa saavutettavuusasetuksiasi"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mengikuti pengaturan Aksesibilitas"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Følger tilgjengelighetsinnstillingene dine"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Volgt je instellingen voor Toegankelijkheid"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uwzględnia Twoje ustawienia dostępności"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Följer dina inställningar för hjälpmedel"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Erişilebilirlik ayarlarınıza uyar"
-          }
-        }
-      }
-    },
-    "whats_new.comfort.detail" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "With Reduce Motion on, the stars and comets hold still. Increase Contrast and Reduce Transparency make text and panels easier to read."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "「視差効果を減らす」をオンにすると星や彗星が止まり、「コントラストを上げる」「透明度を下げる」で文字と背景がくっきりします。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "동작 줄이기를 켜면 별과 혜성이 멈추고, 대비 증가와 투명도 줄이기를 켜면 글자와 배경이 또렷해져요."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "With Reduce Motion on, the stars and comets hold still. Increase Contrast and Reduce Transparency make text and panels easier to read."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "开启“减弱动态效果”后，星星和彗星会静止；开启“增强对比度”和“降低透明度”后，文字和背景会更清晰。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開啟「減少動態效果」後，星星與彗星會靜止；開啟「提高對比」與「降低透明度」後，文字與背景會更清楚。"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "С включённым «Уменьшением движения» звёзды и кометы замирают, а «Повышенный контраст» и «Уменьшение прозрачности» делают текст и панели чётче."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Con «Reducir movimiento» activado, las estrellas y los cometas se quedan quietos. «Aumentar contraste» y «Reducir transparencia» hacen que el texto y los paneles se vean mejor."
+            "value" : "Lyde og lydstyrke fra menulinjen"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mit „Bewegung reduzieren“ stehen Sterne und Kometen still. „Kontrast erhöhen“ und „Transparenz reduzieren“ machen Text und Flächen besser lesbar."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Avec Réduire les animations, les étoiles et les comètes restent immobiles. Augmenter le contraste et Réduire la transparence rendent textes et panneaux plus lisibles."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Con Riduci movimento attivo, stelle e comete restano ferme. Aumenta contrasto e Riduci trasparenza rendono testi e pannelli più leggibili."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Com Reduzir Movimento ativado, estrelas e cometas ficam parados. Aumentar Contraste e Reduzir Transparência deixam textos e painéis mais fáceis de ler."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เมื่อเปิดลดการเคลื่อนไหว ดาวและดาวหางจะหยุดนิ่ง และเมื่อเปิดเพิ่มคอนทราสต์กับลดความโปร่งใส ตัวอักษรและพื้นหลังจะอ่านง่ายขึ้น"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Khi bật Giảm chuyển động, sao và sao chổi sẽ đứng yên. Tăng độ tương phản và Giảm độ trong suốt giúp chữ và nền dễ đọc hơn."
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se zapnutým Omezením pohybu hvězdy a komety zůstanou stát. Zvýšený kontrast a Omezení průhlednosti zpřehlední text i panely."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Når Reducer bevægelse er slået til, står stjerner og kometer stille. Øg kontrast og Reducer gennemsigtighed gør tekst og paneler lettere at læse."
+            "value" : "Klänge und Lautstärke in der Menüleiste"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Με ενεργή τη Μείωση κίνησης, τα αστέρια και οι κομήτες μένουν ακίνητοι. Η Αύξηση αντίθεσης και η Μείωση διαφάνειας κάνουν το κείμενο και τα πάνελ πιο ευανάγνωστα."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kun Vähennä liikettä on päällä, tähdet ja komeetat pysyvät paikallaan. Lisää kontrastia ja Vähennä läpinäkyvyyttä tekevät tekstistä ja paneeleista selkeämpiä."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Saat Kurangi Gerakan aktif, bintang dan komet diam. Tingkatkan Kontras dan Kurangi Transparansi membuat teks dan panel lebih mudah dibaca."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Med Reduser bevegelse på står stjerner og kometer stille. Øk kontrast og Reduser gjennomsiktighet gjør tekst og flater lettere å lese."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Met Verminder beweging aan blijven de sterren en kometen stil. Verhoog contrast en Verminder transparantie maken tekst en vlakken beter leesbaar."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Po włączeniu ograniczenia ruchu gwiazdy i komety się zatrzymują, a zwiększony kontrast i ograniczenie przezroczystości poprawiają czytelność tekstu i paneli."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Med Minska rörelser på står stjärnorna och kometerna stilla. Öka kontrast och Minska transparens gör text och paneler tydligare."
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hareketi Azalt açıkken yıldızlar ve kuyruklu yıldızlar durur; Kontrastı Artır ve Saydamlığı Azalt ise yazıları ve panelleri daha net yapar."
-          }
-        }
-      }
-    },
-    "whats_new.japanese.title" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Now available in Japanese"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "日本語に対応しました"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "일본어로도 쓸 수 있어요"
+            "value" : "Ήχοι και ένταση από τη γραμμή μενού"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Now available in Japanese"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "现在也可以使用简体中文了"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "現在也支援日文"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Теперь и на русском"
+            "value" : "Play and adjust sounds from the menu bar"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ya disponible en japonés"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jetzt auch auf Japanisch"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disponible en japonais"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ora anche in italiano"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agora também em português"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ใช้เป็นภาษาไทยได้แล้ว"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Giờ đã có tiếng Nhật"
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nově i v japonštině"
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nu også på dansk"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Διαθέσιμο πλέον στα ιαπωνικά"
+            "value" : "Sonido y volumen en la barra de menús"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nyt myös suomeksi"
+            "value" : "Äänet ja voimakkuus valikkoriviltä"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sons et volume depuis la barre des menus"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kini tersedia dalam bahasa Indonesia"
+            "value" : "Putar suara dan atur volume di bar menu"
           }
         },
-        "nb" : {
+        "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nå også på japansk"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nu ook beschikbaar in het Nederlands"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dostępny także po japońsku"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nu finns Dalbit även på svenska"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Artık Türkçe de var"
-          }
-        }
-      }
-    },
-    "whats_new.japanese.detail" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Set your device to Japanese and Dalbit follows."
+            "value" : "Suoni e volume dalla barra dei menu"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "端末の言語を日本語にすると、Dalbitも日本語で表示されます。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "기기 언어를 일본어로 두면 달빛도 일본어로 보여요."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Set your device to Japanese and Dalbit follows."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "把设备语言设为简体中文，Dalbit 也会跟着显示中文。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "把裝置語言設為日文，Dalbit 也會跟著顯示日文。"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выберите на устройстве русский язык — и Dalbit заговорит по-русски."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pon tu dispositivo en japonés y Dalbit se mostrará en japonés."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stell dein Gerät auf Japanisch, und Dalbit folgt."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Réglez votre appareil en japonais, et Dalbit suit."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Imposta il dispositivo in italiano e anche Dalbit si adegua."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deixe o idioma do aparelho em português e o Dalbit acompanha."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ตั้งภาษาของเครื่องเป็นภาษาไทย Dalbit ก็จะเป็นภาษาไทยตาม"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đặt ngôn ngữ thiết bị là tiếng Nhật, Dalbit sẽ hiển thị bằng tiếng Nhật."
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nastavte v zařízení japonštinu a Dalbit se přepne s ním."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sæt din enhed til dansk, så følger Dalbit med."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ορίστε τη συσκευή σας στα ιαπωνικά και το Dalbit ακολουθεί."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aseta laitteen kieleksi suomi, niin Dalbit seuraa perässä."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Atur perangkatmu ke bahasa Indonesia dan Dalbit akan mengikuti."
+            "value" : "メニューバーで音の再生と音量調整"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sett enheten til japansk, så følger Dalbit etter."
+            "value" : "Lyder og volum fra menylinjen"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zet je toestel op Nederlands en Dalbit volgt."
+            "value" : "Geluiden en volume vanuit de menubalk"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ustaw język urządzenia na japoński, a Dalbit pójdzie w jego ślady."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ställ in enheten på svenska så följer Dalbit med."
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cihaz dilini Türkçe yaparsanız Dalbit da Türkçe görünür."
-          }
-        }
-      }
-    },
-    "whats_new.contact.title" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Reach the developer directly"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開発者に直接届きます"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "개발자에게 바로 닿아요"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Reach the developer directly"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可以直接联系开发者"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "直接聯絡開發者"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Связь с разработчиком напрямую"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Habla directamente con el desarrollador"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Direkter Draht zum Entwickler"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Un accès direct au développeur"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Contatta direttamente lo sviluppatore"
+            "value" : "Dźwięki i głośność z paska menu"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fale direto com o desenvolvedor"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ติดต่อผู้พัฒนาได้ทันที"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Liên hệ trực tiếp nhà phát triển"
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vývojáře zastihnete přímo"
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kontakt udvikleren direkte"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Επικοινωνήστε απευθείας με τον προγραμματιστή"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tavoitat kehittäjän suoraan"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hubungi pengembang langsung"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kontakt utvikleren direkte"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Neem direct contact op met de ontwikkelaar"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Masz bezpośredni kontakt z twórcą"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nå utvecklaren direkt"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geliştiriciye doğrudan ulaşın"
-          }
-        }
-      }
-    },
-    "whats_new.contact.detail" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Send an email or write an App Store review from Settings. You can also redeem App Store offer codes on the subscription screen."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定からメールを送ったり、App Storeにレビューを書いたりできます。サブスクリプション画面ではApp Storeのオファーコードも使えます。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설정에서 메일을 보내거나 App Store 리뷰를 남길 수 있어요. 구독 화면에서는 App Store 오퍼 코드도 쓸 수 있어요."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Send an email or write an App Store review from Settings. You can also redeem App Store offer codes on the subscription screen."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可以在设置中发送邮件，或写 App Store 评价。在订阅页面还能兑换 App Store 优惠码。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可以在設定中寄信，或到 App Store 留下評論。在訂閱畫面也能兌換 App Store 優惠代碼。"
+            "value" : "Sons e volume direto na barra de menus"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Из настроек можно написать на почту или оставить отзыв в App Store. На экране подписки теперь можно ввести и промокод App Store."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Desde Ajustes puedes enviar un correo o escribir una reseña en el App Store. En la pantalla de suscripción también puedes canjear códigos de oferta del App Store."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schreib uns in den Einstellungen eine E-Mail oder eine Bewertung im App Store. Auf dem Abo-Bildschirm kannst du auch App-Store-Angebotscodes einlösen."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Envoyez un e-mail ou laissez un avis App Store depuis les Réglages. Vous pouvez aussi utiliser un code d’offre App Store sur l’écran d’abonnement."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Da Impostazioni puoi scrivere un’email o lasciare una recensione sull’App Store. Nella schermata dell’abbonamento puoi anche usare i codici offerta dell’App Store."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Envie um e-mail ou escreva uma avaliação na App Store pelos Ajustes. Na tela de assinatura, você também pode resgatar códigos de oferta da App Store."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ส่งอีเมลหรือเขียนรีวิว App Store ได้จากการตั้งค่า และที่หน้าสมัครสมาชิกยังใช้โค้ดข้อเสนอ App Store ได้ด้วย"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bạn có thể gửi email hoặc viết đánh giá trên App Store ngay trong Cài đặt. Ở màn hình đăng ký, bạn cũng dùng được mã ưu đãi của App Store."
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "V Nastavení můžete poslat e-mail nebo napsat recenzi do App Store. Na obrazovce předplatného lze také uplatnit kódy nabídek z App Store."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Send en mail eller skriv en anmeldelse i App Store fra Indstillinger. På abonnementsskærmen kan du også indløse tilbudskoder fra App Store."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Στείλτε email ή γράψτε κριτική στο App Store από τις Ρυθμίσεις. Στην οθόνη συνδρομής μπορείτε επίσης να εξαργυρώσετε κωδικούς προσφοράς του App Store."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Voit lähettää sähköpostia tai kirjoittaa App Store -arvostelun asetuksista. Tilausnäkymässä voi myös lunastaa App Storen tarjouskoodeja."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kirim email atau tulis ulasan App Store dari Pengaturan. Kamu juga bisa menukar kode penawaran App Store di layar langganan."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Send en e-post eller skriv en anmeldelse i App Store fra Innstillinger. På abonnementsskjermen kan du også løse inn tilbudskoder fra App Store."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stuur een e-mail of schrijf een App Store-recensie vanuit Instellingen. Op het abonnementsscherm kun je ook App Store-aanbiedingscodes inwisselen."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "W Ustawieniach możesz wysłać e-mail albo napisać recenzję w App Store. Na ekranie subskrypcji zrealizujesz też kody ofert z App Store."
+            "value" : "Звуки и громкость в строке меню"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skicka ett mejl eller skriv en recension i App Store från Inställningar. På prenumerationsskärmen kan du också lösa in erbjudandekoder från App Store."
+            "value" : "Ljud och volym från menyraden"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดเสียงและปรับระดับเสียงจากแถบเมนู"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ayarlar'dan e-posta gönderebilir ya da App Store'da yorum yazabilirsiniz. Abonelik ekranında App Store teklif kodlarını da kullanabilirsiniz."
+            "value" : "Sesleri menü çubuğundan açıp ayarlayın"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật âm và chỉnh âm lượng từ thanh menu"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在菜单栏播放声音并调节音量"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在選單列播放聲音並調整音量"
           }
         }
       }

@@ -869,16 +869,11 @@ enum L {
         static let subtitle = "whats_new.subtitle"           // %@ = 버전
         static let done = "whats_new.done"
         static let entry = "whats_new.entry"
-        static let moonTitle = "whats_new.moon.title"
-        static let moonDetail = "whats_new.moon.detail"
-        static let dimTitle = "whats_new.dim.title"
-        static let dimDetail = "whats_new.dim.detail"
-        static let comfortTitle = "whats_new.comfort.title"
-        static let comfortDetail = "whats_new.comfort.detail"
-        static let japaneseTitle = "whats_new.japanese.title"
-        static let japaneseDetail = "whats_new.japanese.detail"
-        static let contactTitle = "whats_new.contact.title"
-        static let contactDetail = "whats_new.contact.detail"
+        static let bedtimeDetail = "whats_new.bedtime.detail"
+        static let siriTitle = "whats_new.siri.title"
+        static let siriDetail = "whats_new.siri.detail"
+        static let macTitle = "whats_new.mac.title"
+        static let macDetail = "whats_new.mac.detail"
     }
 
     // MARK: - Support (설정 ▸ 지원 — 메일·리뷰)

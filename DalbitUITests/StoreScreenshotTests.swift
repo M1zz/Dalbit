@@ -47,7 +47,6 @@ final class StoreScreenshotTests: XCTestCase {
             "-didShowOnboarding", "YES",
             "-didShowGestureCoach", "YES",
             "-didShowSwipeHint", "YES",
-            "-whatsNew.lastSeenVersion", "4.1.1",
             // 바쁜 기기에서는 첫 화면까지 45초가 넘어 화면이 저절로 어두워진 채로 찍힌다.
             "-idleDimmingEnabled", "NO",
             "-AppleLanguages", "(\(lang))",

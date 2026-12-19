@@ -69,7 +69,8 @@ extension MainTabView {
         switch WhatsNewGate.decide(hasCompletedOnboarding: didShowOnboarding,
                                    lastSeenVersion: lastSeenWhatsNew) {
         case .markSeenSilently: lastSeenWhatsNew = WhatsNewContent.version
-        case .show: showWhatsNew = true
+        // UI 시험에서는 화면을 가리지 않는다 — 팁과 같은 표식을 따른다(DalbitApp).
+        case .show: showWhatsNew = !ProcessInfo.processInfo.arguments.contains("-uiTesting")
         case .nothing: break
         }
     }

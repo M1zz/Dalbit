@@ -207,6 +207,10 @@ struct SettingsView: View {
                 toggleRow(L.Settings.idleDim.localized,
                           hint: L.Settings.idleDimHint.localized,
                           isOn: $idleDimmingEnabled)
+                // 정한 잠잘 시간에 마지막 소리를 권하는 알림 — 무료 (→ ComebackReminder.swift)
+                ComebackReminderRows(title: LocalizedStringKey(L.Reminder.toggle))
+                    .foregroundColor(DS.Colors.textPrimary)
+                    .listRowBackground(Color.clear)
             }
 
             Section {
@@ -441,6 +445,16 @@ struct SettingsView: View {
             .accessibilityElement(children: .combine)
             .accessibilityLabel(L.Settings.idleDim.localized)
             .accessibilityValue(idleDimmingEnabled ? L.Common.on.localized : L.Common.off.localized)
+            .dsGlassPanel(radius: DS.Radius.md)
+
+            // 정한 잠잘 시간에 마지막 소리를 권하는 알림 — 무료 (→ ComebackReminder.swift)
+            VStack(alignment: .leading, spacing: DS.Spacing.sm) {
+                ComebackReminderRows(title: LocalizedStringKey(L.Reminder.toggle))
+            }
+            .font(DS.Font.subhead().weight(.semibold))
+            .foregroundColor(DS.Colors.textPrimary)
+            .tint(DS.Colors.accent)
+            .padding(DS.Spacing.md)
             .dsGlassPanel(radius: DS.Radius.md)
         }
     }

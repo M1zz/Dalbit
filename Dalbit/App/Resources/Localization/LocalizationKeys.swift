@@ -788,6 +788,14 @@ enum L {
     }
 
     // MARK: - Roadmap (앞으로 만들 기능 — 원본: Features/Settings/DalbitRoadmap.swift)
+    // MARK: - Reminder (정한 잠잘 시간 알림)
+    enum Reminder {
+        static let toggle = "reminder.bedtime"
+        static let title = "reminder.title"
+        static let bodySound = "reminder.body_sound"
+        static let bodyGeneric = "reminder.body_generic"
+    }
+
     enum Roadmap {
         static let entry = "roadmap.entry"
         static let entryHint = "roadmap.entry_hint"

@@ -8,6 +8,7 @@
 import SwiftUI
 import TipKit
 import LeeoKit
+import UserNotifications
 
 @main
 struct DalbitApp: App {
@@ -61,6 +62,11 @@ struct DalbitApp: App {
         // 설치 스냅샷 갱신. "사람이 앱을 열었다"는 신호는 여기 두지 않는다 —
         // 알람·백그라운드 오디오로 깨어난 경우에도 이 경로는 돌기 때문이다.
         UsageReportingService.reportProcessStart()
+
+        #if os(iOS)
+        // 정한 잠잘 시간 알림을 누르면 마지막 소리를 튼다 (→ ComebackReminder.swift).
+        UNUserNotificationCenter.current().delegate = ComebackReminderDelegate.shared
+        #endif
 
         #if os(macOS)
         // 맥은 메뉴 막대가 먼저 열린다 — 아이폰 홈 화면이 하던 소리 목록 준비를 여기서 한다.
@@ -149,6 +155,8 @@ struct DalbitApp: App {
             if phase == .active { UsageReportingService.reportForegroundOpen() }
             // Siri · Spotlight 가 내가 만든 소리를 이름으로 찾게 다시 색인한다.
             if phase == .active || phase == .background { Task { await DalbitSoundEntity.reindex() } }
+            // 잠잘 시간 알림의 본문을 마지막으로 들은 소리로 다시 쓴다.
+            if phase == .background { ComebackReminder.refresh() }
         }
     }
     #endif

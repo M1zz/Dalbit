@@ -3,6 +3,176 @@
 이전 버전의 상세 노트는 RELEASE_NOTES_4.0.x.md 에 있다.
 DeployBar 는 이 파일의 `## <버전>` ▸ `### 앱스토어 (...)` 절을 스토어에 올린다.
 
+## 2026.51.1
+
+### 앱스토어 (한국어, ko)
+
+잠잘 시간에 듣던 소리를 알림으로 알려 줘요
+설정에서 친구에게 달빛을 소개할 수 있어요
+내 데이터가 어디에 저장되는지 볼 수 있어요
+소리 만들기에서 배경 이름이 잘리던 문제를 고쳤어요
+
+### App Store (English, en)
+
+Get a bedtime reminder with your last sound
+Share Dalbit with friends from Settings
+See where your data is stored
+Fixed cut-off background names in the studio
+
+### App Store (Japanese, ja)
+
+おやすみの時間に前回の音を通知でお知らせ
+設定から友だちにDalbitを紹介できます
+データの保存場所を確認できます
+サウンド作成で背景名が切れる問題を修正
+
+### App Store (en-GB)
+
+Get a bedtime reminder with your last sound
+Share Dalbit with friends from Settings
+See where your data is stored
+Fixed cut-off background names in the studio
+
+### App Store (Chinese Simplified, zh-Hans)
+
+到了睡觉时间，提醒你播放上次听的声音
+可在设置中把Dalbit推荐给朋友
+可以查看数据保存在哪里
+修复了制作声音时背景名称显示不全的问题
+
+### App Store (Chinese Traditional, zh-Hant)
+
+到了睡覺時間，提醒你播放上次聽的聲音
+可在設定中把Dalbit推薦給朋友
+可以查看資料儲存在哪裡
+修正製作聲音時背景名稱顯示不全的問題
+
+### App Store (Russian, ru)
+
+Напомним о сне и предложим последний звук
+Расскажите друзьям о Dalbit в настройках
+Узнайте, где хранятся ваши данные
+Названия фонов больше не обрезаются
+
+### App Store (Spanish, es)
+
+Aviso a la hora de dormir con tu sonido
+Recomienda Dalbit a tus amigos desde Ajustes
+Consulta dónde se guardan tus datos
+Los nombres de fondo ya no se cortan
+
+### App Store (German, de)
+
+Erinnerung zur Schlafenszeit mit deinem Klang
+Empfiehl Dalbit in den Einstellungen weiter
+Sieh nach, wo deine Daten gespeichert sind
+Hintergrundnamen werden vollständig angezeigt
+
+### App Store (French, fr)
+
+Un rappel au coucher avec votre dernier son
+Recommandez Dalbit depuis les réglages
+Voyez où vos données sont enregistrées
+Les noms de fond ne sont plus tronqués
+
+### App Store (Italian, it)
+
+Promemoria per dormire con l'ultimo suono
+Consiglia Dalbit agli amici dalle Impostazioni
+Scopri dove vengono salvati i tuoi dati
+I nomi degli sfondi non vengono più tagliati
+
+### App Store (Portuguese Brazil, pt-BR)
+
+Lembrete na hora de dormir com seu último som
+Indique o Dalbit a amigos nos Ajustes
+Veja onde seus dados ficam guardados
+Nomes de fundo não aparecem mais cortados
+
+### App Store (Thai, th)
+
+เตือนเวลานอนพร้อมเสียงที่ฟังล่าสุด
+แนะนำ Dalbit ให้เพื่อนได้จากการตั้งค่า
+ดูได้ว่าข้อมูลของคุณเก็บไว้ที่ไหน
+แก้ไขชื่อพื้นหลังที่แสดงไม่ครบ
+
+### App Store (Vietnamese, vi)
+
+Nhắc giờ đi ngủ kèm âm thanh bạn nghe gần nhất
+Giới thiệu Dalbit cho bạn bè trong Cài đặt
+Xem dữ liệu của bạn được lưu ở đâu
+Đã sửa lỗi tên nền bị cắt khi tạo âm thanh
+
+### App Store (Czech, cs)
+
+Připomenutí večerky s posledním zvukem
+Doporučte Dalbit přátelům v Nastavení
+Podívejte se, kde jsou uložena vaše data
+Názvy pozadí se už nezkracují
+
+### App Store (Danish, da)
+
+Få en påmindelse ved sengetid med din lyd
+Anbefal Dalbit til venner i Indstillinger
+Se, hvor dine data bliver gemt
+Baggrundsnavne bliver ikke længere afkortet
+
+### App Store (Greek, el)
+
+Υπενθύμιση ύπνου με τον τελευταίο ήχο σας
+Προτείνετε το Dalbit σε φίλους
+Δείτε πού αποθηκεύονται τα δεδομένα σας
+Τα ονόματα φόντου δεν κόβονται πια
+
+### App Store (Finnish, fi)
+
+Nukkumaanmenomuistutus viime äänelläsi
+Suosittele Dalbitia ystäville asetuksista
+Katso, mihin tietosi tallennetaan
+Taustojen nimet näkyvät nyt kokonaan
+
+### App Store (Indonesian, id)
+
+Pengingat waktu tidur dengan suara terakhirmu
+Rekomendasikan Dalbit ke teman dari Pengaturan
+Lihat di mana datamu disimpan
+Nama latar tidak lagi terpotong
+
+### App Store (Norwegian, nb)
+
+Få en påminnelse ved leggetid med lyden din
+Anbefal Dalbit til venner i Innstillinger
+Se hvor dataene dine blir lagret
+Bakgrunnsnavn blir ikke lenger kuttet
+
+### App Store (Dutch, nl)
+
+Bedtijdherinnering met je laatste geluid
+Raad Dalbit aan vrienden aan via Instellingen
+Bekijk waar je gegevens worden bewaard
+Achtergrondnamen worden niet meer afgekapt
+
+### App Store (Polish, pl)
+
+Przypomnienie o śnie z ostatnim dźwiękiem
+Poleć Dalbit znajomym w Ustawieniach
+Sprawdź, gdzie zapisywane są Twoje dane
+Nazwy teł nie są już ucinane
+
+### App Store (Swedish, sv)
+
+Få en påminnelse vid läggdags med ditt ljud
+Tipsa vänner om Dalbit i Inställningar
+Se var dina data sparas
+Bakgrundsnamn kapas inte längre
+
+### App Store (Turkish, tr)
+
+Uyku vaktinde son dinlediğin sesi hatırlatır
+Dalbit'i Ayarlar'dan arkadaşlarına öner
+Verilerinin nerede saklandığını gör
+Arka plan adları artık kesilmiyor
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어, ko)

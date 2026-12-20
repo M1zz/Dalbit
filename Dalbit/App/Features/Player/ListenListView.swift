@@ -109,27 +109,42 @@ struct ListenListView: View {
     /// 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인. 켜면 보관함 · 만들기 · 설정이 새 짜임으로 선다(달 화면은 그대로).
     @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
     
+    /// 지금 빗소리가 재생되고 있는가.
+    private var isRaining: Bool {
+        guard viewModel.isPlaying else { return false }
+        let sound = viewModel.selectedSound ?? viewModel.lastSound
+        return sound.category == .Rain
+            || sound.soundLayers?.contains { $0.category == .Rain } == true
+            || sound.backgroundSound.flatMap(BackgroundSound.from) == .rain
+    }
+
     // MARK: - Body
     var body: some View {
         // 세로 굴림 페이저: 위로 스와이프=타이머(아래에서 올라옴), 아래로 스와이프=보관함(위에서 내려옴)
         ZStack {
             // 배경만 화면 전체를 채우고, 페이지는 safe area 안에 둬서
             // 중첩 NavigationStack(타이머/보관함)의 상단 바가 상태바에 가리지 않게 한다.
-            ScreenBackground().ignoresSafeArea()
-            // 성운 · 먼 별 · 가까운 별 (홈 배경)
-            // 가장 먼 레이어라 내가 흔들려도 아주 조금만 따라 움직인다.
-            Starfield()
-                .ignoresSafeArea()
-                .offset(x: swayX * Self.floatRangeX * Self.parallaxStars,
-                        y: swayY * Self.floatRangeY * Self.parallaxStars)
-                .rotationEffect(.degrees(swayRoll))
-            // 아주 드물게 혜성 하나가 지나간다 (달 뒤로)
-            // 별보다 가깝고 달보다 멀다.
-            CosmicEventsView()
-                .ignoresSafeArea()
-                .offset(x: swayX * Self.floatRangeX * Self.parallaxCosmic,
-                        y: swayY * Self.floatRangeY * Self.parallaxCosmic)
-                .rotationEffect(.degrees(swayRoll))
+            // 빗소리가 흐르는 동안에는 하늘 앞 유리에 빗방울이 맺혀 흐른다 (LeeoKit 효과).
+            // 달과 글자는 이 묶음 밖이라 흐려지지 않는다.
+            ZStack {
+                ScreenBackground().ignoresSafeArea()
+                // 성운 · 먼 별 · 가까운 별 (홈 배경)
+                // 가장 먼 레이어라 내가 흔들려도 아주 조금만 따라 움직인다.
+                Starfield()
+                    .ignoresSafeArea()
+                    .offset(x: swayX * Self.floatRangeX * Self.parallaxStars,
+                            y: swayY * Self.floatRangeY * Self.parallaxStars)
+                    .rotationEffect(.degrees(swayRoll))
+                // 아주 드물게 혜성 하나가 지나간다 (달 뒤로)
+                // 별보다 가깝고 달보다 멀다.
+                CosmicEventsView()
+                    .ignoresSafeArea()
+                    .offset(x: swayX * Self.floatRangeX * Self.parallaxCosmic,
+                            y: swayY * Self.floatRangeY * Self.parallaxCosmic)
+                    .rotationEffect(.degrees(swayRoll))
+            }
+            .leeoRainOnGlass(isRaining, level: .subtle)
+            .ignoresSafeArea()
 
             GeometryReader { geo in
                 let H = geo.size.height

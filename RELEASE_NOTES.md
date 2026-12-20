@@ -7,6 +7,7 @@ DeployBar 는 이 파일의 `## <버전>` ▸ `### 앱스토어 (...)` 절을 �
 
 ### 앱스토어 (한국어, ko)
 
+홈 화면 위젯의 달을 눌러 바로 재생해요
 잠잘 시간에 듣던 소리를 알림으로 알려 줘요
 설정에서 친구에게 달빛을 소개할 수 있어요
 내 데이터가 어디에 저장되는지 볼 수 있어요
@@ -14,6 +15,7 @@ DeployBar 는 이 파일의 `## <버전>` ▸ `### 앱스토어 (...)` 절을 �
 
 ### App Store (English, en)
 
+Tap the moon widget to start playing
 Get a bedtime reminder with your last sound
 Share Dalbit with friends from Settings
 See where your data is stored
@@ -21,6 +23,7 @@ Fixed cut-off background names in the studio
 
 ### App Store (Japanese, ja)
 
+ウィジェットの月をタップしてすぐ再生
 おやすみの時間に前回の音を通知でお知らせ
 設定から友だちにDalbitを紹介できます
 データの保存場所を確認できます
@@ -28,6 +31,7 @@ Fixed cut-off background names in the studio
 
 ### App Store (en-GB)
 
+Tap the moon widget to start playing
 Get a bedtime reminder with your last sound
 Share Dalbit with friends from Settings
 See where your data is stored
@@ -35,6 +39,7 @@ Fixed cut-off background names in the studio
 
 ### App Store (Chinese Simplified, zh-Hans)
 
+轻点小组件上的月亮即可播放
 到了睡觉时间，提醒你播放上次听的声音
 可在设置中把Dalbit推荐给朋友
 可以查看数据保存在哪里
@@ -42,6 +47,7 @@ Fixed cut-off background names in the studio
 
 ### App Store (Chinese Traditional, zh-Hant)
 
+點一下小工具上的月亮即可播放
 到了睡覺時間，提醒你播放上次聽的聲音
 可在設定中把Dalbit推薦給朋友
 可以查看資料儲存在哪裡
@@ -49,6 +55,7 @@ Fixed cut-off background names in the studio
 
 ### App Store (Russian, ru)
 
+Нажмите на луну в виджете для запуска
 Напомним о сне и предложим последний звук
 Расскажите друзьям о Dalbit в настройках
 Узнайте, где хранятся ваши данные
@@ -56,6 +63,7 @@ Fixed cut-off background names in the studio
 
 ### App Store (Spanish, es)
 
+Toca la luna del widget para reproducir
 Aviso a la hora de dormir con tu sonido
 Recomienda Dalbit a tus amigos desde Ajustes
 Consulta dónde se guardan tus datos
@@ -63,6 +71,7 @@ Los nombres de fondo ya no se cortan
 
 ### App Store (German, de)
 
+Tippe im Widget auf den Mond zum Hören
 Erinnerung zur Schlafenszeit mit deinem Klang
 Empfiehl Dalbit in den Einstellungen weiter
 Sieh nach, wo deine Daten gespeichert sind
@@ -70,6 +79,7 @@ Hintergrundnamen werden vollständig angezeigt
 
 ### App Store (French, fr)
 
+Touchez la lune du widget pour écouter
 Un rappel au coucher avec votre dernier son
 Recommandez Dalbit depuis les réglages
 Voyez où vos données sont enregistrées
@@ -77,6 +87,7 @@ Les noms de fond ne sont plus tronqués
 
 ### App Store (Italian, it)
 
+Tocca la luna nel widget per riprodurre
 Promemoria per dormire con l'ultimo suono
 Consiglia Dalbit agli amici dalle Impostazioni
 Scopri dove vengono salvati i tuoi dati
@@ -84,6 +95,7 @@ I nomi degli sfondi non vengono più tagliati
 
 ### App Store (Portuguese Brazil, pt-BR)
 
+Toque na lua do widget para ouvir
 Lembrete na hora de dormir com seu último som
 Indique o Dalbit a amigos nos Ajustes
 Veja onde seus dados ficam guardados
@@ -91,6 +103,7 @@ Nomes de fundo não aparecem mais cortados
 
 ### App Store (Thai, th)
 
+แตะดวงจันทร์บนวิดเจ็ตเพื่อเล่นทันที
 เตือนเวลานอนพร้อมเสียงที่ฟังล่าสุด
 แนะนำ Dalbit ให้เพื่อนได้จากการตั้งค่า
 ดูได้ว่าข้อมูลของคุณเก็บไว้ที่ไหน
@@ -98,6 +111,7 @@ Nomes de fundo não aparecem mais cortados
 
 ### App Store (Vietnamese, vi)
 
+Chạm vào mặt trăng trên tiện ích để phát
 Nhắc giờ đi ngủ kèm âm thanh bạn nghe gần nhất
 Giới thiệu Dalbit cho bạn bè trong Cài đặt
 Xem dữ liệu của bạn được lưu ở đâu
@@ -105,6 +119,7 @@ Xem dữ liệu của bạn được lưu ở đâu
 
 ### App Store (Czech, cs)
 
+Klepněte na měsíc ve widgetu a hrajte
 Připomenutí večerky s posledním zvukem
 Doporučte Dalbit přátelům v Nastavení
 Podívejte se, kde jsou uložena vaše data
@@ -112,6 +127,7 @@ Názvy pozadí se už nezkracují
 
 ### App Store (Danish, da)
 
+Tryk på månen i widgetten for at lytte
 Få en påmindelse ved sengetid med din lyd
 Anbefal Dalbit til venner i Indstillinger
 Se, hvor dine data bliver gemt
@@ -119,6 +135,7 @@ Baggrundsnavne bliver ikke længere afkortet
 
 ### App Store (Greek, el)
 
+Αγγίξτε το φεγγάρι στο widget για ήχο
 Υπενθύμιση ύπνου με τον τελευταίο ήχο σας
 Προτείνετε το Dalbit σε φίλους
 Δείτε πού αποθηκεύονται τα δεδομένα σας
@@ -126,6 +143,7 @@ Baggrundsnavne bliver ikke længere afkortet
 
 ### App Store (Finnish, fi)
 
+Napauta widgetin kuuta ja toista ääni
 Nukkumaanmenomuistutus viime äänelläsi
 Suosittele Dalbitia ystäville asetuksista
 Katso, mihin tietosi tallennetaan
@@ -133,6 +151,7 @@ Taustojen nimet näkyvät nyt kokonaan
 
 ### App Store (Indonesian, id)
 
+Ketuk bulan di widget untuk memutar
 Pengingat waktu tidur dengan suara terakhirmu
 Rekomendasikan Dalbit ke teman dari Pengaturan
 Lihat di mana datamu disimpan
@@ -140,6 +159,7 @@ Nama latar tidak lagi terpotong
 
 ### App Store (Norwegian, nb)
 
+Trykk på månen i widgeten for å lytte
 Få en påminnelse ved leggetid med lyden din
 Anbefal Dalbit til venner i Innstillinger
 Se hvor dataene dine blir lagret
@@ -147,6 +167,7 @@ Bakgrunnsnavn blir ikke lenger kuttet
 
 ### App Store (Dutch, nl)
 
+Tik op de maan in de widget en luister
 Bedtijdherinnering met je laatste geluid
 Raad Dalbit aan vrienden aan via Instellingen
 Bekijk waar je gegevens worden bewaard
@@ -154,6 +175,7 @@ Achtergrondnamen worden niet meer afgekapt
 
 ### App Store (Polish, pl)
 
+Stuknij księżyc w widżecie i słuchaj
 Przypomnienie o śnie z ostatnim dźwiękiem
 Poleć Dalbit znajomym w Ustawieniach
 Sprawdź, gdzie zapisywane są Twoje dane
@@ -161,6 +183,7 @@ Nazwy teł nie są już ucinane
 
 ### App Store (Swedish, sv)
 
+Tryck på månen i widgeten för att spela
 Få en påminnelse vid läggdags med ditt ljud
 Tipsa vänner om Dalbit i Inställningar
 Se var dina data sparas
@@ -168,6 +191,7 @@ Bakgrundsnamn kapas inte längre
 
 ### App Store (Turkish, tr)
 
+Çalmak için araç takımındaki aya dokunun
 Uyku vaktinde son dinlediğin sesi hatırlatır
 Dalbit'i Ayarlar'dan arkadaşlarına öner
 Verilerinin nerede saklandığını gör

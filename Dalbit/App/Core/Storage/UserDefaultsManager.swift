@@ -78,11 +78,9 @@ extension UserDefaultsManager {
 
     var lastPlayedSound: CustomSound {
         get {
-            if customSounds.isEmpty {
-                return CustomSound()
-            } else {
-                return customSounds.first ?? CustomSound()
-            }
+            // 저장해 둔 마지막 소리. 그사이 지워졌으면 목록의 첫 소리.
+            let saved = standard.data(forKey: LAST_SOUND_KEY).flatMap { try? JSONDecoder().decode(CustomSound.self, from: $0) }
+            return customSounds.first { $0.id == saved?.id } ?? customSounds.first ?? CustomSound()
         }
         set(newSound) {
             let data = try? JSONEncoder().encode(newSound)

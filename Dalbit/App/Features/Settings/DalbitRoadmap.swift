@@ -52,7 +52,7 @@ extension DalbitSpec {
         .init(id: "gift", status: .planned,
               title: L.Roadmap.giftTitle.localized,
               detail: L.Roadmap.giftDetail.localized),
-        .init(id: "widgets", status: .planned,
+        .init(id: "widgets", status: .building,
               title: L.Roadmap.widgetsTitle.localized,
               detail: L.Roadmap.widgetsDetail.localized),
         .init(id: "shortcuts", status: .planned,

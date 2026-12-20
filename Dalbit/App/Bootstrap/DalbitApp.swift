@@ -66,6 +66,12 @@ struct DalbitApp: App {
         #if os(iOS)
         // 정한 잠잘 시간 알림을 누르면 마지막 소리를 튼다 (→ ComebackReminder.swift).
         UNUserNotificationCenter.current().delegate = ComebackReminderDelegate.shared
+        // 위젯의 달을 누르면 앱에서 달을 누른 것과 같다 (→ MoonState.swift).
+        TapMoonIntent.tap = {
+            let player = CustomSoundViewModel.shared
+            if player.isPlaying { player.stopSound() } else { DalbitPlayback.play(player.selectedSound ?? player.lastSound, minutes: nil) }
+        }
+        CustomSoundViewModel.shared.refreshWidget()
         #endif
 
         #if os(macOS)

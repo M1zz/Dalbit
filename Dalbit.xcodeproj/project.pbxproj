@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		00FBBC03CD1238D45921E028 /* Keyboard.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A9FDD1DB550B335455F5A721 /* Keyboard.mp3 */; };
 		0F874E616060AD39A4935B29 /* IndigoMusic.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 18F787B9DFE4DC8F447491C3 /* IndigoMusic.mp3 */; };
+		1062EDFD497CEF66F3360CDA /* MoonWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFC07EDE9A5C6A87BD0B0A66 /* MoonWidget.swift */; };
 		16B69453FC382B5300D676E8 /* ComebackReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13D1B748F321EDC2F23A4414 /* ComebackReminder.swift */; };
 		21706CE4C8B7EBA02D7029C1 /* BowlDeep.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 367F0E20D89EE7F0F06671CC /* BowlDeep.mp3 */; };
 		21EC2EDD80814105A172AAC3 /* AudioLayerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC23383B6EB64FEAAC27ACB4 /* AudioLayerManager.swift */; };
@@ -18,6 +19,7 @@
 		438AE9E9D7E551CAF938FAD1 /* BowlLoud.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 0B8A77712079DB40B0C16ED8 /* BowlLoud.mp3 */; };
 		4C408C2D0DE14B0D8C47B526 /* PresetSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18E999CF36B64FB99C403643 /* PresetSound.swift */; };
 		4E1993A307C18D4771175DA6 /* SoundIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA47F0AC6836518D071B83FD /* SoundIntents.swift */; };
+		4E1F25F8FE08126898B711B4 /* MoonStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6362DE46973404D3A246DBB4 /* MoonStateTests.swift */; };
 		530FD5BD0868BCC6754A00B8 /* WhatsNewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA79B03902B72CDF56D97AE3 /* WhatsNewView.swift */; };
 		588E497E2149E7014D230078 /* Underwater.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = B4FEE92929BD0B763A07376B /* Underwater.mp3 */; };
 		58DE61832839C13900F25769 /* DalbitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58DE61822839C13900F25769 /* DalbitApp.swift */; };
@@ -51,6 +53,7 @@
 		6FF39CD4FDD3881417AB1F78 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 51731B46AC2DB27399582744 /* AppShortcuts.xcstrings */; };
 		75354543A5E8166988F68832 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 66CD3FD68AA60AEBEC914643 /* PrivacyInfo.xcprivacy */; };
 		7AB1D9C3BDB047F962FCF0AA /* Atmosphere.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = B44E72EC850D0D85EA34FB9A /* Atmosphere.mp3 */; };
+		7AD73A41F195BE001E2C210D /* MoonState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CE1A0A601694AB6443B994E /* MoonState.swift */; };
 		7D67B162D63C04774E04D71B /* LaunchSafety.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EE8F310DFD602D2103B4BBF /* LaunchSafety.swift */; };
 		8F0FC48F29C1D9D500F923A5 /* CustomSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F0FC48E29C1D9D500F923A5 /* CustomSound.swift */; };
 		8F0FC49129C1D9F500F923A5 /* OriginalSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F0FC49029C1D9F500F923A5 /* OriginalSound.swift */; };
@@ -116,8 +119,11 @@
 		CC04E26328BDA3F800509C60 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC04E26228BDA3F800509C60 /* AppDelegate.swift */; };
 		CC04E26528BDA45900509C60 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC04E26428BDA45900509C60 /* SceneDelegate.swift */; };
 		CCFF29742C8FC76940F1E802 /* Jungle.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 376796FB8C85B14BDDABC649 /* Jungle.mp3 */; };
+		CE3C862E521C541CEC4A3E5D /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 44F09CE1973CE7F7DC74F19B /* Localizable.xcstrings */; };
 		CRS000022F2C0000000000E6 /* CrashReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CRS000012F2C0000000000E5 /* CrashReportsView.swift */; };
+		D0164750C14B1D1B24640095 /* MoonState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CE1A0A601694AB6443B994E /* MoonState.swift */; };
 		D4A1B17E0000000000000001 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = D4A1B17E0000000000000002 /* InfoPlist.xcstrings */; };
+		DB646793F596A66FE10A2711 /* MoonWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 729F99B1F3F4A8E10D4B7266 /* MoonWidget.appex */; platformFilters = (ios, ); settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		DSCP00022F28000000000014 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = DSCP00022F28000000000013 /* Components.swift */; };
 		DSP000022F28000000000BD /* TimerAlarmPagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DSP000012F28000000000BC /* TimerAlarmPagerView.swift */; };
 		DSTH00022F28000000000012 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DSTH00022F28000000000011 /* Theme.swift */; };
@@ -125,6 +131,7 @@
 		ED12E158E65B04E6DAB6A140 /* StoreScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 742997A679A55ABC73716D77 /* StoreScreenshotTests.swift */; };
 		F2D15CBC10409EFEAB91F157 /* DalbitUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EE34FAAAB3824A374314F04 /* DalbitUITests.swift */; };
 		FBA0000000000000000000B2 /* AnalyticsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBA0000000000000000000B1 /* AnalyticsManager.swift */; };
+		FBDD9CB9958B5A0DD206FE19 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DB5B5F8C2583E6DE8A6B6580 /* PrivacyInfo.xcprivacy */; };
 		FBK000042F2A0000000000C4 /* FeedbackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBK000032F2A0000000000C3 /* FeedbackView.swift */; };
 		FBK000062F2A0000000000C6 /* FeedbackInboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBK000052F2A0000000000C5 /* FeedbackInboxView.swift */; };
 		FIN000022F2800000000000A /* FileInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = FIN000012F28000000000009 /* FileInfo.swift */; };
@@ -198,6 +205,13 @@
 			remoteGlobalIDString = 58DE617E2839C13900F25769;
 			remoteInfo = Dalbit;
 		};
+		9D895C43C3AD231E7C815654 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 58DE61772839C13900F25769 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FE59E2F97694235B60BA65F4;
+			remoteInfo = MoonWidget;
+		};
 		TST000000000000000T11 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 58DE61772839C13900F25769 /* Project object */;
@@ -214,6 +228,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
+				DB646793F596A66FE10A2711 /* MoonWidget.appex in Embed App Extensions */,
 			);
 			name = "Embed App Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -231,7 +246,9 @@
 		367F0E20D89EE7F0F06671CC /* BowlDeep.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = BowlDeep.mp3; sourceTree = "<group>"; };
 		376796FB8C85B14BDDABC649 /* Jungle.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = Jungle.mp3; sourceTree = "<group>"; };
 		39AA5589C6B322081300DF31 /* RainMaker.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = RainMaker.mp3; sourceTree = "<group>"; };
+		44F09CE1973CE7F7DC74F19B /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		4AA37CA828D3656800B0F8FF /* LockScreenWidgetExtensionExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LockScreenWidgetExtensionExtension.entitlements; sourceTree = "<group>"; };
+		4B779087E493BBAA67FC5627 /* MoonWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = MoonWidget.entitlements; sourceTree = "<group>"; };
 		51731B46AC2DB27399582744 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = App/Resources/AppShortcuts.xcstrings; sourceTree = "<group>"; };
 		583CFF872F28E8AA00F05CD0 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
 		58DE617F2839C13900F25769 /* Dalbit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Dalbit.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -261,9 +278,11 @@
 		594012712A17DD7800221DE7 /* Owl.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Owl.mp3; sourceTree = "<group>"; };
 		594012722A17DD7900221DE7 /* Forest.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Forest.mp3; sourceTree = "<group>"; };
 		5EE34FAAAB3824A374314F04 /* DalbitUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DalbitUITests.swift; sourceTree = "<group>"; };
+		6362DE46973404D3A246DBB4 /* MoonStateTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MoonStateTests.swift; sourceTree = "<group>"; };
 		63FEB2759AFCECB23E505073 /* ForestBird.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = ForestBird.mp3; sourceTree = "<group>"; };
 		66CD3FD68AA60AEBEC914643 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		68300BF92C4CBA2DCB1AB6E2 /* AmbientKeys.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = AmbientKeys.mp3; sourceTree = "<group>"; };
+		729F99B1F3F4A8E10D4B7266 /* MoonWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MoonWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		742997A679A55ABC73716D77 /* StoreScreenshotTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StoreScreenshotTests.swift; sourceTree = "<group>"; };
 		78392DDBC9E2C58997917AAC /* Log.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Log.swift; sourceTree = "<group>"; };
 		7C8AAF9CF8219382D17A5A97 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
@@ -298,12 +317,14 @@
 		8FFF99EC2A1F51F100E2474C /* AudioVariation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioVariation.swift; sourceTree = "<group>"; };
 		93ED06BCF44652CAE8CE3BEE /* CityRain.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = CityRain.mp3; sourceTree = "<group>"; };
 		99AA00012EF1960000000001 /* SoundThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundThumbnailView.swift; sourceTree = "<group>"; };
+		9CE1A0A601694AB6443B994E /* MoonState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MoonState.swift; sourceTree = "<group>"; };
 		9D792D85661355BB331E6B6E /* ComebackReminderTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ComebackReminderTests.swift; sourceTree = "<group>"; };
 		A2197A29DF6A8B51FCD9302B /* ReleaseContractTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ReleaseContractTests.swift; sourceTree = "<group>"; };
 		A8D694CBC9BA73FEEE972785 /* Bell.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = Bell.mp3; sourceTree = "<group>"; };
 		A9FDD1DB550B335455F5A721 /* Keyboard.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = Keyboard.mp3; sourceTree = "<group>"; };
 		AD9C11FBB3A19C84918309F6 /* LocalizationKeys.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LocalizationKeys.swift; path = App/Resources/Localization/LocalizationKeys.swift; sourceTree = "<group>"; };
 		AEV000012F28000000000B9 /* AlarmEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmEditView.swift; sourceTree = "<group>"; };
+		AFC07EDE9A5C6A87BD0B0A66 /* MoonWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MoonWidget.swift; sourceTree = "<group>"; };
 		ALM000012F28000000000B3 /* AlarmService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmService.swift; sourceTree = "<group>"; };
 		ALM000032F28000000000B5 /* AlarmItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmItem.swift; sourceTree = "<group>"; };
 		ALV000012F28000000000B7 /* AlarmListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmListView.swift; sourceTree = "<group>"; };
@@ -311,6 +332,7 @@
 		B44E72EC850D0D85EA34FB9A /* Atmosphere.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = Atmosphere.mp3; sourceTree = "<group>"; };
 		B4FEE92929BD0B763A07376B /* Underwater.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = Underwater.mp3; sourceTree = "<group>"; };
 		B53790AB535F668DEE440512 /* SoftRain.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = SoftRain.mp3; sourceTree = "<group>"; };
+		B98E9DA0BE2114766B720B0F /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		BA47F0AC6836518D071B83FD /* SoundIntents.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SoundIntents.swift; sourceTree = "<group>"; };
 		BGS000012F2C0000000000J1 /* BackgroundSound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundSound.swift; sourceTree = "<group>"; };
 		BM85F0000000000000000000 /* brain_massage_01_sub_drone.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = brain_massage_01_sub_drone.mp3; sourceTree = "<group>"; };
@@ -340,6 +362,7 @@
 		CDCA9FD95D97EBB427D679B1 /* SpringForest.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = SpringForest.mp3; sourceTree = "<group>"; };
 		CRS000012F2C0000000000E5 /* CrashReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrashReportsView.swift; sourceTree = "<group>"; };
 		D4A1B17E0000000000000002 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; name = InfoPlist.xcstrings; path = App/Resources/InfoPlist.xcstrings; sourceTree = "<group>"; };
+		DB5B5F8C2583E6DE8A6B6580 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		DSCP00022F28000000000013 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
 		DSP000012F28000000000BC /* TimerAlarmPagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerAlarmPagerView.swift; sourceTree = "<group>"; };
 		DSTH00022F28000000000011 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
@@ -426,6 +449,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		654CAFB1DF4A5EB380C81081 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		TST000000000000000T05 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -436,6 +466,19 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		3640D2E064F85082A174CF71 /* MoonWidget */ = {
+			isa = PBXGroup;
+			children = (
+				B98E9DA0BE2114766B720B0F /* Info.plist */,
+				44F09CE1973CE7F7DC74F19B /* Localizable.xcstrings */,
+				4B779087E493BBAA67FC5627 /* MoonWidget.entitlements */,
+				AFC07EDE9A5C6A87BD0B0A66 /* MoonWidget.swift */,
+				DB5B5F8C2583E6DE8A6B6580 /* PrivacyInfo.xcprivacy */,
+			);
+			name = MoonWidget;
+			path = MoonWidget;
+			sourceTree = "<group>";
+		};
 		4305EB9BC117E8533A571E15 /* Ambient */ = {
 			isa = PBXGroup;
 			children = (
@@ -460,6 +503,7 @@
 				58DE61802839C13900F25769 /* Products */,
 				E661D597B2546A824995E497 /* DalbitUITests */,
 				DA5D7754D26D07CF4F910400 /* DalbitUITests/QA */,
+				3640D2E064F85082A174CF71 /* MoonWidget */,
 			);
 			sourceTree = "<group>";
 		};
@@ -469,6 +513,7 @@
 				58DE617F2839C13900F25769 /* Dalbit.app */,
 				TST000000000000000T02 /* DalbitTests.xctest */,
 				112453472BCA55EAB2BF1D31 /* DalbitUITests.xctest */,
+				729F99B1F3F4A8E10D4B7266 /* MoonWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -852,6 +897,7 @@
 				8F5A0EBE2A15FBDD0061F42C /* SoundPlayerFullModalView.swift */,
 				99AA00012EF1960000000001 /* SoundThumbnailView.swift */,
 				BA47F0AC6836518D071B83FD /* SoundIntents.swift */,
+				9CE1A0A601694AB6443B994E /* MoonState.swift */,
 			);
 			path = Player;
 			sourceTree = "<group>";
@@ -920,6 +966,7 @@
 				TST000000000000000F03 /* UsageReportingServiceTests.swift */,
 				A2197A29DF6A8B51FCD9302B /* ReleaseContractTests.swift */,
 				9D792D85661355BB331E6B6E /* ComebackReminderTests.swift */,
+				6362DE46973404D3A246DBB4 /* MoonStateTests.swift */,
 			);
 			path = DalbitTests;
 			sourceTree = "<group>";
@@ -961,6 +1008,7 @@
 				5958296F2A1F21140009D761 /* PBXBuildRule */,
 			);
 			dependencies = (
+				7E3A8EAF7AF867DDDF65769F /* PBXTargetDependency */,
 			);
 			name = Dalbit;
 			packageProductDependencies = (
@@ -969,6 +1017,23 @@
 			productName = LullabyRecipe;
 			productReference = 58DE617F2839C13900F25769 /* Dalbit.app */;
 			productType = "com.apple.product-type.application";
+		};
+		FE59E2F97694235B60BA65F4 /* MoonWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 34919D7BB14B9AF4562C39D5 /* Build configuration list for PBXNativeTarget "MoonWidget" */;
+			buildPhases = (
+				F56D033D6456749481DA1901 /* Sources */,
+				654CAFB1DF4A5EB380C81081 /* Frameworks */,
+				8D47237CA0B9BA4F7612005B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MoonWidget;
+			productName = MoonWidget;
+			productReference = 729F99B1F3F4A8E10D4B7266 /* MoonWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 		TST000000000000000T01 /* DalbitTests */ = {
 			isa = PBXNativeTarget;
@@ -1000,6 +1065,9 @@
 				TargetAttributes = {
 					58DE617E2839C13900F25769 = {
 						CreatedOnToolsVersion = 13.4;
+					};
+					FE59E2F97694235B60BA65F4 = {
+						CreatedOnToolsVersion = 26.0;
 					};
 					TST000000000000000T01 = {
 						CreatedOnToolsVersion = 26.0;
@@ -1049,6 +1117,7 @@
 				58DE617E2839C13900F25769 /* Dalbit */,
 				TST000000000000000T01 /* DalbitTests */,
 				28940A4B08E0EEB0C299C3C2 /* DalbitUITests */,
+				FE59E2F97694235B60BA65F4 /* MoonWidget */,
 			);
 		};
 /* End PBXProject section */
@@ -1136,6 +1205,15 @@
 				E60AC831B23D8791A00A6D47 /* RainMaker.mp3 in Resources */,
 				75354543A5E8166988F68832 /* PrivacyInfo.xcprivacy in Resources */,
 				6FF39CD4FDD3881417AB1F78 /* AppShortcuts.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8D47237CA0B9BA4F7612005B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE3C862E521C541CEC4A3E5D /* Localizable.xcstrings in Resources */,
+				FBDD9CB9958B5A0DD206FE19 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1240,6 +1318,7 @@
 				7D67B162D63C04774E04D71B /* LaunchSafety.swift in Sources */,
 				4E1993A307C18D4771175DA6 /* SoundIntents.swift in Sources */,
 				16B69453FC382B5300D676E8 /* ComebackReminder.swift in Sources */,
+				D0164750C14B1D1B24640095 /* MoonState.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1252,6 +1331,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F56D033D6456749481DA1901 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1062EDFD497CEF66F3360CDA /* MoonWidget.swift in Sources */,
+				7AD73A41F195BE001E2C210D /* MoonState.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		TST000000000000000T04 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -1261,6 +1349,7 @@
 				TST000000000000000B03 /* UsageReportingServiceTests.swift in Sources */,
 				C4606804ECBA2BA69091019A /* ReleaseContractTests.swift in Sources */,
 				B91A0B77ECDBB3596E742C38 /* ComebackReminderTests.swift in Sources */,
+				4E1F25F8FE08126898B711B4 /* MoonStateTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1272,6 +1361,15 @@
 			name = Dalbit;
 			target = 58DE617E2839C13900F25769 /* Dalbit */;
 			targetProxy = 7B90DDDE22DBFB760E78559A /* PBXContainerItemProxy */;
+		};
+		7E3A8EAF7AF867DDDF65769F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MoonWidget;
+			platformFilters = (
+				ios,
+			);
+			target = FE59E2F97694235B60BA65F4 /* MoonWidget */;
+			targetProxy = 9D895C43C3AD231E7C815654 /* PBXContainerItemProxy */;
 		};
 		TST000000000000000T10 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
@@ -1581,6 +1679,70 @@
 			};
 			name = Release;
 		};
+		DB9EE32143AFF16849B8CD05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = MoonWidget/MoonWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 22;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MoonWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "달빛";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 2026.50.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.LullabyRecipe.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E0A3024BE55389EC1D81EC1B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = MoonWidget/MoonWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 22;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MoonWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "달빛";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 2026.50.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.LullabyRecipe.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		E71070C111C0961B59F34766 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -1651,6 +1813,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		34919D7BB14B9AF4562C39D5 /* Build configuration list for PBXNativeTarget "MoonWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0A3024BE55389EC1D81EC1B /* Release */,
+				DB9EE32143AFF16849B8CD05 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		58DE617A2839C13900F25769 /* Build configuration list for PBXProject "Dalbit" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -1686,7 +1857,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.92.0;
+				minimumVersion = 3.92.3;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

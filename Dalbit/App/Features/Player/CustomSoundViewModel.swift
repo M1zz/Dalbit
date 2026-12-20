@@ -52,7 +52,9 @@ final class CustomSoundViewModel: ObservableObject {
     
     @Published var color = ""
     @Published var searchText = ""
-    @Published var isPlaying = false
+    @Published var isPlaying = false {
+        didSet { refreshWidget() }
+    }
     
     /// 현재 선택된 소리의 인덱스
     @Published var currentSoundIndex: Int = 0
@@ -61,6 +63,7 @@ final class CustomSoundViewModel: ObservableObject {
     @Published var lastSound: CustomSound {
         didSet {
             userDefaults.lastPlayedSound = lastSound
+            refreshWidget()
         }
     }
     
@@ -204,6 +207,13 @@ extension CustomSoundViewModel {
         audioEngineManager.masterFadeOutAndStop(duration: 1.0)
     }
     
+    /// 위젯의 달에 소리 이름과 지금 나오는 중인지를 넘긴다 (→ MoonState.swift). 맥은 메뉴 막대가 그 자리다.
+    func refreshWidget() {
+        #if os(iOS)
+        MoonState.save(MoonState(title: (selectedSound ?? lastSound).title, isPlaying: isPlaying))
+        #endif
+    }
+
     /// 다른 앱이 넘긴 일을 받는다 — `com.leeo.lullabyrecipe://handoff/play`.
     /// 달을 한 번 누른 것과 같다: 골라 둔(없으면 마지막) 소리를 튼다. 이미 나오고 있으면 그대로 둔다(끄지 않는다).
     /// 소리 목록이 아직 비어 있으면 막 켜지는 중이다 — 홈이 뜨면서 스스로 틀기 때문에 여기서는 손대지 않는다.

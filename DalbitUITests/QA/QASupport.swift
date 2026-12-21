@@ -57,15 +57,26 @@ enum QA {
         return false
     }
 
+    /// 보관함이 화면에 자리 잡았는지. 막 열린 보관함의 버튼은 isHittable 이 한동안 false 라서 자리로 본다.
+    static func libraryIsOpen(_ app: XCUIApplication) -> Bool {
+        let close = app.buttons["library.close"]
+        return close.exists && close.frame.minY >= 0 && close.frame.minY < 300
+    }
+
     /// 홈에서 아래로 굴려 보관함을 연다.
+    /// 이미 열렸는데 달을 또 밀면 안 된다 — 달은 화면 아래로 밀려나 있어, 그 밀기가 목록 맨 아래 줄을 눌러 소리를 바꾼다.
     static func openLibrary(_ app: XCUIApplication) -> Bool {
-        if waitHittable(app.buttons["library.add"], 1) { return true }
+        if libraryIsOpen(app) { return true }
         let moon = moon(app)
         guard moon.waitForExistence(timeout: 30) else { return false }
         for _ in 0..<4 {
             dismissInterruptions(app)
-            moon.swipeDown()
-            if waitHittable(app.buttons["library.add"], 6) { return true }
+            if !libraryIsOpen(app) && moon.frame.minY < 300 { moon.swipeDown() }
+            let end = Date().addingTimeInterval(6)
+            while Date() < end {
+                if libraryIsOpen(app) { sleep(1); return true }
+                usleep(300_000)
+            }
         }
         return false
     }
@@ -122,8 +133,10 @@ enum QA {
 
     /// 지금 화면이 어디든 보관함으로 돌아온다(소리 만들기 · 설정이면 뒤로).
     static func backToLibrary(_ app: XCUIApplication) -> Bool {
-        for _ in 0..<4 {
+        for _ in 0..<6 {
             dismissInterruptions(app)
+            let paywallClose = app.buttons["xmark.circle.fill"]
+            if paywallClose.exists && paywallClose.isHittable { paywallClose.tap(); sleep(2); continue }
             if waitHittable(app.buttons["library.add"], 2) { return true }
             let back = app.navigationBars.buttons.element(boundBy: 0)
             if back.exists && back.isHittable { back.tap(); sleep(1); continue }

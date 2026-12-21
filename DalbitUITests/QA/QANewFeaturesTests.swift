@@ -133,12 +133,53 @@ final class QANewFeaturesTests: XCTestCase {
         QA.dump(app, "WHATSNEW")
         QA.shot(self, "업데이트소식")
         let texts = app.staticTexts.allElementsBoundByIndex.map(\.label).joined(separator: " ")
-// 업데이트 소식이 릴리즈노트를 줄마다 옮길 의무는 없다 — 이번 버전 것(잠잘 시간 알림)이 보이는지만 본다.
-        XCTAssertTrue(texts.contains("2026.51.1") && texts.contains("잠잘 시간 알림"),
-                      "업데이트 소식이 이번 버전의 내용을 보여 줘야 한다: \(texts.prefix(400))")
+        print("QA-WHATSNEW-TEXTS \(texts)")
+        XCTAssertTrue(texts.contains("2026.51.1"), "업데이트 소식이 이번 버전 번호를 보여 줘야 한다: \(texts.prefix(400))")
+        // 릴리즈노트 2026.51.1 의 새 기능 셋: 위젯 · 잠잘 시간 알림 · 친구에게 소개
+        for word in ["위젯", "잠잘 시간", "친구"] {
+            XCTAssertTrue(texts.contains(word), "업데이트 소식에 '\(word)' 이야기가 있어야 한다: \(texts.prefix(400))")
+        }
         let back = app.navigationBars.buttons.element(boundBy: 0)
         if back.exists && back.isHittable { back.tap() } else if app.buttons["닫기"].exists { app.buttons["닫기"].tap() }
         else { app.swipeDown(velocity: .fast) }
         XCTAssertTrue(app.navigationBars["설정"].waitForExistence(timeout: 5), "설정으로 돌아올 수 있어야 한다")
+    }
+
+    // 무료 상태의 설정에는 '내 회원 카드' 줄이 없어야 한다.
+    func test05_FreeUserSeesNoMemberCard() throws {
+        openSettings()
+        var seen = Set<String>()
+        for i in 0..<7 {
+            for e in app.buttons.allElementsBoundByIndex + app.staticTexts.allElementsBoundByIndex where e.exists {
+                seen.insert(e.label)
+            }
+            if i == 0 { QA.dump(app, "SETTINGS-TOP") }
+            app.swipeUp(); sleep(1)
+        }
+        QA.dump(app, "SETTINGS-BOTTOM")
+        print("QA-SETTINGS-LABELS \(seen.sorted().joined(separator: " | "))")
+        XCTAssertTrue(seen.contains { $0.contains("업데이트 소식") }, "설정을 끝까지 훑었어야 한다")
+        let cards = seen.filter { $0.contains("회원 카드") }
+        XCTAssertTrue(cards.isEmpty, "무료 상태에서는 '내 회원 카드' 줄이 보이면 안 된다: \(cards)")
+    }
+
+    // 요금제 화면은 스토어 설명처럼 '모든 소리는 무료' 라고 말해야 한다(잠금 해제라고 하지 않는다).
+    func test06_PlanScreenSaysAllSoundsFree() throws {
+        openSettings()
+        let plan = app.buttons["settings.plan"]
+        XCTAssertTrue(plan.waitForExistence(timeout: 5), "설정에 요금제 줄이 있어야 한다")
+        print("QA-PLAN-ROW label=\(plan.label)")
+        plan.tap(); sleep(4)
+        QA.dump(app, "PLAN")
+        QA.shot(self, "요금제-화면")
+        let texts = (app.staticTexts.allElementsBoundByIndex + app.buttons.allElementsBoundByIndex)
+            .map(\.label).joined(separator: " | ")
+        print("QA-PLAN-TEXTS \(texts)")
+        XCTAssertTrue(texts.contains("모든 소리") && texts.contains("무료"), "요금제 화면에 '모든 소리는 무료' 가 보여야 한다: \(texts.prefix(500))")
+        XCTAssertFalse(texts.contains("잠금 해제"), "요금제 화면이 소리를 '잠금 해제' 한다고 말하면 안 된다(모든 소리는 무료): \(texts.prefix(500))")
+        let close = app.buttons["xmark.circle.fill"]
+        XCTAssertTrue(close.exists && close.isHittable, "요금제 화면에 닫기 버튼이 있어야 한다")
+        close.tap(); sleep(2)
+        XCTAssertTrue(app.navigationBars["설정"].waitForExistence(timeout: 5), "닫으면 설정으로 돌아와야 한다")
     }
 }

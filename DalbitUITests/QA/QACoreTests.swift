@@ -126,7 +126,13 @@ final class QACoreTests: XCTestCase {
         let third = moon.value as? String
         print("QA-SWIPE first=\(first ?? "-") left=\(second ?? "-") right=\(third ?? "-")")
         XCTAssertNotEqual(third, second, "오른쪽으로 밀어도 다른 소리로 넘어가야 한다")
-        // 반대로 밀면 앞 소리로 돌아오는지는 스토어가 약속하지 않았다 — 기록만 남긴다(보고서 '의심').
+        XCTAssertEqual(third, first, "왼쪽으로 밀었다 오른쪽으로 밀면 앞 소리('\(first ?? "-")')로 돌아와야 한다")
+        // 두 칸 갔다 두 칸 돌아와도 처음 소리여야 한다.
+        moon.swipeLeft(); sleep(2); moon.swipeLeft(); sleep(2)
+        let far = moon.value as? String
+        moon.swipeRight(); sleep(2); moon.swipeRight(); sleep(2)
+        print("QA-SWIPE2 far=\(far ?? "-") back=\((moon.value as? String) ?? "-")")
+        XCTAssertEqual(moon.value as? String, first, "두 칸 갔다 두 칸 돌아오면 처음 소리여야 한다")
     }
 
     // MARK: - 5. 길게 눌러 즐겨찾기 → 다시 켜도 남는다
@@ -328,19 +334,31 @@ final class QACoreTests: XCTestCase {
             names.append(n)
             XCTAssertTrue(findInLibrary(n), "\(i)번째 소리가 보관함에 있어야 한다")
         }
-        // 4번째: 새 소리 만들기를 누르면 요금제 화면이 나오거나, 저장 단계에서 막혀야 한다.
+        // 4번째: 새 소리 만들기를 누르면 요금제 화면이 나와야 한다(스토어: 직접 만든 소리는 3개까지).
         let n4 = uniqueName("QA한도4-")
         XCTAssertTrue(QA.backToLibrary(app))
-        app.buttons["library.add"].tap(); sleep(3)
+        app.buttons["library.add"].tap()
+        let paywallClose = app.buttons["xmark.circle.fill"]
+        let paywallShown = paywallClose.waitForExistence(timeout: 6)
+        sleep(2)
         QA.shot(self, "네번째-새소리")
         QA.dump(app, "FOURTH")
-        let studioOpen = app.buttons["studio.bg.rain"].exists
-        if studioOpen {
+        var fourthSaved = false
+        if paywallShown {
+            let texts = app.staticTexts.allElementsBoundByIndex.map(\.label).joined(separator: " | ")
+            print("QA-PAYWALL-TEXTS \(texts)")
+            paywallClose.tap(); sleep(2)
+            XCTAssertTrue(QA.backToLibrary(app), "요금제 창을 닫으면 보관함으로 돌아와야 한다")
+        } else if app.buttons["studio.bg.rain"].exists {
             // 스튜디오가 열렸다면 저장까지 시도 — 저장되면 안 된다.
             _ = QA.backToLibrary(app)
-            let saved = QA.createSound(app, name: n4) && findInLibrary(n4)
-            if saved { names.append(n4); QA.shot(self, "네번째-저장됨-보관함") }
-            XCTAssertFalse(saved, "무료 사용자가 4번째 소리를 저장할 수 있으면 안 된다(스토어: 3개까지)")
+            fourthSaved = QA.createSound(app, name: n4) && findInLibrary(n4)
+            if fourthSaved { names.append(n4); QA.shot(self, "네번째-저장됨-보관함") }
+            if paywallClose.exists && paywallClose.isHittable { paywallClose.tap(); sleep(2) }
         }
+        XCTAssertFalse(fourthSaved, "무료 사용자가 4번째 소리를 저장할 수 있으면 안 된다(스토어: 3개까지)")
+        XCTAssertTrue(paywallShown, "4번째 '새 소리 만들기' 에서 요금제 화면이 떠야 한다")
+        // 막힌 뒤에도 앞의 3개는 그대로 있어야 한다.
+        for n in names { XCTAssertTrue(findInLibrary(n), "한도에 막힌 뒤에도 '\(n)' 은 보관함에 있어야 한다") }
     }
 }

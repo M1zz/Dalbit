@@ -40,6 +40,12 @@ struct TimerView: View {
 
     // 남은 시간을 VoiceOver용 문자열로 변환
     /// 언어마다 자연스러운 길이 표기("1시간 5분", "1 hour, 5 minutes", "1時間5分")를 시스템 포맷터에 맡긴다.
+    /// 고른 시간이 달을 얼마나 채우는가 — 8시간이 보름달. 아주 짧아도 실낱 같은 초승달은 남긴다.
+    private var selectedFullness: Double {
+        let minutes = timerManager.selectedTimeIndexHours * 60 + timerManager.selectedTimeIndexMinutes
+        return min(max(Double(minutes) / 480, 0.06), 1)
+    }
+
     private func formatRemainingTime(_ seconds: Int) -> String {
         let allowed: Set<Duration.UnitsFormatStyle.Unit> = seconds >= 3600 ? [.hours, .minutes] : [.minutes, .seconds]
         return Duration.seconds(max(seconds, 0)).formatted(.units(allowed: allowed, width: .wide))
@@ -51,9 +57,9 @@ struct TimerView: View {
         VStack(spacing: DS.Spacing.xxl) {
             Spacer()
 
-            // 표식 — 채운 원판 + SF Symbol 대신 빛으로만 그린 초승달.
-            // 배경의 별이 그대로 비쳐서 홈의 우주와 끊기지 않는다(CrescentGlyph 주석 참고).
-            CrescentGlyph(size: 116)
+            // 고른 시간만큼 찬 달 — 휠을 돌리면 달이 차고 기운다(8시간이면 보름달).
+            // 장식이 아니라 "얼마나 오래" 를 보여 주는 그림이다.
+            MoonPhaseGlyph(fullness: selectedFullness, size: 132)
 
             Spacer()
 
@@ -94,11 +100,9 @@ struct TimerView: View {
         VStack(spacing: 40) {
             Spacer()
 
-            // 원형 프로그레스 바
-            ZStack {
-                timerManager.getCircularProgressBar()
-                    .frame(width: 280, height: 280)
-                    .accessibilityHidden(true)
+            // 달이 곧 진행 표시다 — 시작할 때의 달에서 시간이 갈수록 기울어, 다 기울면 소리가 멎는다.
+            VStack(spacing: DS.Spacing.xl) {
+                MoonPhaseGlyph(fullness: selectedFullness * timerManager.progress, size: 200)
 
                 VStack(spacing: DS.Spacing.xs) {
                     timerManager.getTimeText()
@@ -181,5 +185,64 @@ struct TimerView: View {
             .padding(.horizontal, 60)
             .padding(.bottom, 60)
         }
+    }
+}
+
+// MARK: - Moon Phase
+
+/// 찬 정도(0 = 그믐, 0.5 = 반달, 1 = 보름)를 그리는 달. 타이머의 길이와 남은 시간을 보여 준다.
+/// 채운 원판을 깔지 않고 빛으로만 그린다 — 어두운 쪽으로 배경의 별이 비친다.
+struct MoonPhaseGlyph: View {
+    var fullness: Double
+    var size: CGFloat = 132
+
+    var body: some View {
+        let moon = size * 0.62
+        ZStack {
+            // 달빛 — 찰수록 밝다.
+            Circle()
+                .fill(RadialGradient(colors: [DS.Colors.accent.opacity(0.10 + 0.24 * fullness), DS.Colors.accent.opacity(0)],
+                                     center: .center, startRadius: 0, endRadius: size * 0.5))
+            // 어두운 쪽 — 윤곽만 남겨 달이 어디까지인지 알게 한다.
+            Circle()
+                .strokeBorder(DS.Colors.accent.opacity(0.22), lineWidth: 1)
+                .frame(width: moon, height: moon)
+            // 빛나는 쪽
+            MoonPhaseShape(fullness: fullness)
+                .fill(LinearGradient(colors: [.white, DS.Colors.accent.opacity(0.85)],
+                                     startPoint: .topTrailing, endPoint: .bottomLeading))
+                .frame(width: moon, height: moon)
+                .shadow(color: DS.Colors.accent.opacity(0.5), radius: size * 0.08)
+        }
+        .frame(width: size, height: size)
+        .animation(.easeInOut(duration: 0.6), value: fullness)
+        .accessibilityHidden(true)
+    }
+}
+
+/// 달의 빛나는 부분 — 오른쪽 가장자리 반원과, 찬 정도에 따라 좌우로 움직이는 명암 경계(타원 호).
+struct MoonPhaseShape: Shape {
+    var fullness: Double
+
+    var animatableData: Double {
+        get { fullness }
+        set { fullness = newValue }
+    }
+
+    func path(in rect: CGRect) -> Path {
+        let r = min(rect.width, rect.height) / 2
+        let c = CGPoint(x: rect.midX, y: rect.midY)
+        let f = min(max(fullness, 0), 1)
+        // 경계의 가로 반지름: 초승달이면 오른쪽(+), 보름에 가까우면 왼쪽(−)으로 불룩하다.
+        let w = r * CGFloat(1 - 2 * f)
+        var path = Path()
+        path.move(to: CGPoint(x: c.x, y: c.y - r))
+        path.addArc(center: c, radius: r, startAngle: .degrees(-90), endAngle: .degrees(90), clockwise: false)
+        for step in 0...48 {
+            let a = Double.pi / 2 - Double.pi * Double(step) / 48
+            path.addLine(to: CGPoint(x: c.x + w * CGFloat(cos(a)), y: c.y + r * CGFloat(sin(a))))
+        }
+        path.closeSubpath()
+        return path
     }
 }

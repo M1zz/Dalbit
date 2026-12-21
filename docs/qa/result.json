@@ -1,22 +1,23 @@
 {
  "date": "2026-12-21",
- "commit": "2306af7",
+ "commit": "33698bd",
  "verdict": "pass",
  "passed": 21,
  "failed": 0,
  "bugs": [],
  "suspects": [],
  "notChecked": [
-  "나머지 22개 언어(ja, en-GB, zh-Hans, zh-Hant, ru, es, de, fr, it, pt-BR, th, vi, cs, da, el, fi, id, nb, nl, pl, sv, tr)",
+  "나머지 23개 언어의 눈으로 보는 확인(en, ja, en-GB, zh-Hans, zh-Hant, ru, es, de, fr, it, pt-BR, th, vi, cs, da, el, fi, id, nb, nl, pl, sv, tr)",
   "아이패드 · 맥 판",
   "요금제 창의 상품 · 가격 · 실제 구매 · 복원 · 오퍼 코드",
   "프리미엄 상태에서 '내 회원 카드' 줄",
   "홈 화면 달 위젯",
   "잠잘 시간 알림 도착과 알림을 눌러 재생",
-  "실제 소리 · 알람 울림 · 화면 꺼진 뒤 재생",
+  "실제 소리 · 알람 울림 · 화면 저절로 어두워짐",
   "Siri로 빗소리 틀기 · 바깥 링크",
   "소리 만들기 슬라이더 값 저장",
-  "알람 편집 · 온보딩 · 내 데이터 화면의 스위치 · 영어 업데이트 소식 화면"
+  "알람 편집 · 온보딩 · 내 데이터 화면의 스위치",
+  "배포 전 검사 스크립트 전체(단위 시험 포함)"
  ],
  "device": "iPhone 18 Pro 시뮬레이터 (iOS 27.2)",
  "locales": [
@@ -208,6 +209,12 @@
    "area": "다국어",
    "feature": "나머지 22개 언어",
    "what": "이번 실행의 범위가 ko · en 뿐이었다",
+   "result": "skip"
+  },
+  {
+   "area": "버튼",
+   "feature": "배포 전 검사를 막던 탐침 시험",
+   "what": "사라지는 토스트 글자를 집다 터지던 기록용 탐침 시험을 지우고 같은 약점이 있던 시험 5곳을 고친 뒤 화면 시험 타겟 전체를 돌렸다(판정에는 세지 않음)",
    "result": "skip"
   }
  ]

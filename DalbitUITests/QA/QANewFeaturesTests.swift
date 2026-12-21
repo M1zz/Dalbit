@@ -92,7 +92,7 @@ final class QANewFeaturesTests: XCTestCase {
         XCTAssertFalse(app.switches["즐겨찾기만 재생"].exists && r.isHittable && app.navigationBars["설정"].exists
                        && app.navigationBars.count == 1 && app.staticTexts.count < 1,
                        "새 화면이 열려야 한다")
-        let texts = app.staticTexts.allElementsBoundByIndex.filter { $0.isHittable }.map(\.label).joined(separator: " ")
+        let texts = QA.labels(app, onScreenOnly: true).joined(separator: " ")
         XCTAssertTrue(texts.contains("기기") || texts.contains("iCloud") || texts.contains("저장"),
                       "데이터가 어디에 저장되는지 말하는 글이 보여야 한다: \(texts.prefix(300))")
         XCTAssertFalse(app.navigationBars["설정"].exists, "설정이 아닌 새 화면이어야 한다")
@@ -132,7 +132,7 @@ final class QANewFeaturesTests: XCTestCase {
         r.tap(); sleep(3)
         QA.dump(app, "WHATSNEW")
         QA.shot(self, "업데이트소식")
-        let texts = app.staticTexts.allElementsBoundByIndex.map(\.label).joined(separator: " ")
+        let texts = QA.labels(app).joined(separator: " ")
         print("QA-WHATSNEW-TEXTS \(texts)")
         XCTAssertTrue(texts.contains("2026.51.1"), "업데이트 소식이 이번 버전 번호를 보여 줘야 한다: \(texts.prefix(400))")
         // 릴리즈노트 2026.51.1 의 새 기능 셋: 위젯 · 잠잘 시간 알림 · 친구에게 소개
@@ -150,9 +150,7 @@ final class QANewFeaturesTests: XCTestCase {
         openSettings()
         var seen = Set<String>()
         for i in 0..<7 {
-            for e in app.buttons.allElementsBoundByIndex + app.staticTexts.allElementsBoundByIndex where e.exists {
-                seen.insert(e.label)
-            }
+            seen.formUnion(QA.labels(app, [.button, .staticText]))
             if i == 0 { QA.dump(app, "SETTINGS-TOP") }
             app.swipeUp(); sleep(1)
         }
@@ -172,8 +170,7 @@ final class QANewFeaturesTests: XCTestCase {
         plan.tap(); sleep(4)
         QA.dump(app, "PLAN")
         QA.shot(self, "요금제-화면")
-        let texts = (app.staticTexts.allElementsBoundByIndex + app.buttons.allElementsBoundByIndex)
-            .map(\.label).joined(separator: " | ")
+        let texts = QA.labels(app, [.staticText, .button]).joined(separator: " | ")
         print("QA-PLAN-TEXTS \(texts)")
         XCTAssertTrue(texts.contains("모든 소리") && texts.contains("무료"), "요금제 화면에 '모든 소리는 무료' 가 보여야 한다: \(texts.prefix(500))")
         XCTAssertFalse(texts.contains("잠금 해제"), "요금제 화면이 소리를 '잠금 해제' 한다고 말하면 안 된다(모든 소리는 무료): \(texts.prefix(500))")

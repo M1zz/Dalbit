@@ -345,7 +345,7 @@ final class QACoreTests: XCTestCase {
         QA.dump(app, "FOURTH")
         var fourthSaved = false
         if paywallShown {
-            let texts = app.staticTexts.allElementsBoundByIndex.map(\.label).joined(separator: " | ")
+            let texts = QA.labels(app).joined(separator: " | ")
             print("QA-PAYWALL-TEXTS \(texts)")
             paywallClose.tap(); sleep(2)
             XCTAssertTrue(QA.backToLibrary(app), "요금제 창을 닫으면 보관함으로 돌아와야 한다")

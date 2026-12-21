@@ -151,6 +151,21 @@ enum QA {
         app.launch()
     }
 
+    /// 화면의 글을 한 번에 찍어서 읽는다. `allElementsBoundByIndex.map(\.label)` 처럼 하나씩 다시 찾으면
+    /// 그 사이에 사라지는 글(토스트)에서 "No matches found for Element at index N" 으로 시험이 터진다.
+    static func labels(_ app: XCUIApplication, _ types: Set<XCUIElement.ElementType> = [.staticText], onScreenOnly: Bool = false) -> [String] {
+        guard let root = try? app.snapshot() else { return [] }
+        let screen = root.frame
+        var out: [String] = []
+        func visit(_ s: XCUIElementSnapshot) {
+            if types.contains(s.elementType), !s.label.isEmpty,
+               !onScreenOnly || (!s.frame.isEmpty && screen.intersects(s.frame)) { out.append(s.label) }
+            s.children.forEach(visit)
+        }
+        visit(root)
+        return out
+    }
+
     static func dump(_ app: XCUIApplication, _ tag: String) {
         print("=====QA-DUMP-BEGIN \(tag)=====")
         print(app.debugDescription)

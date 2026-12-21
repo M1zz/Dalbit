@@ -514,6 +514,14 @@ enum L {
         static let moodSea = "studio.mood_sea"
         static let moodMeditation = "studio.mood_meditation"
         static let moodSpace = "studio.mood_space"
+        // 귀에 거슬릴 때
+        static let fixTitle = "studio.fix_title"
+        static let fixIrregular = "studio.fix_irregular"
+        static let fixBalance = "studio.fix_balance"
+        static let fixLower = "studio.fix_lower"
+        static let fixHigher = "studio.fix_higher"
+        static let fixSwap = "studio.fix_swap"
+        static let fixUndo = "studio.fix_undo"
     }
 
     // MARK: - Alarm (알람 시계)

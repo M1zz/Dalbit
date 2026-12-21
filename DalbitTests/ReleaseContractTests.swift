@@ -373,3 +373,45 @@ final class InviteAndMoodTests: XCTestCase {
         }
     }
 }
+
+// MARK: - 귀에 거슬릴 때
+
+final class StudioFixTests: XCTestCase {
+    private func layer(_ filter: AudioFilter, volume: Float = 0.7) -> StudioLayer {
+        StudioLayer(filter: filter, category: .Bird, variation: AudioVariation(volume: volume, interval: 1.0))
+    }
+
+    func testLoosenMakesItLessRegularButStaysInRange() {
+        var layers = [layer(.Owl)]
+        XCTAssertEqual(layers[0].variation.intervalVariation, 0)
+        for _ in 0..<10 { layers = StudioFix.loosen(layers) }
+        XCTAssertEqual(layers[0].variation.intervalVariation, 0.9, accuracy: 0.001)
+        XCTAssertLessThanOrEqual(layers[0].variation.volumeVariation, 0.3)
+        XCTAssertLessThanOrEqual(layers[0].variation.pitchVariation, 1.2)
+    }
+
+    func testTameTurnsDownOnlyTheLoudest() {
+        let quiet = StudioFix.tame([layer(.Owl, volume: 0.9), layer(.Cuckoo, volume: 0.4)], background: 0.3)
+        XCTAssertEqual(quiet.layers[0].variation.volume, 0.675, accuracy: 0.001)
+        XCTAssertEqual(quiet.layers[1].variation.volume, 0.4)
+        XCTAssertEqual(quiet.background, 0.3)
+
+        let loudBackground = StudioFix.tame([layer(.Owl, volume: 0.5)], background: 0.8)
+        XCTAssertEqual(loudBackground.background ?? 0, 0.6, accuracy: 0.001)
+        XCTAssertEqual(loudBackground.layers[0].variation.volume, 0.5)
+    }
+
+    func testShiftStopsAtAnOctave() {
+        var layers = [layer(.Owl)]
+        for _ in 0..<10 { layers = StudioFix.shift(layers, by: -2) }
+        XCTAssertEqual(layers[0].variation.pitch, -12)
+    }
+
+    func testSwapPicksASiblingNotAlreadyUsedAndKeepsMySettings() {
+        let mine = [layer(.Owl, volume: 0.33), layer(.Cuckoo)]
+        let swapped = StudioFix.swap(mine, at: 0, siblings: [.Bird, .Owl, .Cuckoo, .Woodpecker])
+        XCTAssertEqual(swapped?.map(\.filter), [.Woodpecker, .Cuckoo])
+        XCTAssertEqual(swapped?[0].variation.volume, 0.33)
+        XCTAssertNil(StudioFix.swap(mine, at: 0, siblings: [.Owl, .Cuckoo]))
+    }
+}

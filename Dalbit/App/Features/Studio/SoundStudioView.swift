@@ -58,6 +58,58 @@ struct StudioMood: Identifiable {
     }
 }
 
+// MARK: - Quick Fix (귀에 거슬릴 때)
+
+/// 거슬리는 점을 말로 고르면 고쳐 준다 — 무엇을 얼마나 돌려야 하는지 몰라도 된다.
+/// 화면과 떨어뜨려 둔 것은 시험하기 위해서다. 모두 "한 번 누르면 조금"이고, 여러 번 누르면 더 간다.
+enum StudioFix {
+    /// 너무 규칙적일 때: 간격 · 음량 · 높낮이가 매번 조금씩 달라지게 한다.
+    static func loosen(_ layers: [StudioLayer]) -> [StudioLayer] {
+        layers.map { layer in
+            var layer = layer
+            layer.variation.intervalVariation = min(layer.variation.intervalVariation + 0.3, 0.9)
+            layer.variation.volumeVariation = min(layer.variation.volumeVariation + 0.1, 0.3)
+            layer.variation.pitchVariation = min(layer.variation.pitchVariation + 0.4, 1.2)
+            return layer
+        }
+    }
+
+    /// 하나만 너무 클 때: 가장 큰 것(배경 포함)을 4분의 1 줄인다.
+    static func tame(_ layers: [StudioLayer], background: Float?) -> (layers: [StudioLayer], background: Float?) {
+        let loudest = layers.map(\.variation.volume).max() ?? 0
+        if let background, background >= loudest { return (layers, background * 0.75) }
+        return (layers.map { layer in
+            guard layer.variation.volume >= loudest else { return layer }
+            var layer = layer
+            layer.variation.volume *= 0.75
+            return layer
+        }, background)
+    }
+
+    /// 다른 느낌으로: 전체를 반음 둘씩 낮추거나 높인다(위아래 한 옥타브까지).
+    static func shift(_ layers: [StudioLayer], by semitones: Float) -> [StudioLayer] {
+        layers.map { layer in
+            var layer = layer
+            layer.variation.pitch = min(max(layer.variation.pitch + semitones, -12), 12)
+            return layer
+        }
+    }
+
+    /// 같은 분류의 다른 소리로 바꾼다 — 조절해 둔 값은 그대로 가져간다. 바꿀 것이 없으면 nil.
+    static func swap(_ layers: [StudioLayer], at index: Int, siblings: [AudioFilter]) -> [StudioLayer]? {
+        guard layers.indices.contains(index) else { return nil }
+        let taken = Set(layers.map(\.filter))
+        let start = siblings.firstIndex(of: layers[index].filter) ?? -1
+        let next = (1...max(siblings.count, 1)).lazy
+            .map { siblings.isEmpty ? layers[index].filter : siblings[(start + $0) % siblings.count] }
+            .first { !taken.contains($0) }
+        guard let next else { return nil }
+        var layers = layers
+        layers[index] = StudioLayer(filter: next, category: layers[index].category, variation: layers[index].variation)
+        return layers
+    }
+}
+
 // MARK: - Studio View
 
 struct SoundStudioView: View {
@@ -108,6 +160,9 @@ struct SoundStudioView: View {
     @State private var showSaveAlert = false
     @State private var soundTitle = ""
     @State private var didSave = false
+    /// 고치기 전 모습들 — "되돌려 비교" 가 하나씩 꺼낸다.
+    @State private var fixHistory: [FixSnapshot] = []
+    private struct FixSnapshot { let layers: [StudioLayer]; let background: Float }
     /// 만들다 나간 소리 — 저장하지 않고 나가도 다음에 열면 그대로 이어진다.
     private static let draftKey = "studio.draft"
 
@@ -198,6 +253,9 @@ struct SoundStudioView: View {
                         // 한 번에 만들기 — 새로 만들 때만. 고칠 때는 이미 내 소리가 펼쳐져 있다.
                         if source == nil { quickSection() }
 
+                        // 귀에 거슬릴 때 — 무언가 들리고 있을 때만.
+                        if canSave { fixSection() }
+
                         // STEP 1 — 어디서 들리나요? (배경음)
                         backgroundSection()
 
@@ -271,6 +329,81 @@ struct SoundStudioView: View {
                 .foregroundColor(DS.Colors.textSecondary)
                 .padding(.horizontal, DS.Spacing.screen)
         }
+    }
+
+    // MARK: - 귀에 거슬릴 때
+
+    @ViewBuilder
+    private func fixSection() -> some View {
+        VStack(alignment: .leading, spacing: DS.Spacing.sm) {
+            SectionHeader(title: L.Studio.fixTitle.localized, systemIcon: "ear")
+                .padding(.horizontal, DS.Spacing.screen)
+
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: DS.Spacing.sm) {
+                    if !fixHistory.isEmpty {
+                        fixChip(L.Studio.fixUndo, icon: "arrow.uturn.backward", id: "undo") {
+                            guard let last = fixHistory.popLast() else { return }
+                            selectedLayers = last.layers
+                            backgroundVolume = last.background
+                        }
+                    }
+                    if !selectedLayers.isEmpty {
+                        fixChip(L.Studio.fixIrregular, icon: "waveform.path", id: "irregular") {
+                            selectedLayers = StudioFix.loosen(selectedLayers)
+                        }
+                    }
+                    if selectedLayers.count + (selectedBackground == nil ? 0 : 1) > 1 {
+                        fixChip(L.Studio.fixBalance, icon: "speaker.wave.1.fill", id: "balance") {
+                            let tamed = StudioFix.tame(selectedLayers, background: selectedBackground == nil ? nil : backgroundVolume)
+                            selectedLayers = tamed.layers
+                            backgroundVolume = tamed.background ?? backgroundVolume
+                        }
+                    }
+                    if !selectedLayers.isEmpty {
+                        fixChip(L.Studio.fixLower, icon: "arrow.down", id: "lower") {
+                            selectedLayers = StudioFix.shift(selectedLayers, by: -2)
+                        }
+                        fixChip(L.Studio.fixHigher, icon: "arrow.up", id: "higher") {
+                            selectedLayers = StudioFix.shift(selectedLayers, by: 2)
+                        }
+                        fixChip(L.Studio.fixSwap, icon: "arrow.triangle.2.circlepath", id: "swap") {
+                            // 조절 패널이 열린 소리를, 없으면 마지막에 더한 소리를 바꾼다.
+                            let index = selectedLayers.firstIndex { $0.filter == editingFilter } ?? selectedLayers.count - 1
+                            let siblings = viewModel.filterDictionary[selectedLayers[index].category] ?? []
+                            guard let swapped = StudioFix.swap(selectedLayers, at: index, siblings: siblings) else { return }
+                            if editingFilter == selectedLayers[index].filter { editingFilter = swapped[index].filter }
+                            selectedLayers = swapped
+                        }
+                    }
+                }
+                .padding(.horizontal, DS.Spacing.screen)
+            }
+        }
+    }
+
+    /// 고치는 단추 하나. 누르기 전 모습을 남겨 두어 되돌려 비교할 수 있다("되돌려 비교" 자신은 남기지 않는다).
+    private func fixChip(_ titleKey: String, icon: String, id: String, change: @escaping () -> Void) -> some View {
+        Button {
+            let before = FixSnapshot(layers: selectedLayers, background: backgroundVolume)
+            let count = fixHistory.count
+            change()
+            if id != "undo", fixHistory.count == count,
+               before.layers != selectedLayers || before.background != backgroundVolume {
+                fixHistory.append(before)
+            }
+            Haptics.selection()
+            restartPreview()
+        } label: {
+            Label(titleKey.localized, systemImage: icon)
+                .font(DS.Font.subhead().weight(.semibold))
+                .foregroundColor(DS.Colors.textPrimary)
+                .padding(.horizontal, DS.Spacing.md)
+                .padding(.vertical, DS.Spacing.sm)
+                .dsGlassPanel(radius: DS.Radius.md)
+        }
+        .buttonStyle(.plain)
+        .accessibilityIdentifier("studio.fix.\(id)")
     }
 
     /// 분위기 하나를 누르면 배경과 소리가 한 번에 놓이고 바로 들린다. 아래에 그대로 펼쳐져 고칠 수 있다.

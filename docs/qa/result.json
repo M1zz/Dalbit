@@ -1,38 +1,278 @@
 {
-  "date": "2026-12-16",
-  "commit": "adb7609",
-  "verdict": "fail",
-  "passed": 12,
-  "failed": 2,
-  "bugs": [
-    {"id": "free-limit-not-enforced", "title": "무료 사용자가 4번째 소리도 저장됨 (스토어: 3개까지)", "severity": "high", "locale": "ko", "test": "QACoreTests/test09_FreeLimitOfThreeSounds"},
-    {"id": "en-studio-names-truncated", "title": "영어 소리 만들기에서 배경 이름이 잘려 Space Cinematic I·II·III 등이 구분되지 않음", "severity": "medium", "locale": "en-US", "test": "QALocalizationEnTests/testWalkEnglish (스크린샷)"},
-    {"id": "whats-new-stale-version", "title": "업데이트 소식이 '버전 4.1.1'을 가리킴 (앱은 2026.50.1)", "severity": "low", "locale": "ko,en-US", "test": "QALocalizationKoTests/testWalkKorean (스크린샷)"},
-    {"id": "back-button-a11y-label", "title": "설정·소리 만들기의 뒤로 버튼 접근성 이름이 '수면 타이머'", "severity": "low", "locale": "ko", "test": "QAExploreTests/testDumpScreens"}
-  ],
-  "suspects": [
-    {"id": "current-sound-changes", "title": "보관함을 열었다 닫으면(또는 잠시 뒤) 듣던 소리가 '우주'에서 '보이드'로 바뀜", "severity": "medium", "locale": "ko", "test": "QACoreTests/test05b_OpeningLibraryKeepsCurrentSound"},
-    {"id": "swipe-not-reversible", "title": "왼쪽으로 밀었다 오른쪽으로 밀어도 앞 소리로 돌아오지 않음", "severity": "low", "locale": "ko", "test": "QACoreTests/test04_SwipeSidewaysChangesSound"},
-    {"id": "paywall-copy-mismatch", "title": "요금제 화면은 '모든 사운드 잠금 해제', 스토어는 '무료로 모든 소리'", "severity": "low", "locale": "ko", "test": "QACoreTests/test09_FreeLimitOfThreeSounds"},
-    {"id": "tip-sheet-during-uitesting", "title": "-uiTesting으로 켜도 후원(팁) 창이 소리 만들기 위에 뜸", "severity": "low", "locale": "ko", "test": "QAExploreTests/testDumpScreens"}
-  ],
-  "notChecked": [
-    "실제 소리 출력·레이어 믹스·타이머 페이드 아웃 (귀로)",
-    "화면 잠금 뒤 백그라운드 재생",
-    "알람이 실제로 울리는지",
-    "구독 구매·복원·오퍼 코드·무료 체험 (상품 정보 로딩도)",
-    "Siri로 빗소리 30분 틀기",
-    "바깥 링크·메일·리뷰",
-    "ja, en-GB, zh-Hans, zh-Hant, ru, es, de, fr, it, pt-BR, th, vi, cs, da, el, fi, id, nb, nl, pl, sv, tr",
-    "아이패드·맥 판",
-    "소리 만들기 슬라이더 값 저장 유지",
-    "알람 편집·온보딩 화면 버튼",
-    "en-US 다국어 시험 재실행 (시험 수정 후)"
-  ],
-  "device": "iPhone 16 Plus (실기기, iOS 27.2.1)",
-  "locales": ["ko", "en-US"],
-  "failures": [
-    {"feature": "무료 3개 한도", "what": "무료 상태에서 소리를 4개째 만들어 저장했는데 요금제 안내 없이 보관함에 저장됐다", "test": "QACoreTests/test09_FreeLimitOfThreeSounds", "locale": "ko"},
-    {"feature": "듣던 소리 유지", "what": "'우주'를 듣다가 보관함을 열었다 닫았더니 달의 소리가 '보이드'로 바뀌어 있었다", "test": "QACoreTests/test05b_OpeningLibraryKeepsCurrentSound", "locale": "ko"}
-  ]
+ "date": "2026-12-21",
+ "commit": "fd5c0e2",
+ "verdict": "fail",
+ "passed": 18,
+ "failed": 1,
+ "bugs": [
+  {
+   "id": "free-limit-not-enforced",
+   "title": "무료 사용자가 4번째 소리도 저장됨 (스토어: 3개까지)",
+   "severity": "high",
+   "locale": "ko",
+   "test": "QACoreTests/test09_FreeLimitOfThreeSounds"
+  }
+ ],
+ "suspects": [
+  {
+   "id": "whats-new-partial",
+   "title": "업데이트 소식에 위젯 · 친구에게 소개가 없고 지난 버전 항목(Siri · Mac)이 있음",
+   "severity": "low",
+   "locale": "ko",
+   "test": "QANewFeaturesTests/test04_WhatsNewShowsThisRelease"
+  },
+  {
+   "id": "app-version-behind",
+   "title": "설정의 앱 버전은 2026.50.1 (22), 업데이트 소식 · 릴리즈노트는 2026.51.1",
+   "severity": "low",
+   "locale": "ko,en-US",
+   "test": "QALocalizationKoTests/testWalkKorean (스크린샷)"
+  },
+  {
+   "id": "swipe-not-reversible",
+   "title": "왼쪽으로 밀었다 오른쪽으로 밀어도 앞 소리로 돌아오지 않음",
+   "severity": "low",
+   "locale": "ko",
+   "test": "QACoreTests/test04_SwipeSidewaysChangesSound"
+  },
+  {
+   "id": "paywall-copy-mismatch",
+   "title": "요금제 화면은 '모든 사운드 잠금 해제', 스토어는 '무료로 모든 소리'",
+   "severity": "low",
+   "locale": "ko",
+   "test": "QACoreTests/test09_FreeLimitOfThreeSounds"
+  },
+  {
+   "id": "settings-row-style",
+   "title": "설정의 '개발자 응원하기' · '잠잘 시간 알림' 행만 옆 행과 모양이 다름",
+   "severity": "low",
+   "locale": "ko,en-US",
+   "test": "QALocalizationEnTests/testWalkEnglish (스크린샷)"
+  },
+  {
+   "id": "en-companion-apps-truncated",
+   "title": "영어 '함께 쓰는 앱' 의 앱 이름 줄이 잘림",
+   "severity": "low",
+   "locale": "en-US",
+   "test": "QALocalizationEnTests/testWalkEnglish (스크린샷)"
+  }
+ ],
+ "notChecked": [
+  "홈 화면 달 위젯",
+  "잠잘 시간 알림 도착과 알림을 눌러 재생",
+  "무료 한도를 상품 정보가 불러와진 TestFlight 빌드에서",
+  "실제 소리 출력 · 레이어 믹스 · 타이머 페이드 아웃 (귀로)",
+  "화면 잠금 뒤 재생 · 자동 화면 어둡게",
+  "알람이 실제로 울리는지",
+  "구독 구매 · 복원 · 오퍼 코드 · 무료 체험",
+  "Siri로 빗소리 틀기",
+  "바깥 링크 · 메일 · 리뷰 · 공유로 실제 보내기",
+  "ja, en-GB, zh-Hans, zh-Hant, ru, es, de, fr, it, pt-BR, th, vi, cs, da, el, fi, id, nb, nl, pl, sv, tr",
+  "아이패드 · 맥 판",
+  "소리 만들기 슬라이더 값 저장 유지",
+  "알람 편집 · 온보딩 · 내 데이터 화면의 스위치"
+ ],
+ "device": "iPhone 18 Pro 시뮬레이터 (iOS 27.2)",
+ "locales": [
+  "ko",
+  "en-US"
+ ],
+ "failures": [
+  {
+   "feature": "무료 3개 한도",
+   "what": "무료 상태에서 소리를 4개째 만들어 저장했는데 요금제 안내 없이 보관함에 저장됐다",
+   "test": "QACoreTests/test09_FreeLimitOfThreeSounds",
+   "locale": "ko"
+  }
+ ],
+ "checks": [
+  {
+   "area": "핵심 기능",
+   "feature": "달을 눌러 재생 · 멈춤",
+   "what": "달을 누르니 재생 상태가 바뀌고 한 번 더 누르니 원래대로 돌아왔다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QACoreTests/test03_TapMoonTogglesPlayback"
+  },
+  {
+   "area": "핵심 기능",
+   "feature": "옆으로 밀어 다른 소리",
+   "what": "왼쪽 · 오른쪽으로 밀 때마다 달의 소리가 다른 것으로 바뀌었다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QACoreTests/test04_SwipeSidewaysChangesSound"
+  },
+  {
+   "area": "핵심 기능",
+   "feature": "듣던 소리 유지",
+   "what": "보관함을 열었다 닫고, 검색만 하고 닫아도 듣던 소리가 그대로였다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QACoreTests/test05b_OpeningLibraryKeepsCurrentSound"
+  },
+  {
+   "area": "핵심 기능",
+   "feature": "수면 타이머",
+   "what": "재생 중에 1분 타이머를 걸고 기다리니 소리가 멈췄다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QACoreTests/test06_SleepTimerStopsPlayback"
+  },
+  {
+   "area": "핵심 기능",
+   "feature": "내 데이터는 어디에",
+   "what": "설정에서 눌러 저장 위치를 설명하는 화면이 열리고 설정으로 돌아왔다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QANewFeaturesTests/test02_DataLocationOpensAndReturns"
+  },
+  {
+   "area": "핵심 기능",
+   "feature": "친구에게 소개하기",
+   "what": "설정에서 누르니 공유 창이 떴고 닫으니 설정으로 돌아왔다(보내지는 않음)",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QANewFeaturesTests/test03_ShareWithFriendsOpensShareSheet"
+  },
+  {
+   "area": "핵심 기능",
+   "feature": "업데이트 소식",
+   "what": "설정에서 열어 이번 버전 번호와 잠잘 시간 알림이 보이는 것을 확인했다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QANewFeaturesTests/test04_WhatsNewShowsThisRelease"
+  },
+  {
+   "area": "핵심 기능",
+   "feature": "무료 3개 한도",
+   "what": "무료 상태에서 소리를 4개째 만들어 저장했는데 요금제 안내 없이 보관함에 저장됐다",
+   "result": "fail",
+   "locale": "ko",
+   "test": "QACoreTests/test09_FreeLimitOfThreeSounds"
+  },
+  {
+   "area": "저장",
+   "feature": "소리 만들어 저장",
+   "what": "비 배경과 부드러운 빗소리로 만든 소리가 강제로 끄고 다시 켠 뒤에도 보관함에 있고, 누르니 홈에서 재생됐다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QACoreTests/test01_CreatedSoundSurvivesRelaunch"
+  },
+  {
+   "area": "저장",
+   "feature": "소리 지우기",
+   "what": "지운 소리가 다시 켠 뒤에도 돌아오지 않았다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QACoreTests/test02_DeletedSoundStaysDeleted"
+  },
+  {
+   "area": "저장",
+   "feature": "즐겨찾기",
+   "what": "달을 길게 눌러 담은 즐겨찾기가 다시 켠 뒤에도 남았다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QACoreTests/test05_FavoriteSurvivesRelaunch"
+  },
+  {
+   "area": "저장",
+   "feature": "알람",
+   "what": "월요일 싱잉볼 알람이 다시 켠 뒤에도 남고, 지운 뒤에는 돌아오지 않았다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QACoreTests/test07_AlarmSurvivesRelaunch"
+  },
+  {
+   "area": "저장",
+   "feature": "설정 스위치",
+   "what": "'효과음 끄기' 를 바꾼 값이 다시 켠 뒤에도 남았다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QACoreTests/test08_SettingSurvivesRelaunch"
+  },
+  {
+   "area": "저장",
+   "feature": "잠잘 시간 알림",
+   "what": "스위치를 켜니 시간 칸이 나오고, 다시 켠 뒤에도 켜져 있었다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QANewFeaturesTests/test01_BedtimeReminderSurvivesRelaunch"
+  },
+  {
+   "area": "다국어",
+   "feature": "한국어 화면 11곳",
+   "what": "홈 · 보관함 · 소리 만들기 · 설정 · 타이머 · 알람을 돌았고 키 노출이나 죽는 곳이 없었다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QALocalizationKoTests/testWalkKorean"
+  },
+  {
+   "area": "다국어",
+   "feature": "영어 화면 11곳",
+   "what": "같은 화면을 영어로 돌았고 한글 섞임 · 키 노출이 없었으며 배경 이름 잘림도 고쳐졌다",
+   "result": "pass",
+   "locale": "en-US",
+   "test": "QALocalizationEnTests/testWalkEnglish"
+  },
+  {
+   "area": "버튼",
+   "feature": "설정의 행 9개",
+   "what": "행마다 눌러 화면이 열리고 돌아올 수 있었다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QAButtonsTests/testSettingsRowsOpenAndReturn"
+  },
+  {
+   "area": "버튼",
+   "feature": "타이머 시작 · 중지",
+   "what": "시작한 타이머를 중지하고 닫기로 홈에 돌아왔다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QAButtonsTests/testTimerStartAndCancel"
+  },
+  {
+   "area": "버튼",
+   "feature": "보관함 검색 · 닫기",
+   "what": "'딥' 을 검색하니 맞는 결과만 나오고 닫기로 홈에 돌아왔다",
+   "result": "pass",
+   "locale": "ko",
+   "test": "QAButtonsTests/testLibraryCloseAndSearch"
+  },
+  {
+   "area": "핵심 기능",
+   "feature": "홈 화면 달 위젯",
+   "what": "위젯을 눌러 재생되는지는 자동으로 볼 수 없어 사람이 봐야 한다",
+   "result": "skip"
+  },
+  {
+   "area": "핵심 기능",
+   "feature": "잠잘 시간 알림 도착",
+   "what": "알림이 실제로 오고 누르면 재생되는지는 보지 못했다",
+   "result": "skip"
+  },
+  {
+   "area": "핵심 기능",
+   "feature": "실제 소리 · 서서히 줄어드는 타이머",
+   "what": "귀로 들어야 해서 보지 못했다",
+   "result": "skip"
+  },
+  {
+   "area": "핵심 기능",
+   "feature": "구독 구매 · 복원",
+   "what": "결제는 누르지 않았다",
+   "result": "skip"
+  },
+  {
+   "area": "저장",
+   "feature": "소리 만들기 슬라이더 값",
+   "what": "바꾼 볼륨 · 간격 · 공간감이 저장 뒤에도 남는지는 시간이 모자라 보지 못했다",
+   "result": "skip"
+  },
+  {
+   "area": "다국어",
+   "feature": "나머지 22개 언어",
+   "what": "이번 실행의 범위 밖이다",
+   "result": "skip"
+  }
+ ]
 }

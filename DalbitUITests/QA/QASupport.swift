@@ -15,7 +15,7 @@ enum QA {
             "-didShowOnboarding", "YES",
             "-didShowGestureCoach", "YES",
             "-didShowSwipeHint", "YES",
-            "-whatsNew.lastSeenVersion", "4.1.1",
+            "-whatsNew.lastSeenVersion", "2026.51.1",
             "-idleDimmingEnabled", "NO",
             "-AppleLanguages", "(\(lang))",
             "-AppleLocale", regions[lang] ?? "en_US"

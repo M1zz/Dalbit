@@ -81,6 +81,7 @@ final class QACoreTests: XCTestCase {
         XCTAssertTrue(moon.waitForExistence(timeout: 10))
         XCTAssertEqual(moon.value as? String, name, "보관함에서 고른 소리가 달에 걸려야 한다")
         XCTAssertEqual(moon.label, "일시정지", "고른 소리가 재생 중이어야 한다")
+        QA.shot(self, "빗소리-재생중-홈")
 
         deleteFromLibrary(name)
     }
@@ -277,24 +278,27 @@ final class QACoreTests: XCTestCase {
     // MARK: - 8. 설정을 바꾼 것이 다시 켜도 남는다
 
     func test08_SettingSurvivesRelaunch() throws {
+        // '즐겨찾기만 재생' 은 즐겨찾기가 없으면 잠겨 있어(새로 깐 상태), 늘 누를 수 있는 '효과음 끄기' 로 본다.
+        let label = "효과음 끄기"
+        func toggle(_ sw: XCUIElement) { sw.coordinate(withNormalizedOffset: CGVector(dx: 0.9, dy: 0.5)).tap(); sleep(1) }
         XCTAssertTrue(QA.openLibrary(app))
         app.buttons["library.settings"].tap()
-        let sw = app.switches["즐겨찾기만 재생"]
+        let sw = app.switches[label]
         XCTAssertTrue(sw.waitForExistence(timeout: 10))
         let before = sw.value as? String
-        sw.switches.firstMatch.exists ? sw.switches.firstMatch.tap() : sw.tap()
-        sleep(1)
+        toggle(sw)
         let changed = sw.value as? String
         XCTAssertNotEqual(before, changed, "스위치를 누르면 값이 바뀌어야 한다")
         QA.relaunch(app)
         XCTAssertTrue(QA.moon(app).waitForExistence(timeout: 40)); sleep(2)
         XCTAssertTrue(QA.openLibrary(app))
         app.buttons["library.settings"].tap()
-        let sw2 = app.switches["즐겨찾기만 재생"]
+        let sw2 = app.switches[label]
         XCTAssertTrue(sw2.waitForExistence(timeout: 10))
         XCTAssertEqual(sw2.value as? String, changed, "다시 켠 뒤에도 설정 값이 남아야 한다")
         // 되돌리기
-        sw2.switches.firstMatch.exists ? sw2.switches.firstMatch.tap() : sw2.tap()
+        toggle(sw2)
+        XCTAssertEqual(sw2.value as? String, before, "되돌릴 수 있어야 한다")
     }
 
     // MARK: - 9. 무료는 내 소리 3개까지 — 4번째에서 요금제 안내
@@ -335,7 +339,7 @@ final class QACoreTests: XCTestCase {
             // 스튜디오가 열렸다면 저장까지 시도 — 저장되면 안 된다.
             _ = QA.backToLibrary(app)
             let saved = QA.createSound(app, name: n4) && findInLibrary(n4)
-            if saved { names.append(n4) }
+            if saved { names.append(n4); QA.shot(self, "네번째-저장됨-보관함") }
             XCTAssertFalse(saved, "무료 사용자가 4번째 소리를 저장할 수 있으면 안 된다(스토어: 3개까지)")
         }
     }

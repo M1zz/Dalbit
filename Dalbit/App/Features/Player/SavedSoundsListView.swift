@@ -518,31 +518,15 @@ struct RecommendationCard: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: DS.Spacing.sm) {
-            // 상단 아이콘 영역
-            ZStack {
-                Circle()
-                    .fill(
-                        LinearGradient(
-                            colors: [
-                                Color(hex: sound.color).opacity(0.55),
-                                Color(hex: sound.color).opacity(0.85)
-                            ],
-                            startPoint: .topLeading,
-                            endPoint: .bottomTrailing
-                        )
-                    )
-                    .frame(width: 56, height: 56)
-
-                if sound.isLayeredSound {
-                    SoundThumbnailView(sound: sound, size: 32)
-                } else {
-                    Image(sound.category.imageName)
-                        .resizable()
-                        .scaledToFit()
-                        .frame(width: 32, height: 32)
-                        .foregroundColor(.white)
+            // 그 소리의 사진 — 여러 소리를 겹친 것이면 무엇이 들었는지 작은 표식을 얹는다.
+            SoundPhoto(category: sound.category)
+                .frame(height: 84)
+                .clipShape(RoundedRectangle(cornerRadius: DS.Radius.sm, style: .continuous))
+                .overlay(alignment: .bottomLeading) {
+                    if sound.isLayeredSound {
+                        SoundThumbnailView(sound: sound, size: 32).padding(DS.Spacing.xs)
+                    }
                 }
-            }
 
             // 사운드 정보
             VStack(alignment: .leading, spacing: DS.Spacing.xxs) {

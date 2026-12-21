@@ -39,6 +39,7 @@ struct OnboardingView: View {
     var body: some View {
         ZStack {
             StarryBackground()
+            moonlitShore()
 
             VStack(spacing: 0) {
                 skipRow()
@@ -71,6 +72,21 @@ struct OnboardingView: View {
     }
 
     // MARK: - 조각들
+
+    /// 아래쪽에 달빛 내린 물가 — 밤에 켜는 앱이라는 걸 말 없이 보인다. 위로 갈수록 별 하늘에 녹아든다.
+    private func moonlitShore() -> some View {
+        VStack {
+            Spacer()
+            Color.clear
+                .frame(height: 420)
+                .overlay(Image("OnboardingMoonlight").resizable().scaledToFill())
+                .clipped()
+                .mask(LinearGradient(colors: [.clear, .black.opacity(0.55)], startPoint: .top, endPoint: .bottom))
+        }
+        .ignoresSafeArea()
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
+    }
 
     @ViewBuilder
     private func skipRow() -> some View {

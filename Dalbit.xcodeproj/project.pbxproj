@@ -64,6 +64,7 @@
 		8F0FC48F29C1D9D500F923A5 /* CustomSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F0FC48E29C1D9D500F923A5 /* CustomSound.swift */; };
 		8F0FC49129C1D9F500F923A5 /* OriginalSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F0FC49029C1D9F500F923A5 /* OriginalSound.swift */; };
 		8F31407D29D428B900BB5410 /* UserFileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F31407C29D428B900BB5410 /* UserFileManager.swift */; };
+		D4B1A0C0F0E1D2C3B4A59688 /* Photos.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D4B1A0C0F0E1D2C3B4A59687 /* Photos.xcassets */; };
 		8F36BFCE2A14F57F00514BBE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8F36BFCD2A14F57F00514BBE /* Assets.xcassets */; };
 		8F36BFD22A151E4A00514BBE /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F36BFD12A151E4A00514BBE /* Enums.swift */; };
 		8F36BFD42A151E6D00514BBE /* Common.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F36BFD32A151E6D00514BBE /* Common.swift */; };
@@ -327,6 +328,7 @@
 		8F0FC48E29C1D9D500F923A5 /* CustomSound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomSound.swift; sourceTree = "<group>"; };
 		8F0FC49029C1D9F500F923A5 /* OriginalSound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OriginalSound.swift; sourceTree = "<group>"; };
 		8F31407C29D428B900BB5410 /* UserFileManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserFileManager.swift; sourceTree = "<group>"; };
+		D4B1A0C0F0E1D2C3B4A59687 /* Photos.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Photos.xcassets; sourceTree = "<group>"; };
 		8F36BFCD2A14F57F00514BBE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		8F36BFD12A151E4A00514BBE /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
 		8F36BFD32A151E6D00514BBE /* Common.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Common.swift; sourceTree = "<group>"; };
@@ -750,6 +752,7 @@
 			children = (
 				594012552A17DAFE00221DE7 /* Sound */,
 				8F36BFCD2A14F57F00514BBE /* Assets.xcassets */,
+				D4B1A0C0F0E1D2C3B4A59687 /* Photos.xcassets */,
 			);
 			path = Assets;
 			sourceTree = "<group>";
@@ -1205,6 +1208,7 @@
 			files = (
 				5940125F2A17DCEB00221DE7 /* Basement.mp3 in Resources */,
 				8F36BFCE2A14F57F00514BBE /* Assets.xcassets in Resources */,
+				D4B1A0C0F0E1D2C3B4A59688 /* Photos.xcassets in Resources */,
 				8FFF99E52A1F4E0600E2474C /* SingingBowl.mp3 in Resources */,
 				58F3CDF92EF195C30059A247 /* meditation_10min.mp3 in Resources */,
 				58F3CDFA2EF195C30059A247 /* guitar_10min.mp3 in Resources */,

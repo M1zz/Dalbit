@@ -93,17 +93,19 @@ struct MacMainWindow: View {
         if let sound = viewModel.currentMacSound {
             VStack(spacing: 28) {
                 Spacer()
-                ZStack {
-                    Circle()
-                        .fill(DS.Colors.accentSoft)
-                        .frame(width: 180, height: 180)
-                        .scaleEffect(viewModel.isPlaying ? 1 : 0.92)
-                        .animation(.easeInOut(duration: 0.6), value: viewModel.isPlaying)
-                    Image(systemName: sound.macSymbol)
-                        .font(.system(size: 64, weight: .light))
-                        .foregroundStyle(DS.Colors.accent)
-                }
-                .accessibilityHidden(true)
+                SoundPhoto(category: sound.category)
+                    .overlay {
+                        if sound.category.photoName == nil {
+                            Image(systemName: sound.macSymbol)
+                                .font(.system(size: 64, weight: .light))
+                                .foregroundStyle(DS.Colors.accent)
+                        }
+                    }
+                    .frame(width: 200, height: 200)
+                    .clipShape(Circle())
+                    .scaleEffect(viewModel.isPlaying ? 1 : 0.92)
+                    .animation(.easeInOut(duration: 0.6), value: viewModel.isPlaying)
+                    .accessibilityHidden(true)
 
                 Text(sound.title)
                     .font(.largeTitle.weight(.semibold))

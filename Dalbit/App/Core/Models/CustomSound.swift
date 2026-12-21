@@ -317,23 +317,9 @@ enum SoundCategory: String, Codable, CaseIterable {
         }
     }
 
-    var imageName: String {
-        switch self {
-        case .none:
-            return "none"
-        case .WaterDrop:
-            return "WaterDrop"
-        case .SingingBowl:
-            return "SingingBowl"
-        case .Bird:
-            return "Bird"
-        case .Rain:
-            return "Rain"
-        case .Ambient:
-            return "Ambient"
-        case .ASMR:
-            return "ASMR"
-        }
+    /// 이 분류의 실제 사진(Photos.xcassets). 분류가 없으면 nil — 출처는 docs/engineering/photo-credits.md.
+    var photoName: String? {
+        self == .none ? nil : "Sound\(fileName)"
     }
 
     var defaultColor: String {

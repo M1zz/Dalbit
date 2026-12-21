@@ -31,15 +31,12 @@ struct SoundPlayerFullModalView: View {
         VStack {
             Spacer()
             
-            Image(viewModel.selectedSound?.category.imageName ?? viewModel.lastSound.category.imageName)
-                .resizable()
-                .scaledToFit()
-                .background(Color(hex: viewModel.selectedSound?.color ?? viewModel.lastSound.color))
+            SoundPhoto(category: (viewModel.selectedSound ?? viewModel.lastSound).category)
+                .aspectRatio(1, contentMode: .fit)
                 .clipShape(RoundedRectangle(cornerRadius: DS.Radius.lg, style: .continuous))
                 .shadow(color: DS.Shadow.floating.color, radius: DS.Shadow.floating.radius, y: DS.Shadow.floating.y)
                 .frame(maxWidth: .infinity)
                 .padding(.horizontal, DS.Spacing.xs)
-                .accessibilityHidden(true)
 
             Spacer()
 

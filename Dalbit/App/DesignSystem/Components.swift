@@ -66,6 +66,29 @@ struct StarryBackground: View {
     }
 }
 
+// MARK: - Sound Photo
+
+/// 소리 분류에 맞는 실제 사진. 밤에 켜는 앱이라 늘 어둡게 한 겹 덮어 눈부시지 않게 한다.
+/// 주어진 틀을 가득 채운다(크기 · 모양은 부르는 쪽이 정한다). 사진이 없는 분류는 은은한 표면색.
+struct SoundPhoto: View {
+    let category: SoundCategory
+    var dim: Double = 0.35
+
+    var body: some View {
+        Color.clear
+            .overlay {
+                if let name = category.photoName {
+                    Image(name).resizable().scaledToFill()
+                } else {
+                    DS.Colors.accentSoft
+                }
+            }
+            .overlay(Color.black.opacity(dim))
+            .clipped()
+            .accessibilityHidden(true)
+    }
+}
+
 // MARK: - Card
 
 /// 큰 둥근 카드 표면 — **유리**. 여백 넉넉, 테두리는 머리카락 굵기.

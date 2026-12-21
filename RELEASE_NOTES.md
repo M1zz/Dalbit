@@ -7,195 +7,195 @@ DeployBar 는 이 파일의 `## <버전>` ▸ `### 앱스토어 (...)` 절을 �
 
 ### 앱스토어 (한국어, ko)
 
+한 번 누르면 분위기에 맞는 소리가 만들어져요
+귀에 거슬리는 소리를 한 번에 고쳐요
+내 소리를 친구에게 링크로 들려줘요
 앱을 열면 마지막에 듣던 소리로 시작해요
-보관함에서 즐겨찾기와 내 소리가 맨 위에 와요
-저장한 소리와 기본 소리를 고쳐 쓸 수 있어요
 무료로 내 소리를 10개까지 저장할 수 있어요
-소리를 겹칠 때 앱이 꺼지던 문제를 고쳤어요
 
 ### App Store (English, en)
 
+One tap makes a mix for your mood
+Fix what bothers you in one tap
+Share your mix with a friend by link
 Opens with the sound you played last
-Favorites and your mixes come first
-Edit saved mixes and built-in sounds
 Save up to ten mixes for free
-Fixed a crash when layering sounds
 
 ### App Store (Japanese, ja)
 
+ワンタップで気分に合う音ができます
+耳ざわりな音をワンタップで直せます
+自分の音をリンクで友だちに送れます
 前回聴いていた音から始まります
-お気に入りと自分の音がライブラリの一番上に
-保存した音や内蔵サウンドを編集できます
 無料で自分の音を10個まで保存できます
-音を重ねるとアプリが終了する問題を修正
 
 ### App Store (en-GB)
 
+One tap makes a mix for your mood
+Fix what bothers you in one tap
+Share your mix with a friend by link
 Opens with the sound you played last
-Favourites and your mixes come first
-Edit saved mixes and built-in sounds
 Save up to ten mixes for free
-Fixed a crash when layering sounds
 
 ### App Store (Chinese Simplified, zh-Hans)
 
+点一下，就有适合心情的声音
+听着不舒服的地方一键调好
+用链接把你的声音分享给朋友
 打开后从上次听的声音开始
-收藏和自己做的声音排在资料库最上面
-可以修改已保存的声音和内置声音
 免费版可保存 10 个自己的声音
-修复了叠加声音时闪退的问题
 
 ### App Store (Chinese Traditional, zh-Hant)
 
+點一下，就有適合心情的聲音
+聽著不舒服的地方一鍵調好
+用連結把你的聲音分享給朋友
 打開後從上次聽的聲音開始
-喜愛項目和自己做的聲音排在資料庫最上方
-可以修改已儲存的聲音和內建聲音
 免費版可儲存 10 個自己的聲音
-修正了疊加聲音時閃退的問題
 
 ### App Store (Russian, ru)
 
+Одно касание — и микс под настроение
+Уберите то, что мешает, одним касанием
+Делитесь своим миксом по ссылке
 Открывается с последнего звука
-Избранное и ваши миксы теперь сверху
-Сохранённые и готовые звуки можно менять
 Бесплатно: до десяти своих миксов
-Исправлен сбой при наложении звуков
 
 ### App Store (Spanish, es)
 
+Un toque y tienes tu mezcla
+Corrige lo que te molesta con un toque
+Comparte tu mezcla con un enlace
 Se abre con el último sonido escuchado
-Favoritos y tus mezclas, lo primero
-Edita mezclas guardadas y sonidos
 Guarda gratis hasta diez mezclas propias
-Corregido un cierre al mezclar sonidos
 
 ### App Store (German, de)
 
+Ein Tipp, und dein Mix ist fertig
+Störendes mit einem Tipp beheben
+Teile deinen Mix per Link
 Startet mit dem zuletzt gehörten Sound
-Favoriten und eigene Mixe stehen oben
-Eigene Mixe und Sounds anpassen
 Kostenlos bis zu zehn Mixe speichern
-Absturz beim Mischen von Sounds behoben
 
 ### App Store (French, fr)
 
+Un geste pour un mix selon votre humeur
+Corrigez ce qui gêne en un geste
+Partagez votre mix par lien
 S’ouvre sur le dernier son écouté
-Favoris et mixes en tête de liste
-Modifiez vos mixes et les sons fournis
 Dix mixes à enregistrer gratuitement
-Plantage corrigé en superposant des sons
 
 ### App Store (Italian, it)
 
+Un tocco e il mix è pronto
+Sistema ciò che disturba con un tocco
+Condividi il tuo mix con un link
 Si apre con l’ultimo suono ascoltato
-Preferiti e i tuoi mix sono in cima
-Modifica i mix salvati e i suoni
 Salva gratis fino a dieci mix tuoi
-Risolto un arresto sovrapponendo i suoni
 
 ### App Store (Portuguese Brazil, pt-BR)
 
+Um toque cria um mix para o seu momento
+Corrija o que incomoda com um toque
+Compartilhe seu mix por link
 Abre com o último som que você ouviu
-Favoritos e suas misturas vêm primeiro
-Edite misturas salvas e sons prontos
 Salve grátis até dez misturas suas
-Corrigido um travamento ao sobrepor sons
 
 ### App Store (Thai, th)
 
+แตะครั้งเดียวได้เสียงตามอารมณ์
+แก้จุดที่ขัดหูได้ในแตะเดียว
+แชร์เสียงของคุณให้เพื่อนด้วยลิงก์
 เปิดแอปแล้วเริ่มจากเสียงที่ฟังล่าสุด
-รายการโปรดและเสียงของคุณอยู่บนสุดของคลัง
-แก้ไขเสียงที่บันทึกไว้และเสียงในแอปได้
 บันทึกเสียงของตัวเองฟรีได้ 10 เสียง
-แก้ปัญหาแอปปิดเองเมื่อซ้อนเสียง
 
 ### App Store (Vietnamese, vi)
 
+Một chạm là có bản phối hợp tâm trạng
+Sửa chỗ khó nghe chỉ bằng một chạm
+Chia sẻ bản phối với bạn bè qua liên kết
 Mở lên là phát âm thanh nghe gần nhất
-Yêu thích và bản phối của bạn lên đầu
-Sửa bản phối đã lưu hoặc âm thanh có sẵn
 Lưu miễn phí tối đa mười bản phối
-Sửa lỗi thoát app khi chồng âm thanh
 
 ### App Store (Czech, cs)
 
+Jedno klepnutí a mix je hotový
+Co vadí, opravíte jedním klepnutím
+Sdílejte svůj mix odkazem
 Spustí se s naposledy hraným zvukem
-Oblíbené a vlastní mixy jsou teď nahoře
-Upravte uložené mixy i připravené zvuky
 Zdarma uložíte až deset vlastních mixů
-Opraven pád při vrstvení zvuků
 
 ### App Store (Danish, da)
 
+Ét tryk giver et mix til dit humør
+Ret det, der generer, med ét tryk
+Del dit mix med et link
 Åbner med den lyd, du sidst lyttede til
-Favoritter og egne mix ligger nu øverst
-Ret gemte mix og indbyggede lyde
 Gem op til ti egne mix gratis
-Rettet et nedbrud, når lyde lægges i lag
 
 ### App Store (Greek, el)
 
+Ένα άγγιγμα και η μίξη είναι έτοιμη
+Διορθώστε ό,τι ενοχλεί με ένα άγγιγμα
+Μοιραστείτε τη μίξη σας με σύνδεσμο
 Ανοίγει με τον τελευταίο ήχο σας
-Αγαπημένα και δικά σας μίξ πρώτα
-Αλλάξτε αποθηκευμένα μίξ και ήχους
 Αποθηκεύστε δωρεάν έως δέκα δικά σας μίξ
-Διορθώθηκε κλείσιμο στη στρώση ήχων
 
 ### App Store (Finnish, fi)
 
+Yksi napautus luo miksauksen
+Korjaa häiritsevä yhdellä napautuksella
+Jaa miksauksesi linkillä
 Avautuu viimeksi kuuntelemallasi äänellä
-Suosikit ja omat yhdistelmät ylimpänä
-Muokkaa tallennettuja ja valmiita ääniä
 Tallenna ilmaiseksi kymmenen yhdistelmää
-Korjattu kaatuminen ääniä yhdistäessä
 
 ### App Store (Indonesian, id)
 
+Sekali ketuk, racikan langsung jadi
+Perbaiki yang mengganggu sekali ketuk
+Bagikan racikanmu lewat tautan
 Dibuka dengan suara terakhir kamu
-Favorit dan campuranmu kini paling atas
-Ubah campuran tersimpan dan suara bawaan
 Simpan gratis hingga sepuluh campuranmu
-Memperbaiki macet saat menumpuk suara
 
 ### App Store (Norwegian, nb)
 
+Ett trykk gir en miks for humøret
+Rett det som skurrer med ett trykk
+Del miksen din med en lenke
 Åpner med lyden du hørte på sist
-Favoritter og egne mikser ligger øverst
-Endre lagrede mikser og innebygde lyder
 Lagre opptil ti egne mikser gratis
-Rettet et krasj når lyder legges i lag
 
 ### App Store (Dutch, nl)
 
+Eén tik en je mix is klaar
+Los op wat stoort met één tik
+Deel je mix via een link
 Opent met je laatst beluisterde geluid
-Favorieten en eigen mixes staan bovenaan
-Pas bewaarde mixes en geluiden aan
 Bewaar gratis tot tien eigen mixes
-Crash bij geluiden stapelen verholpen
 
 ### App Store (Polish, pl)
 
+Jedno stuknięcie i miks gotowy
+Popraw to, co drażni, jednym stuknięciem
+Udostępnij swój miks linkiem
 Otwiera się na ostatnim dźwięku
-Ulubione i własne miksy są na górze
-Zmieniaj zapisane miksy i gotowe dźwięki
 Zapisz za darmo do dziesięciu miksów
-Naprawiono awarię przy łączeniu dźwięków
 
 ### App Store (Swedish, sv)
 
+Ett tryck ger en mix för ditt humör
+Rätta det som skaver med ett tryck
+Dela din mix med en länk
 Öppnas med ljudet du lyssnade på senast
-Favoriter och egna mixar ligger överst
-Ändra sparade mixar och inbyggda ljud
 Spara upp till tio egna mixar gratis
-Åtgärdade en krasch när ljud kombineras
 
 ### App Store (Turkish, tr)
 
+Tek dokunuşla ruh haline göre karışım
+Rahatsız edeni tek dokunuşla düzelt
+Karışımını bağlantıyla paylaş
 En son dinlediğiniz sesle açılır
-Favoriler ve karışımlarınız en üstte
-Karışımları ve hazır sesleri düzenleyin
 Ücretsiz olarak on karışım kaydedin
-Ses eklerken kapanma sorunu giderildi
 
 ## 2026.51.1
 

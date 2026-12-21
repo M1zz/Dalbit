@@ -6,6 +6,10 @@
 
 **달빛(Dalbit)**은 여러 개의 자연 소리를 레이어처럼 겹쳐 나만의 완벽한 백색소음 사운드를 만들 수 있는 iOS 앱입니다.
 
+> **한 줄 컨셉 (사용자, 2026-12-21)**: 내가 들어 보고 나에게 맞는 소리를 **최대한 간편하게 찾고, 저장해서, 쉽게 꺼내 쓰는** 앱.
+> 기능을 더하거나 고칠 때 이 세 가지(찾기 · 저장 · 꺼내 쓰기)가 쉬워지는지를 먼저 본다.
+> 유료는 "너무 좋아서 계속 쓰다가" 만나게 한다 — 무료 한도는 내가 만든 소리 10개(3 → 10, 2026-12-21. 다시 조이지 않는다).
+
 ### 🎯 타겟 사용자
 
 **나만의 백색소음을 찾느라 많은 시간과 노력을 소비하는 사람들**
@@ -63,7 +67,7 @@ Dalbit/App/
 │
 ├── Features/
 │   ├── Player/         # 홈(달) — ListenListView · MoonView · SavedSoundsListView · 재생 ViewModel
-│   ├── Studio/         # 소리 만들기 — SoundStudioView · SoundSaveView · SoundDetailView
+│   ├── Studio/         # 소리 만들기 · 고치기 — SoundStudioView 하나 (옛 SoundSaveView · SoundDetailView 는 2026-12-21 에 지움)
 │   ├── Timer/          # 수면 타이머 — TimerView · TimePickerView · TimerManager
 │   ├── Alarm/          # 알람 — AlarmListView · AlarmEditView · AlarmService
 │   ├── Subscription/   # 결제 — SubscriptionView · SubscriptionManager
@@ -136,6 +140,12 @@ audioLayerManager.startAllLayers()
 - 토글 방식 선택/해제
 - 실시간 미리듣기
 - FlowLayout으로 선택된 레이어 표시
+
+**만들기와 고치기는 같은 화면이다** (`SoundStudioView(source:)`, 2026-12-21).
+- 내가 만든 소리를 고치면 그 소리를 덮어쓴다(`CustomSoundViewModel.replace` — id · 즐겨찾기 · 재생 기록 유지).
+- 기본 소리를 고치면 그것에서 출발해 새 소리로 저장한다(무료 한도를 따른다).
+- 보관함 순서는 `CustomSoundViewModel.librarySections` 한 곳: 즐겨찾기 → 내가 만든 소리 → 최근 들은 기본 소리 → 나머지(분류별).
+- 앱은 마지막에 듣던 소리로 시작한다(`play(with:)` 가 `lastSound` 를 남긴다).
 
 ### 3. 수면 타이머
 

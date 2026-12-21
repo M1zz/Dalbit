@@ -22,6 +22,8 @@ struct MacMainWindow: View {
         var id: String { rawValue }
     }
     @State private var sheet: Sheet?
+    /// 만들기 화면에 펼쳐 놓을 소리. 새로 만들 때는 nil.
+    @State private var studioSource: CustomSound?
 
     var body: some View {
         NavigationSplitView {
@@ -136,6 +138,7 @@ struct MacMainWindow: View {
         Button(sound.isFavorite ? L.A11y.favoriteOn.localized : L.A11y.favorite.localized) {
             viewModel.toggleFavorite(sound)
         }
+        Button(L.Common.edit.localized) { editTapped(sound) }
         if !sound.isPreset {
             Divider()
             Button(L.Common.delete.localized, role: .destructive) {
@@ -155,14 +158,26 @@ struct MacMainWindow: View {
     /// 새 소리 만들기 — 아이폰과 같은 무료 한도를 따른다.
     private func createTapped() {
         let userCount = viewModel.customSounds.filter { !$0.isPreset }.count
+        studioSource = nil
         sheet = subscriptionManager.canCreateMoreSounds(currentCount: userCount) ? .studio : .subscription
+    }
+
+    /// 내가 만든 소리는 그 소리를 고치고, 기본 소리는 그것에서 출발해 새 소리로 저장한다(무료 한도를 따른다).
+    private func editTapped(_ sound: CustomSound) {
+        let userCount = viewModel.customSounds.filter { !$0.isPreset }.count
+        if sound.isPreset && !subscriptionManager.canCreateMoreSounds(currentCount: userCount) {
+            sheet = .subscription
+            return
+        }
+        studioSource = sound
+        sheet = .studio
     }
 
     @ViewBuilder
     private func content(for sheet: Sheet) -> some View {
         switch sheet {
         case .studio:
-            SoundStudioView()
+            SoundStudioView(source: studioSource)
                 .environmentObject(viewModel)
                 .onDisappear { viewModel.loadSound() }
         case .subscription:

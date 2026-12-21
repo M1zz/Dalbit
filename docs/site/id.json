@@ -83,7 +83,7 @@
       "items": [
         "Semua suara",
         "Menumpuk suara jadi racikan sendiri",
-        "Simpan hingga tiga racikan",
+        "Simpan hingga sepuluh racikan",
         "Timer tidur yang memudar perlahan",
         "Alarm dengan suara lembut",
         "Favorit"
@@ -123,7 +123,7 @@
       },
       {
         "q": "Apa saja yang gratis?",
-        "a": "Semua suara, menumpuk lapisan, dan menyimpan hingga tiga racikan sendiri. Timer tidur dan alarm juga gratis. Premium menghapus batas jumlah racikan."
+        "a": "Semua suara, menumpuk lapisan, dan menyimpan hingga sepuluh racikan sendiri. Timer tidur dan alarm juga gratis. Premium menghapus batas jumlah racikan."
       },
       {
         "q": "Bagaimana cara membatalkan langganan?",

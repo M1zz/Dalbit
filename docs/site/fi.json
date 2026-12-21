@@ -83,7 +83,7 @@
       "items": [
         "Kaikki äänet",
         "Äänten kerrostaminen omaksi miksaukseksi",
-        "Enintään kolme tallennettua miksausta",
+        "Enintään kymmenen tallennettua miksausta",
         "Hiljalleen hiipuva uniajastin",
         "Herätykset pehmeillä äänillä",
         "Suosikit"
@@ -123,7 +123,7 @@
       },
       {
         "q": "Mitä voin käyttää ilmaiseksi?",
-        "a": "Kaikkia ääniä, kerrostamista ja enintään kolmea omaa miksausta. Uniajastin ja herätykset ovat myös ilmaisia. Premium poistaa miksausten määrärajan."
+        "a": "Kaikkia ääniä, kerrostamista ja enintään kymmentä omaa miksausta. Uniajastin ja herätykset ovat myös ilmaisia. Premium poistaa miksausten määrärajan."
       },
       {
         "q": "Miten peruutan tilauksen?",

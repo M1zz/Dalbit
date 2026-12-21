@@ -216,7 +216,8 @@ enum UsageInsights {
     /// 0개에 몰려 있으면 프리셋 재생기로만 쓰이고 있다는 뜻이고,
     /// 그렇다면 제작 화면이 어렵거나 프리셋만으로 충분하다는 신호다 — 어느 쪽이든 큰 결정이 걸린다.
     ///
-    /// ⚠️ 무료 한도(3개) 앞뒤를 끊어 둔다 — 한도 직전에 몰려 있으면 한도가 결제를 만들고 있다는 뜻이다.
+    /// ⚠️ 무료 한도(10개)에 닿은 묶음을 따로 칠한다 — 거기 몰려 있으면 한도가 결제를 만들고 있다는 뜻이다.
+    ///    (3개 묶음은 예전 한도의 자리다. 지난 기록과 견주려고 끊은 자리는 그대로 둔다.)
     static func mixDistribution(snapshots: [UsageReportingService.Snapshot]) -> [DistributionBucket] {
         mixDistribution(metrics: snapshots.map(\.metrics))
     }
@@ -225,10 +226,10 @@ enum UsageInsights {
         let bounds: [(key: String, lower: Int, upper: Int, isFreeLimit: Bool)] = [
             (L.MixBucket.zero, 0, 0, false),
             (L.MixBucket.oneTwo, 1, 2, false),
-            // 무료 한도 — 여기 몰려 있으면 한도가 결제를 만들고 있다는 뜻이라 따로 끊어 둔다
-            (L.MixBucket.three, 3, 3, true),
+            (L.MixBucket.three, 3, 3, false),
             (L.MixBucket.fourNine, 4, 9, false),
-            (L.MixBucket.tenPlus, 10, .max, false)
+            // 무료 한도(10개) — 여기 몰려 있으면 한도가 결제를 만들고 있다는 뜻이다
+            (L.MixBucket.tenPlus, 10, .max, true)
         ]
         return bounds.enumerated().map { order, bound in
             let count = snapshots.filter { metrics in

@@ -215,6 +215,7 @@ enum L {
         static let createFirstSound = "listen.create_first_sound"
         static let newSoundCreate = "listen.new_sound_create"
         static let mySounds = "listen.my_sounds"
+        static let recentlyPlayed = "listen.recently_played"
         static let searchResults = "listen.search_results"
         static let searchResultCount = "listen.search_result_count"   // %lld = 찾은 개수
         static let noSearchResults = "listen.no_search_results"

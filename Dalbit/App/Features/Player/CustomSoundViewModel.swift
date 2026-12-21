@@ -189,6 +189,9 @@ extension CustomSoundViewModel {
         // CustomSound인 경우 재생 통계 업데이트
         if let customSound = sound as? CustomSound {
             updatePlayStatistics(customSound)
+            // 보관함에 있는 소리만 "마지막에 듣던 소리"로 남긴다 — 다음에 앱을 열면 이 소리로 시작한다.
+            // (만들기 화면의 미리듣기는 저장 전이라 남기지 않는다.)
+            if let saved = customSounds.first(where: { $0.id == customSound.id }) { lastSound = saved }
             AnalyticsManager.shared.log(.soundPlay(title: customSound.title, isLayered: customSound.isLayeredSound))
         }
     }
@@ -254,35 +257,6 @@ extension CustomSoundViewModel {
 // MARK: - Methods for Model
 extension CustomSoundViewModel {
     
-    func save(with sound: OriginalSound, filter: AudioFilter, title: String, color: String) -> Bool {
-        var customSounds = userDefaults.customSounds
-        if customSounds.contains(where: { $0.title == title }) {
-            print("이미 이 파일이 존재합니다. 다른 로직을 수행할 수 없습니다.")
-            return false
-        }
-
-        let variation = AudioVariation(
-            volume: volume,
-            pitch: pitch,
-            interval: interval,
-            intervalVariation: intervalVariation,
-            volumeVariation: volumeVariation,
-            pitchVariation: pitchVariation
-        )
-        let customSound = CustomSound(title: title, category: sound.category, variation: variation, filter: filter, color: color)
-        if !fileManager.saveCustomSound(customSound) {
-            return false
-        }
-
-        customSounds.append(customSound)
-        userDefaults.customSounds = customSounds
-        loadSound()
-
-        AnalyticsManager.shared.log(.soundSave(layerCount: customSound.soundLayers?.count ?? 1,
-                                               hasBackground: customSound.backgroundSound != nil))
-        return true
-    }
-
     func remove(at index: Int) {
         var customSounds = userDefaults.customSounds
         // 화면의 목록과 저장본이 어긋나 있으면(다른 창 · 단축어가 먼저 지움) 없는 자리를 지우다 죽는다.
@@ -297,47 +271,27 @@ extension CustomSoundViewModel {
         AnalyticsManager.shared.log(.soundDelete)
     }
 
-    func update(originalSound: CustomSound, newTitle: String, newColor: String) -> Bool {
-        var customSounds = userDefaults.customSounds
-
-        // 제목이 변경되었고, 새 제목이 이미 존재하는 경우
-        if originalSound.title != newTitle && customSounds.contains(where: { $0.title == newTitle }) {
-            print("이미 이 제목의 파일이 존재합니다.")
-            return false
+    /// 만들기 화면에서 고친 내용으로 덮어쓴다. 같은 소리다 — id · 즐겨찾기 · 재생 기록은 그대로 둔다.
+    func replace(_ sound: CustomSound, with edited: CustomSound) {
+        guard let index = customSounds.firstIndex(where: { $0.id == sound.id }) else {
+            customSounds.append(edited)
+            return
         }
-
-        // ID로 기존 사운드 찾기
-        guard let index = customSounds.firstIndex(where: { $0.id == originalSound.id }) else {
-            print("수정할 사운드를 찾을 수 없습니다.")
-            return false
-        }
-
-        // 업데이트된 CustomSound 생성 (기존 ID 유지)
-        var updatedSound = customSounds[index]
-        let oldTitle = updatedSound.title
-        updatedSound.title = newTitle
-        updatedSound.color = newColor
-        updatedSound.audioVariation = AudioVariation(
-            volume: volume,
-            pitch: pitch,
-            interval: interval,
-            intervalVariation: intervalVariation,
-            volumeVariation: volumeVariation,
-            pitchVariation: pitchVariation
-        )
-        updatedSound.filter = filter
-
-        // 파일 업데이트
-        if !fileManager.updateCustomSound(updatedSound, oldTitle: oldTitle) {
-            return false
-        }
-
-        // UserDefaults 업데이트
-        customSounds[index] = updatedSound
-        userDefaults.customSounds = customSounds
-        loadSound()
-
-        return true
+        var updated = customSounds[index]
+        // 예전 방식으로 저장한 소리는 제목으로 된 파일이 따로 있다. 내용이 달라졌으니 지운다.
+        fileManager.deleteCustomSound(title: updated.title)
+        updated.title = edited.title
+        updated.category = edited.category
+        updated.audioVariation = edited.audioVariation
+        updated.filter = edited.filter
+        updated.color = edited.color
+        updated.backgroundSound = edited.backgroundSound
+        updated.backgroundVolume = edited.backgroundVolume
+        updated.soundLayers = edited.soundLayers
+        customSounds[index] = updated
+        // 달이 쥐고 있는 것은 복사본이다 — 그대로 두면 고치기 전 소리가 나온다.
+        if selectedSound?.id == updated.id { selectedSound = updated }
+        if lastSound.id == updated.id { lastSound = updated }
     }
 
     /// 샘플 데이터 생성 (테스트용)
@@ -390,6 +344,57 @@ extension CustomSoundViewModel {
         self.sound = selectedSound
     }
 
+}
+
+// MARK: - 보관함 순서
+
+/// 보관함의 한 묶음.
+struct LibrarySection: Identifiable {
+    /// "favorites" · "mine" · "recent" · 기본 소리 분류 이름. 화면이 묶음을 가려낼 때 쓴다.
+    let id: String
+    let title: String
+    let sounds: [CustomSound]
+
+    static let mineID = "mine"
+}
+
+extension CustomSoundViewModel {
+
+    /// 보관함 순서 — 꺼내 쓸 것이 위에 온다:
+    /// 즐겨찾기 → 내가 만든 소리 → 최근 들은 기본 소리 → 나머지 기본 소리(분류별). 한 소리는 한 번만 나온다.
+    var librarySections: [LibrarySection] {
+        let favorites = customSounds.filter(\.isFavorite)
+        let mine = customSounds.filter { !$0.isPreset && !$0.isFavorite }
+        let presets = customSounds.filter { $0.isPreset && !$0.isFavorite }
+        let recent = presets
+            .compactMap { sound in sound.lastPlayed.map { (sound, $0) } }
+            .sorted { $0.1 > $1.1 }
+            .prefix(Self.recentCount)
+            .map(\.0)
+        let rest = presets.filter { preset in !recent.contains { $0.id == preset.id } }
+        let byCategory = Dictionary(grouping: rest) { preset in
+            PresetSound.allPresets.first { $0.localizedName == preset.title }?.category ?? .sleep
+        }
+        var sections = [
+            LibrarySection(id: "favorites", title: L.A11y.favorite.localized, sounds: favorites),
+            LibrarySection(id: LibrarySection.mineID, title: L.Listen.mySounds.localized, sounds: mine),
+            LibrarySection(id: "recent", title: L.Listen.recentlyPlayed.localized, sounds: recent)
+        ]
+        sections += PresetCategory.allCases.map {
+            LibrarySection(id: $0.rawValue, title: $0.displayName, sounds: byCategory[$0] ?? [])
+        }
+        return sections.filter { !$0.sounds.isEmpty }
+    }
+
+    static let recentCount = 5
+
+    /// 달을 굴려 넘기는 순서 — 즐겨찾기 → 내가 만든 소리 → 기본 소리.
+    /// "최근"은 넣지 않는다: 들을 때마다 순서가 바뀌어, 굴리는 도중에 제자리를 맴돌게 된다.
+    var playOrder: [CustomSound] {
+        customSounds.filter(\.isFavorite)
+            + customSounds.filter { !$0.isPreset && !$0.isFavorite }
+            + customSounds.filter { $0.isPreset && !$0.isFavorite }
+    }
 }
 
 // MARK: - Favorites & Presets

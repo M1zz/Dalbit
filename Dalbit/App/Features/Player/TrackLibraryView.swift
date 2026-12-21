@@ -47,17 +47,10 @@ struct TrackLibraryView: View {
         }
         .navigationDestination(isPresented: $showEditView) {
             if let editing = editingSound {
-                SoundDetailView(
-                    isTutorial: false,
-                    originalSound: OriginalSound(
-                        name: editing.category.displayName,
-                        filter: editing.filter,
-                        category: editing.category
-                    ),
-                    editingSound: editing
-                )
-                .environmentObject(viewModel)
-                .onDisappear { viewModel.loadSound() }
+                // 고치기도 만들기 화면이다 — 겹친 소리 · 배경 · 음량을 저장한 그대로 펼쳐 놓고 고친다.
+                SoundStudioView(source: editing)
+                    .environmentObject(viewModel)
+                    .onDisappear { viewModel.loadSound() }
             }
         }
         .navigationDestination(isPresented: $showSettings) {
@@ -168,7 +161,7 @@ struct TrackLibraryView: View {
         List {
             searchRow()
             if searchText.isEmpty {
-                ForEach(sections, id: \.title) { section in
+                ForEach(sections) { section in
                     Section {
                         ForEach(section.sounds) { trackRow($0) }
                     } header: {
@@ -233,8 +226,8 @@ struct TrackLibraryView: View {
         .accessibilityHint(L.A11y.playSoundHint.localized)
         .accessibilityActions {
             Button(L.A11y.favorite.localized) { viewModel.toggleFavorite(sound) }
+            Button(L.Common.edit.localized) { startEdit(sound) }
             if !sound.isPreset {
-                Button(L.Common.edit.localized) { startEdit(sound) }
                 Button(L.Common.delete.localized) { deleteSound(sound) }
             }
         }
@@ -249,36 +242,19 @@ struct TrackLibraryView: View {
                 Button(role: .destructive) { deleteSound(sound) } label: {
                     Label(L.Common.delete.localized, systemImage: "trash")
                 }
-                Button { startEdit(sound) } label: {
-                    Label(L.Common.edit.localized, systemImage: "slider.horizontal.3")
-                }
-                .tint(DS.Colors.accentFillBottom)
             }
+            // 기본 소리도 고칠 수 있다 — 고친 것은 내 소리로 저장된다.
+            Button { startEdit(sound) } label: {
+                Label(L.Common.edit.localized, systemImage: "slider.horizontal.3")
+            }
+            .tint(DS.Colors.accentFillBottom)
         }
     }
 
     // MARK: - 묶음과 번호
 
-    private struct TrackSection {
-        let title: String
-        let sounds: [CustomSound]
-    }
-
-    /// 기본 소리는 분류별로, 내가 만든 소리는 맨 아래 한 묶음으로.
-    private var sections: [TrackSection] {
-        let grouped = Dictionary(grouping: viewModel.presetSounds) { preset in
-            PresetSound.allPresets.first(where: { $0.localizedName == preset.title })?.category ?? .sleep
-        }
-        var result = PresetCategory.allCases.compactMap { category -> TrackSection? in
-            guard let sounds = grouped[category], !sounds.isEmpty else { return nil }
-            return TrackSection(title: category.displayName, sounds: sounds)
-        }
-        let mine = viewModel.customSounds.filter { !$0.isPreset }
-        if !mine.isEmpty {
-            result.append(TrackSection(title: L.Listen.mySounds.localized, sounds: mine))
-        }
-        return result
-    }
+    /// 꺼내 쓸 것이 위에: 즐겨찾기 → 내가 만든 소리 → 최근 → 기본 소리(분류별).
+    private var sections: [LibrarySection] { viewModel.librarySections }
 
     /// 음반처럼 묶음을 넘어 이어지는 번호. 검색 중에도 같은 번호를 쓴다.
     private var trackNumbers: [UUID: Int] {
@@ -310,7 +286,14 @@ struct TrackLibraryView: View {
         PlaySoundIntent.donate(sound)
     }
 
+    /// 내가 만든 소리는 그 소리를 고치고, 기본 소리는 그것에서 출발해 새 소리로 저장한다
+    /// (새 소리가 하나 느는 것이라 만들기와 같은 무료 한도를 따른다).
     private func startEdit(_ sound: CustomSound) {
+        let userCount = viewModel.customSounds.filter { !$0.isPreset }.count
+        if sound.isPreset && !subscriptionManager.canCreateMoreSounds(currentCount: userCount) {
+            showSubscription = true
+            return
+        }
         if viewModel.isPlaying { viewModel.stopSound() }
         editingSound = sound
         showEditView = true

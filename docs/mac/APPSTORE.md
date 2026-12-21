@@ -40,7 +40,7 @@
 소리마다 볼륨과 간격을 맞추고, 이름을 붙여 저장해 두세요.
 
 달빛 프리미엄
-무료로 모든 소리를 듣고, 직접 만든 소리는 3개까지 저장할 수 있습니다.
+무료로 모든 소리를 듣고, 직접 만든 소리는 10개까지 저장할 수 있습니다.
 프리미엄을 구독하면 내 소리를 개수 제한 없이 만들고 저장할 수 있습니다. 처음 1주는 무료로 써 볼 수 있습니다.
 구독은 현재 기간이 끝나기 최소 24시간 전에 해지하지 않으면 자동으로 갱신되며, 무료 체험이 끝나면 요금이 청구됩니다. 해지는 설정 앱의 Apple 계정 구독에서 할 수 있습니다.
 이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -94,7 +94,7 @@ Stack rain, waves, piano, ambient and more into a sound that's yours.
 Set each layer's volume and rhythm, then name it and save it.
 
 DALBIT PREMIUM
-Free lets you listen to every sound and save up to three mixes of your own.
+Free lets you listen to every sound and save up to ten mixes of your own.
 Premium lets you create and save as many mixes as you like. Try it free for one week.
 The subscription renews automatically unless cancelled at least 24 hours before the end of the current period, and you are charged when the free trial ends. Manage or cancel it in Settings > Apple Account > Subscriptions.
 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -148,7 +148,7 @@ Dalbitは、Macのメニューバーに常駐する環境音アプリです。
 音ごとに音量と間隔を合わせ、名前をつけて保存しましょう。
 
 Dalbit プレミアム
-無料版でもすべてのサウンドを聴くことができ、自作サウンドは3つまで保存できます。
+無料版でもすべてのサウンドを聴くことができ、自作サウンドは10個まで保存できます。
 プレミアムに登録すると、自作サウンドを数の制限なく作成・保存できます。最初の1週間は無料でお試しいただけます。
 サブスクリプションは、現在の期間が終了する24時間以上前に解約しない限り自動で更新され、無料体験の終了後に料金が発生します。解約は設定アプリのAppleアカウントのサブスクリプションから行えます。
 利用規約（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -202,7 +202,7 @@ Stack rain, waves, piano, ambient and more into a sound that's yours.
 Set each layer's volume and rhythm, then name it and save it.
 
 DALBIT PREMIUM
-Free lets you listen to every sound and save up to three mixes of your own.
+Free lets you listen to every sound and save up to ten mixes of your own.
 Premium lets you create and save as many mixes as you like. Try it free for one week.
 The subscription renews automatically unless cancelled at least 24 hours before the end of the current period, and you are charged when the free trial ends. Manage or cancel it in Settings > Apple Account > Subscriptions.
 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -256,7 +256,7 @@ Dalbit 是常驻 Mac 菜单栏的背景音应用。
 为每一层调好音量和间隔，取个名字保存下来。
 
 Dalbit Premium
-免费版可以听所有声音，并保存最多 3 个自己做的声音。
+免费版可以听所有声音，并保存最多 10 个自己做的声音。
 订阅 Premium 后，可以不限数量地创建和保存自己的声音。前 1 周可免费试用。
 订阅会自动续订，除非在当前订阅期结束前至少 24 小时取消；免费试用结束后将开始扣费。你可以在“设置”应用的 Apple 账户 > 订阅中取消。
 使用条款 (EULA)：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -310,7 +310,7 @@ Dalbit 是常駐 Mac 選單列的背景音 App。
 為每一層調好音量和間隔，取個名字儲存下來。
 
 Dalbit Premium
-免費版即可收聽所有聲音，並儲存最多 3 個自己製作的聲音。
+免費版即可收聽所有聲音，並儲存最多 10 個自己製作的聲音。
 訂閱 Premium 後，就能不限數量地製作並儲存自己的聲音。前 1 週可免費試用。
 訂閱項目會自動續訂，除非你在目前訂閱期間結束前至少 24 小時取消；免費試用結束後會開始收費。你可以在「設定」App 的 Apple 帳號 > 訂閱項目中取消。
 使用條款（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -364,7 +364,7 @@ Dalbit живёт в строке меню вашего Mac.
 Настройте громкость и ритм каждого слоя, дайте миксу имя и сохраните.
 
 DALBIT PREMIUM
-Бесплатно можно слушать все звуки и сохранять до трёх собственных миксов.
+Бесплатно можно слушать все звуки и сохранять до десяти собственных миксов.
 С подпиской Premium вы создаёте и сохраняете сколько угодно миксов. Первая неделя — бесплатно.
 Подписка продлевается автоматически, если не отменить её минимум за 24 часа до окончания текущего периода; плата списывается после окончания бесплатного пробного периода. Управлять подпиской и отменить её можно в «Настройки» > «Учётная запись Apple» > «Подписки».
 Условия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -418,7 +418,7 @@ Superpón lluvia, olas, piano, ambiente y más en un sonido que sea tuyo.
 Ajusta el volumen y el ritmo de cada capa, ponle nombre y guárdalo.
 
 DALBIT PREMIUM
-Con la versión gratuita puedes escuchar todos los sonidos y guardar hasta tres mezclas propias.
+Con la versión gratuita puedes escuchar todos los sonidos y guardar hasta diez mezclas propias.
 Con Premium puedes crear y guardar todas las mezclas que quieras. Pruébalo gratis durante una semana.
 La suscripción se renueva automáticamente salvo que la canceles al menos 24 horas antes de que termine el periodo actual, y se te cobra al acabar la prueba gratuita. Puedes gestionarla o cancelarla en Ajustes > tu cuenta de Apple > Suscripciones.
 Términos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -472,7 +472,7 @@ Schichte Regen, Wellen, Klavier, Ambient und mehr zu einem Sound, der dir gehör
 Stell für jede Ebene Lautstärke und Rhythmus ein, gib ihm einen Namen und speichere ihn.
 
 DALBIT PREMIUM
-Kostenlos kannst du alle Sounds anhören und bis zu drei eigene Mixe speichern.
+Kostenlos kannst du alle Sounds anhören und bis zu zehn eigene Mixe speichern.
 Mit Premium erstellst und speicherst du beliebig viele Mixe. Die erste Woche kannst du kostenlos testen.
 Das Abo verlängert sich automatisch, wenn du nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums kündigst, und nach der kostenlosen Testphase wird der Betrag abgebucht. Verwalten oder kündigen kannst du es unter Einstellungen > Apple-Account > Abonnements.
 Nutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -526,7 +526,7 @@ Superposez pluie, vagues, piano, ambiance et plus encore pour un son bien à vou
 Réglez le volume et le rythme de chaque couche, puis nommez-le et enregistrez-le.
 
 DALBIT PREMIUM
-La version gratuite vous permet d’écouter tous les sons et d’enregistrer jusqu’à trois mixes de votre création.
+La version gratuite vous permet d’écouter tous les sons et d’enregistrer jusqu’à dix mixes de votre création.
 Avec Premium, créez et enregistrez autant de mixes que vous le souhaitez. Essayez gratuitement pendant une semaine.
 L’abonnement se renouvelle automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours, et le paiement est prélevé à la fin de l’essai gratuit. Vous pouvez le gérer ou l’annuler dans Réglages > compte Apple > Abonnements.
 Conditions d’utilisation (EULA) : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -580,7 +580,7 @@ Sovrapponi pioggia, onde, pianoforte, ambient e altro in un suono tutto tuo.
 Regola volume e ritmo di ogni livello, dagli un nome e salvalo.
 
 DALBIT PREMIUM
-Gratis puoi ascoltare tutti i suoni e salvare fino a tre mix tuoi.
+Gratis puoi ascoltare tutti i suoni e salvare fino a dieci mix tuoi.
 Con Premium puoi creare e salvare tutti i mix che vuoi. Provalo gratis per una settimana.
 L’abbonamento si rinnova automaticamente, a meno che non venga annullato almeno 24 ore prima della fine del periodo in corso, e al termine della prova gratuita viene addebitato il costo. Puoi gestirlo o annullarlo in Impostazioni > Account Apple > Abbonamenti.
 Condizioni d’uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -634,7 +634,7 @@ Sobreponha chuva, ondas, piano, ambiente e mais em um som só seu.
 Ajuste o volume e o ritmo de cada camada, dê um nome e salve.
 
 DALBIT PREMIUM
-No plano gratuito, você ouve todos os sons e salva até três misturas suas.
+No plano gratuito, você ouve todos os sons e salva até dez misturas suas.
 Com o Premium, você cria e salva quantas misturas quiser. Experimente grátis por uma semana.
 A assinatura é renovada automaticamente, a menos que seja cancelada pelo menos 24 horas antes do fim do período atual, e a cobrança começa quando o teste gratuito termina. Gerencie ou cancele em Ajustes > Conta Apple > Assinaturas.
 Termos de Uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -688,7 +688,7 @@ Dalbit อยู่บนแถบเมนูของ Mac
 ปรับระดับเสียงและจังหวะของแต่ละชั้น ตั้งชื่อ แล้วบันทึกไว้
 
 Dalbit พรีเมียม
-ฟังได้ทุกเสียงฟรี และบันทึกเสียงที่สร้างเองได้สูงสุด 3 เสียง
+ฟังได้ทุกเสียงฟรี และบันทึกเสียงที่สร้างเองได้สูงสุด 10 เสียง
 สมัครพรีเมียมเพื่อสร้างและบันทึกเสียงของคุณได้ไม่จำกัดจำนวน ทดลองใช้ฟรี 1 สัปดาห์แรก
 การสมัครสมาชิกจะต่ออายุอัตโนมัติ เว้นแต่จะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบปัจจุบัน และจะมีการเรียกเก็บเงินเมื่อสิ้นสุดช่วงทดลองใช้ฟรี จัดการหรือยกเลิกได้ที่ การตั้งค่า > บัญชี Apple > การสมัครสมาชิก
 ข้อกำหนดการใช้งาน (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -742,7 +742,7 @@ Xếp chồng tiếng mưa, sóng biển, piano, ambient và nhiều hơn nữa 
 Chỉnh âm lượng và nhịp của từng lớp, đặt tên rồi lưu lại.
 
 DALBIT PREMIUM
-Bản miễn phí cho bạn nghe mọi âm thanh và lưu tối đa ba bản phối của riêng bạn.
+Bản miễn phí cho bạn nghe mọi âm thanh và lưu tối đa mười bản phối của riêng bạn.
 Premium cho phép bạn tạo và lưu bao nhiêu bản phối tùy thích. Dùng thử miễn phí một tuần.
 Gói đăng ký tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kết thúc kỳ hiện tại, và bạn sẽ bị tính phí khi hết thời gian dùng thử miễn phí. Bạn có thể quản lý hoặc hủy trong Cài đặt > Tài khoản Apple > Đăng ký.
 Điều khoản sử dụng (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -796,7 +796,7 @@ Vrstvěte déšť, vlny, klavír, ambient a další do zvuku, který je jen vá�
 Nastavte hlasitost a rytmus každé vrstvy, pojmenujte ho a uložte.
 
 DALBIT PREMIUM
-Zdarma si poslechnete všechny zvuky a uložíte až tři vlastní mixy.
+Zdarma si poslechnete všechny zvuky a uložíte až deset vlastních mixů.
 S Premium můžete vytvářet a ukládat mixy bez omezení. První týden si můžete vyzkoušet zdarma.
 Předplatné se automaticky obnovuje, pokud ho nezrušíte alespoň 24 hodin před koncem aktuálního období, a po skončení zkušebního období vám bude účtováno. Spravovat nebo zrušit ho můžete v Nastavení > Účet Apple > Předplatná.
 Podmínky použití (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -850,7 +850,7 @@ Læg regn, bølger, klaver, ambient og meget mere i lag til en lyd, der er din.
 Indstil lydstyrke og rytme for hvert lag, giv den et navn, og gem den.
 
 DALBIT PREMIUM
-Gratis kan du lytte til alle lyde og gemme op til tre egne mix.
+Gratis kan du lytte til alle lyde og gemme op til ti egne mix.
 Med Premium kan du lave og gemme lige så mange mix, du vil. Prøv gratis i en uge.
 Abonnementet fornyes automatisk, medmindre det opsiges mindst 24 timer før udgangen af den igangværende periode, og du bliver opkrævet, når den gratis prøveperiode slutter. Administrer eller opsig det under Indstillinger > Apple-konto > Abonnementer.
 Brugsvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -904,7 +904,7 @@ Dalbit: Ήχοι για ύπνο
 Ρυθμίστε την ένταση και τον ρυθμό κάθε στρώσης, δώστε του όνομα και αποθηκεύστε τον.
 
 DALBIT PREMIUM
-Δωρεάν ακούτε όλους τους ήχους και αποθηκεύετε έως τρία δικά σας μίξ.
+Δωρεάν ακούτε όλους τους ήχους και αποθηκεύετε έως δέκα δικά σας μίξ.
 Με το Premium δημιουργείτε και αποθηκεύετε όσα μίξ θέλετε. Δοκιμάστε το δωρεάν για μία εβδομάδα.
 Η συνδρομή ανανεώνεται αυτόματα, εκτός αν ακυρωθεί τουλάχιστον 24 ώρες πριν από το τέλος της τρέχουσας περιόδου, και η χρέωση γίνεται όταν λήξει η δωρεάν δοκιμή. Διαχειριστείτε ή ακυρώστε τη συνδρομή από τις Ρυθμίσεις > Λογαριασμός Apple > Συνδρομές.
 Όροι χρήσης (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -958,7 +958,7 @@ Kerrosta sade, aallot, piano, ambient ja muut ääneksi, joka on sinun.
 Säädä jokaisen kerroksen voimakkuus ja rytmi, nimeä ja tallenna.
 
 DALBIT PREMIUM
-Ilmaisversiolla voit kuunnella kaikkia ääniä ja tallentaa enintään kolme omaa yhdistelmää.
+Ilmaisversiolla voit kuunnella kaikkia ääniä ja tallentaa enintään kymmenen omaa yhdistelmää.
 Premiumilla voit luoda ja tallentaa niin monta yhdistelmää kuin haluat. Kokeile ensimmäinen viikko ilmaiseksi.
 Tilaus uusiutuu automaattisesti, ellei sitä peruta vähintään 24 tuntia ennen nykyisen jakson päättymistä, ja ilmaisen kokeilun päätyttyä veloitetaan maksu. Voit hallita tai perua tilauksen kohdassa Asetukset > Apple-tili > Tilaukset.
 Käyttöehdot (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1012,7 +1012,7 @@ Tumpuk hujan, ombak, piano, ambient, dan lainnya menjadi suara milik Anda.
 Atur volume dan ritme setiap lapisan, beri nama, lalu simpan.
 
 DALBIT PREMIUM
-Versi gratis memungkinkanmu mendengarkan semua suara dan menyimpan hingga tiga campuran buatanmu sendiri.
+Versi gratis memungkinkanmu mendengarkan semua suara dan menyimpan hingga sepuluh campuran buatanmu sendiri.
 Premium memungkinkanmu membuat dan menyimpan campuran sebanyak yang kamu mau. Coba gratis selama satu minggu.
 Langganan diperpanjang otomatis kecuali dibatalkan minimal 24 jam sebelum periode berjalan berakhir, dan kamu ditagih saat uji coba gratis berakhir. Kelola atau batalkan di Pengaturan > Akun Apple > Langganan.
 Ketentuan Penggunaan (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1066,7 +1066,7 @@ Legg regn, bølger, piano, ambient og mer i lag til en lyd som er din.
 Juster lydstyrke og rytme for hvert lag, gi den et navn og lagre den.
 
 DALBIT PREMIUM
-Gratis kan du høre alle lydene og lagre opptil tre egne mikser.
+Gratis kan du høre alle lydene og lagre opptil ti egne mikser.
 Med Premium kan du lage og lagre så mange mikser du vil. Prøv gratis i én uke.
 Abonnementet fornyes automatisk, med mindre det sies opp minst 24 timer før utløpet av den gjeldende perioden, og du belastes når den gratis prøveperioden er over. Administrer eller si opp under Innstillinger > Apple-konto > Abonnementer.
 Bruksvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1120,7 +1120,7 @@ Stapel regen, golven, piano, ambient en meer tot een geluid dat helemaal van jou
 Stel per laag het volume en ritme in, geef het een naam en bewaar het.
 
 DALBIT PREMIUM
-Gratis kun je alle geluiden beluisteren en tot drie eigen mixes bewaren.
+Gratis kun je alle geluiden beluisteren en tot tien eigen mixes bewaren.
 Met Premium maak en bewaar je zoveel mixes als je wilt. Probeer het een week gratis.
 Het abonnement wordt automatisch verlengd, tenzij je minstens 24 uur voor het einde van de huidige periode opzegt. Zodra de gratis proefperiode afloopt, wordt het bedrag in rekening gebracht. Beheer of zeg op via Instellingen > Apple-account > Abonnementen.
 Gebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1174,7 +1174,7 @@ Nakładaj deszcz, fale, fortepian, ambient i więcej w dźwięk, który jest tyl
 Ustaw głośność i rytm każdej warstwy, nadaj nazwę i zapisz.
 
 DALBIT PREMIUM
-W wersji bezpłatnej posłuchasz wszystkich dźwięków i zapiszesz do trzech własnych miksów.
+W wersji bezpłatnej posłuchasz wszystkich dźwięków i zapiszesz do dziesięciu własnych miksów.
 Premium pozwala tworzyć i zapisywać dowolną liczbę miksów. Wypróbuj za darmo przez tydzień.
 Subskrypcja odnawia się automatycznie, o ile nie zostanie anulowana co najmniej 24 godziny przed końcem bieżącego okresu, a opłata zostanie pobrana po zakończeniu bezpłatnego okresu próbnego. Zarządzaj subskrypcją lub anuluj ją w Ustawienia > Konto Apple > Subskrypcje.
 Warunki użytkowania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1228,7 +1228,7 @@ Lägg regn, vågor, piano, ambient och mer i lager till ett ljud som är ditt.
 Ställ in volym och rytm för varje lager, ge det ett namn och spara det.
 
 DALBIT PREMIUM
-Gratis kan du lyssna på alla ljud och spara upp till tre egna mixar.
+Gratis kan du lyssna på alla ljud och spara upp till tio egna mixar.
 Med Premium kan du skapa och spara hur många mixar du vill. Prova gratis i en vecka.
 Prenumerationen förnyas automatiskt om den inte sägs upp minst 24 timmar innan den aktuella perioden tar slut, och du debiteras när gratisperioden är slut. Hantera eller säg upp den i Inställningar > Apple-konto > Prenumerationer.
 Användarvillkor (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1282,7 +1282,7 @@ Yağmur, dalga, piyano, ambient ve daha fazlasını üst üste koyup size ait bi
 Her katmanın ses düzeyini ve ritmini ayarlayın, ad verip kaydedin.
 
 DALBİT PREMİUM
-Ücretsiz sürümde tüm sesleri dinleyebilir, kendi karışımlarınızdan üçünü kaydedebilirsiniz.
+Ücretsiz sürümde tüm sesleri dinleyebilir, kendi karışımlarınızdan onunu kaydedebilirsiniz.
 Premium ile istediğiniz kadar karışım oluşturup kaydedebilirsiniz. İlk hafta ücretsiz deneyebilirsiniz.
 Abonelik, mevcut dönemin bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; ücretsiz deneme bittiğinde ücretlendirilirsiniz. Aboneliği Ayarlar > Apple Hesabı > Abonelikler bölümünden yönetebilir veya iptal edebilirsiniz.
 Kullanım Koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/

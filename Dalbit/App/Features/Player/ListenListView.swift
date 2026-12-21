@@ -22,8 +22,6 @@ struct ListenListView: View {
     @State private var selectedFile = CustomSound()
     @State private var isShowingSheet = false
     @State private var isShowingPlayer = false
-    @State private var editingSound: CustomSound? = nil
-    @State private var isShowingEditView = false
     @State private var isShowingCreateModal = false
     @State private var isShowingTimer = false
     @State private var orbPressed = false
@@ -209,20 +207,6 @@ struct ListenListView: View {
         }
         .navigationBarHidden(true)
 
-        .navigationDestination(isPresented: $isShowingEditView) {
-            if let editing = editingSound {
-                SoundDetailView(
-                    isTutorial: false,
-                    originalSound: OriginalSound(
-                        name: editing.category.displayName,
-                        filter: editing.filter,
-                        category: editing.category
-                    ),
-                    editingSound: editing
-                )
-            }
-        }
-
         .trackScreen("Home")
         .onAppear {
             // 홈이 떴다 — 몇 초 더 살아 있으면 이번 실행은 무사히 뜬 것(크래시 루프 가드).
@@ -230,26 +214,21 @@ struct ListenListView: View {
             startFloating()
             viewModel.loadSound()
             viewModel.loadPresetSounds() // 첫 설치 시 기본 소리(프리셋) 제공
-            // 선택된 소리가 없으면 기본 프리셋을 재생 대상으로 지정 → 큰 재생 버튼이 바로 재생 가능
-            if viewModel.selectedSound == nil, let firstPreset = viewModel.presetSounds.first {
-                viewModel.selectedSound = firstPreset
-                viewModel.lastSound = firstPreset
-            }
-            selectedFile = viewModel.lastSound
             timerManager.viewModel = viewModel
 
-            // 앱 시작 시 1회: 우주 앰비언트(space_1min) 자동 재생 (무한 루프)
-            // Space는 좌우 굴리기 리스트의 첫 프리셋이기도 하므로 그 항목을 그대로 재생해 리스트와 정합시킨다.
+            // 앱 시작 시 1회: 마지막에 듣던 소리로 시작한다 — 어제 찾은 내 소리가 오늘도 바로 나온다.
+            // 처음 켰거나 그 소리를 지웠으면 첫 기본 소리(우주)로.
             if !didAutoPlay {
                 didAutoPlay = true
-                let startup = viewModel.presetSounds.first
+                let startup = viewModel.customSounds.first { $0.id == viewModel.lastSound.id }
+                    ?? viewModel.presetSounds.first
                     ?? CustomSound(title: L.PresetSpace.Space.name.localized,
                                    backgroundSound: BackgroundSound.space.rawValue,
                                    backgroundVolume: 0.5)
                 viewModel.selectedSound = startup
-                viewModel.lastSound = startup
                 viewModel.play(with: startup)
             }
+            selectedFile = viewModel.lastSound
 
             // 잠금화면/제어센터 컨트롤 연결
             setupNowPlaying()
@@ -872,13 +851,14 @@ struct ListenListView: View {
         flashLabel(nowFavorite ? L.Listen.favoriteOn.localized : L.Listen.favoriteOff.localized)
     }
 
-    /// 재생 순환 풀 — '즐겨찾기만 재생'이 켜져 있고 즐겨찾기가 있으면 그것만 돈다
+    /// 재생 순환 풀 — '즐겨찾기만 재생'이 켜져 있고 즐겨찾기가 있으면 그것만 돈다.
+    /// 아니면 즐겨찾기 → 내가 만든 소리 → 기본 소리 순서로 돈다.
     private var playPool: [CustomSound] {
         if favoritesOnlyPlayback {
             let favorites = viewModel.customSounds.filter { $0.isFavorite }
             if !favorites.isEmpty { return favorites }
         }
-        return viewModel.customSounds
+        return viewModel.playOrder
     }
 
     /// 비슷한 채도의 차분한 색 팔레트 (소리/분위기마다 다른 색)

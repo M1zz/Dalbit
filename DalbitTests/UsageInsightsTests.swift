@@ -93,7 +93,7 @@ final class UsageInsightsTests: XCTestCase {
 
         XCTAssertEqual(buckets.map(\.count), [1, 2, 2, 1, 1])
         // ⚠️ 라벨 문자열이 아니라 플래그로 확인한다 — 번역이 바뀌어도 이 테스트는 살아 있어야 한다.
-        XCTAssertEqual(buckets.filter(\.isFreeLimit).map(\.order), [2])
+        XCTAssertEqual(buckets.filter(\.isFreeLimit).map(\.order), [4])
     }
 
     func testMixDistribution_treatsMissingKeyAsZero() {

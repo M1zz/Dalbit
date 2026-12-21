@@ -83,7 +83,7 @@
       "items": [
         "Play every sound",
         "Layer sounds into your own mix",
-        "Save up to three mixes",
+        "Save up to ten mixes",
         "Sleep timer that fades out",
         "Gentle sound alarms",
         "Favorites"
@@ -123,7 +123,7 @@
       },
       {
         "q": "What can I do for free?",
-        "a": "Play every sound, layer them, and save up to three mixes of your own. The sleep timer and alarms are free as well. Premium removes the limit on how many mixes you can make."
+        "a": "Play every sound, layer them, and save up to ten mixes of your own. The sleep timer and alarms are free as well. Premium removes the limit on how many mixes you can make."
       },
       {
         "q": "How do I cancel my subscription?",

@@ -102,17 +102,19 @@ final class ReleaseContractTests: XCTestCase {
                                                                 now: now.addingTimeInterval(2 * 86_400)))
     }
 
-    // MARK: - 무료 문턱 (내가 만든 소리 3개)
+    // MARK: - 무료 문턱 (내가 만든 소리 10개)
 
-    func testFreeUserCanCreateUpToThreeSounds() {
+    func testFreeUserCanCreateUpToTenSounds() {
         let gate = LeeoGate(policy: DalbitSpec.gatePolicy, hasPro: false, isTrialActive: false)
         let key = DalbitSpec.GateKey.customSound
         XCTAssertTrue(gate.evaluate(key, current: 0).isAllowed)
-        XCTAssertTrue(gate.evaluate(key, current: 2).isAllowed)
-        guard case .blocked(let reason) = gate.evaluate(key, current: 3) else {
-            return XCTFail("4번째 소리는 페이월로 가야 한다")
+        // 예전 한도(3개)에서 막히던 사람이 이제는 막히지 않는다 — 한도는 풀기만 한다.
+        XCTAssertTrue(gate.evaluate(key, current: 3).isAllowed)
+        XCTAssertTrue(gate.evaluate(key, current: 9).isAllowed)
+        guard case .blocked(let reason) = gate.evaluate(key, current: 10) else {
+            return XCTFail("11번째 소리는 페이월로 가야 한다")
         }
-        XCTAssertEqual(reason.kind, .limitReached(limit: 3))
+        XCTAssertEqual(reason.kind, .limitReached(limit: 10))
     }
 
     func testPremiumIsNeverBlocked() {
@@ -122,7 +124,7 @@ final class ReleaseContractTests: XCTestCase {
 
     @MainActor
     func testFreeLimitMatchesWhatTheLibraryCounterShows() {
-        XCTAssertEqual(SubscriptionManager.freeMaxCustomSounds, 3)
+        XCTAssertEqual(SubscriptionManager.freeMaxCustomSounds, 10)
     }
 
     // MARK: - 업데이트 소식
@@ -214,5 +216,102 @@ final class SiriSoundTests: XCTestCase {
         XCTAssertEqual(timer.remainingSeconds, 90 * 60)
         XCTAssertTrue(DalbitPlayback.minutes.contains(720))
         XCTAssertFalse(DalbitPlayback.minutes.contains(0))
+    }
+}
+
+// MARK: - 찾고 · 고치고 · 꺼내 쓰기
+
+/// 이 앱이 하는 일 — 나에게 맞는 소리를 찾아 저장하고 쉽게 꺼내 쓴다 — 가 지켜지는지.
+@MainActor final class LibraryTests: XCTestCase {
+    private var savedSounds: [CustomSound] = []
+    private var savedLast = CustomSound()
+
+    override func setUp() async throws {
+        savedSounds = UserDefaultsManager.shared.customSounds
+        savedLast = UserDefaultsManager.shared.lastPlayedSound
+    }
+
+    override func tearDown() async throws {
+        UserDefaultsManager.shared.customSounds = savedSounds
+        UserDefaultsManager.shared.lastPlayedSound = savedLast
+    }
+
+    /// 보관함은 꺼내 쓸 것이 위에 온다: 즐겨찾기 → 내가 만든 소리 → 최근 들은 기본 소리 → 나머지. 한 소리는 한 번만.
+    func testLibraryPutsWhatIUseOnTop() {
+        let player = CustomSoundViewModel()
+        let presetOld = CustomSound(title: "기본 가", isPreset: true)
+        let presetHeard = CustomSound(title: "기본 나", isPreset: true, lastPlayed: Date())
+        let mine = CustomSound(title: "내 소리")
+        let favorite = CustomSound(title: "아끼는 기본 소리", isFavorite: true, isPreset: true)
+        player.customSounds = [presetOld, presetHeard, mine, favorite]
+
+        let sections = player.librarySections
+        XCTAssertEqual(Array(sections.map(\.id).prefix(3)), ["favorites", LibrarySection.mineID, "recent"])
+        XCTAssertEqual(sections[0].sounds.map(\.id), [favorite.id])
+        XCTAssertEqual(sections[1].sounds.map(\.id), [mine.id])
+        XCTAssertEqual(sections[2].sounds.map(\.id), [presetHeard.id])
+        let all = sections.flatMap(\.sounds).map(\.id)
+        XCTAssertEqual(all.count, 4)
+        XCTAssertEqual(Set(all).count, 4)
+        // 달을 굴리는 순서도 내 것이 먼저다.
+        XCTAssertEqual(Array(player.playOrder.map(\.id).prefix(2)), [favorite.id, mine.id])
+    }
+
+    /// 저장한 소리를 고치면 같은 소리가 바뀐다 — 겹친 소리와 배경까지. 즐겨찾기는 그대로다.
+    func testEditingKeepsTheSameSoundAndItsLayers() {
+        let player = CustomSoundViewModel()
+        let original = CustomSound(title: "비 오는 밤", category: .Rain, filter: .SoftRain, isFavorite: true)
+        player.customSounds = [original]
+        player.selectedSound = original
+
+        let layers = [CustomSound.SoundLayer(category: .Rain, filter: .SoftRain),
+                      CustomSound.SoundLayer(category: .Bird, filter: .Owl)]
+        let edited = CustomSound(title: "비와 부엉이", category: .Rain, filter: .SoftRain,
+                                 backgroundSound: BackgroundSound.piano.rawValue, backgroundVolume: 0.3,
+                                 soundLayers: layers)
+        player.replace(original, with: edited)
+
+        XCTAssertEqual(player.customSounds.count, 1)
+        let saved = player.customSounds[0]
+        XCTAssertEqual(saved.id, original.id)
+        XCTAssertTrue(saved.isFavorite)
+        XCTAssertEqual(saved.title, "비와 부엉이")
+        XCTAssertEqual(saved.soundLayers?.map(\.filter), [.SoftRain, .Owl])
+        XCTAssertEqual(saved.backgroundSound, BackgroundSound.piano.rawValue)
+        // 달이 쥔 복사본도 새 내용이어야 고친 소리가 나온다.
+        XCTAssertEqual(player.selectedSound?.soundLayers?.count, 2)
+        XCTAssertEqual(UserDefaultsManager.shared.customSounds.first?.title, "비와 부엉이")
+    }
+
+    /// 들은 소리가 "마지막에 듣던 소리"로 남아 다음에 켤 때 그 소리로 시작한다. 저장 전 미리듣기는 남지 않는다.
+    func testLastHeardSoundIsWhereTheAppStartsNextTime() {
+        let player = CustomSoundViewModel()
+        let first = CustomSound(title: "첫 소리", backgroundSound: BackgroundSound.space.rawValue, backgroundVolume: 0.1)
+        let mine = CustomSound(title: "내 소리", backgroundSound: BackgroundSound.rain.rawValue, backgroundVolume: 0.1)
+        player.customSounds = [first, mine]
+
+        player.play(with: mine)
+        player.play(with: CustomSound(title: "Preview", backgroundSound: BackgroundSound.rain.rawValue,
+                                      backgroundVolume: 0.1))
+        player.stopSound()
+
+        XCTAssertEqual(player.lastSound.id, mine.id)
+        XCTAssertEqual(CustomSoundViewModel().lastSound.id, mine.id)
+    }
+
+    /// 배경음만 듣다가 같은 배경 위에 효과음을 둘 이상 겹쳐도 앱이 죽지 않는다 — 소리 만들기의 가장 흔한 순서다.
+    /// (엔진이 켜질 때 입력 없는 환경 노드의 출력을 빼 버려서, 거기 레이어를 붙여 틀면 예외로 죽었다.)
+    func testLayeringOverAPlayingBackgroundDoesNotCrash() {
+        let audio = AudioEngineManager.shared
+        defer { audio.stopAll() }
+        let rain = BackgroundSound.rain.rawValue
+        audio.play(with: CustomSound(title: "Preview", backgroundSound: rain, backgroundVolume: 0.1))
+        RunLoop.main.run(until: Date().addingTimeInterval(0.5))
+        audio.play(with: CustomSound(title: "Preview", category: .Rain, filter: .SoftRain,
+                                     backgroundSound: rain, backgroundVolume: 0.1,
+                                     soundLayers: [.init(category: .Rain, filter: .SoftRain),
+                                                   .init(category: .Bird, filter: .Owl)]))
+        RunLoop.main.run(until: Date().addingTimeInterval(0.5))
+        XCTAssertEqual(audio.getLayerCount(), 2)
     }
 }

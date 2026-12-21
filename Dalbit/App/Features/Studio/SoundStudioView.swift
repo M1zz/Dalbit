@@ -6,6 +6,9 @@
 //  1) "어디서 들리나요?"에서 배경음(분위기)을 먼저 고르고
 //  2) 배경음이 설정되면 그 위에 올릴 효과음들을 여러 개 골라 조합한다.
 //
+//  있는 소리를 고칠 때도 이 화면이다(`source`). 내가 만든 소리는 그 소리를 덮어쓰고,
+//  기본 소리는 그것에서 출발해 새 소리로 저장한다.
+//
 
 import SwiftUI
 import LeeoKit
@@ -29,6 +32,19 @@ struct SoundStudioView: View {
     /// 색 없이 구별 — 고른 배경음을 색 반전만이 아니라 체크 표시로도 보여 준다.
     @Environment(\.accessibilityDifferentiateWithoutColor) private var differentiateWithoutColor
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    /// 고칠 소리. 없으면 빈 화면에서 새로 만든다.
+    private let source: CustomSound?
+    @State private var didLoadSource = false
+
+    init(source: CustomSound? = nil) {
+        self.source = source
+    }
+
+    /// 내가 만든 소리를 고치는 중이면 그 소리 — 저장하면 덮어쓴다. 기본 소리에서 출발했으면 nil(새로 저장).
+    private var editingOwn: CustomSound? {
+        source.flatMap { $0.isPreset ? nil : $0 }
+    }
 
     // 선택 상태
     @State private var selectedBackground: BackgroundSound? = nil
@@ -71,7 +87,7 @@ struct SoundStudioView: View {
 
             if newDesign { mixerList() } else { legacyContent() }
         }
-        .navigationTitle(L.Studio.title.localized)
+        .navigationTitle(editingOwn?.title ?? L.Studio.title.localized)
         #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
         #endif
@@ -97,11 +113,36 @@ struct SoundStudioView: View {
             Button(L.Common.cancel.localized, role: .cancel) { }
             Button(L.Common.save.localized) { saveSound() }
         }
+        .onAppear(perform: loadSource)
         .onDisappear {
             viewModel.stopSound()
             AudioEngineManager.shared.stopBackground()
             AudioEngineManager.shared.stopMetering()
         }
+    }
+
+    /// 고칠 소리를 화면에 펼친다(한 번만) — 배경 · 겹친 소리 · 음량이 저장한 그대로 놓이고 바로 들린다.
+    private func loadSource() {
+        guard let source, !didLoadSource else { return }
+        didLoadSource = true
+        selectedBackground = source.backgroundSound.flatMap(BackgroundSound.from)
+        backgroundVolume = source.backgroundVolume ?? backgroundVolume
+        backgroundChosen = true
+        // 하나짜리 소리는 겹침 목록 없이 소리 자체에 값이 들어 있다.
+        var layers = source.soundLayers ?? []
+        if layers.isEmpty, source.filter != .none {
+            layers = [CustomSound.SoundLayer(category: source.category, filter: source.filter,
+                                             audioVariation: source.audioVariation)]
+        }
+        // 이 화면은 같은 소리를 한 줄로만 다룬다.
+        var seen: [AudioFilter] = []
+        selectedLayers = layers.compactMap { layer in
+            guard !seen.contains(layer.filter) else { return nil }
+            seen.append(layer.filter)
+            return StudioLayer(filter: layer.filter, category: layer.category, variation: layer.audioVariation)
+        }
+        soundTitle = editingOwn?.title ?? ""
+        restartPreview()
     }
 
     /// 지금 화면 — 배경을 먼저 고르고 그 위에 효과음 칩을 얹는 짜임.
@@ -821,7 +862,14 @@ struct SoundStudioView: View {
         viewModel.stopSound()
         AudioEngineManager.shared.stopBackground()
         let title = soundTitle.isEmpty ? L.SaveView.defaultSoundName.localized : soundTitle
-        viewModel.customSounds.append(buildSound(title: title))
+        let sound = buildSound(title: title)
+        if let editingOwn {
+            viewModel.replace(editingOwn, with: sound)
+        } else {
+            viewModel.customSounds.append(sound)
+            AnalyticsManager.shared.log(.soundSave(layerCount: sound.soundLayers?.count ?? 1,
+                                                   hasBackground: sound.backgroundSound != nil))
+        }
         Haptics.success()
         // 화면이 닫히며 보관함으로 돌아가는 것만으로는 저장됐는지 알 수 없다 — 말로 알린다.
         AccessibilityNotification.Announcement(

@@ -81,17 +81,10 @@ struct SavedSoundsListView: View {
         }
         .navigationDestination(isPresented: $showEditView) {
             if let editing = editingSound {
-                SoundDetailView(
-                    isTutorial: false,
-                    originalSound: OriginalSound(
-                        name: editing.category.displayName,
-                        filter: editing.filter,
-                        category: editing.category
-                    ),
-                    editingSound: editing
-                )
-                .environmentObject(viewModel)
-                .onDisappear { viewModel.loadSound() }
+                // 고치기도 만들기 화면이다 — 겹친 소리 · 배경 · 음량을 저장한 그대로 펼쳐 놓고 고친다.
+                SoundStudioView(source: editing)
+                    .environmentObject(viewModel)
+                    .onDisappear { viewModel.loadSound() }
             }
         }
         .navigationDestination(isPresented: $showSettings) {
@@ -251,23 +244,17 @@ struct SavedSoundsListView: View {
             // 검색은 상단 바(topBar)로 올라갔다 — 목록을 내려도 고정된다.
             List {
                 if searchText.isEmpty {
-                    ForEach(PresetCategory.allCases, id: \.self) { category in
-                        if let presets = groupedPresets[category], !presets.isEmpty {
-                            Section(category.displayName) {
-                                ForEach(presets) { soundRow($0) }
-                            }
-                        }
-                    }
-                    if !myCreatedSounds.isEmpty {
-                        // 무료 카운터를 여기로 옮겼다 — 세는 대상이 "내가 만든 사운드"라
-                        // 그 섹션 옆에 있어야 무엇의 개수인지 바로 읽힌다.
+                    // 꺼내 쓸 것이 위에: 즐겨찾기 → 내가 만든 소리 → 최근 → 기본 소리.
+                    ForEach(viewModel.librarySections) { section in
                         Section {
-                            ForEach(myCreatedSounds) { soundRow($0) }
+                            ForEach(section.sounds) { soundRow($0) }
                         } header: {
                             HStack {
-                                Text(L.Listen.mySounds.localized)
+                                Text(section.title)
                                 Spacer()
-                                freeCountLabel()
+                                // 무료 카운터 — 세는 대상이 "내가 만든 사운드"라
+                                // 그 섹션 옆에 있어야 무엇의 개수인지 바로 읽힌다.
+                                if section.id == LibrarySection.mineID { freeCountLabel() }
                             }
                         }
                     }
@@ -321,13 +308,6 @@ struct SavedSoundsListView: View {
         }
     }
 
-    /// 프리셋을 카테고리별로 그룹화
-    private var groupedPresets: [PresetCategory: [CustomSound]] {
-        Dictionary(grouping: viewModel.presetSounds) { preset in
-            PresetSound.allPresets.first(where: { $0.localizedName == preset.title })?.category ?? .sleep
-        }
-    }
-
     // MARK: - Sound Row (이름만 — 삭제/즐겨찾기는 스와이프)
     @ViewBuilder
     private func soundRow(_ sound: CustomSound) -> some View {
@@ -357,8 +337,8 @@ struct SavedSoundsListView: View {
         // 밀어서 하는 일(즐겨찾기·편집·삭제)을 VoiceOver 동작으로도. 기본 소리는 지우거나 고칠 수 없다.
         .accessibilityActions {
             Button(L.A11y.favorite.localized) { viewModel.toggleFavorite(sound) }
+            Button(L.Common.edit.localized) { startEdit(sound) }
             if !sound.isPreset {
-                Button(L.Common.edit.localized) { startEdit(sound) }
                 Button(L.Common.delete.localized) { deleteSound(sound) }
             }
         }
@@ -369,17 +349,17 @@ struct SavedSoundsListView: View {
             }
             .tint(DS.Colors.warm)
         }
-        // 오른쪽으로 밀기 → 삭제(내 사운드만) + 편집
+        // 오른쪽으로 밀기 → 삭제(내 사운드만) + 편집(기본 소리는 고쳐서 내 소리로 저장)
         .swipeActions(edge: .trailing, allowsFullSwipe: !sound.isPreset) {
             if !sound.isPreset {
                 Button(role: .destructive) { deleteSound(sound) } label: {
                     Label(L.Common.delete.localized, systemImage: "trash")
                 }
-                Button { startEdit(sound) } label: {
-                    Label(L.Common.edit.localized, systemImage: "slider.horizontal.3")
-                }
-                .tint(DS.Colors.accent)
             }
+            Button { startEdit(sound) } label: {
+                Label(L.Common.edit.localized, systemImage: "slider.horizontal.3")
+            }
+            .tint(DS.Colors.accent)
         }
     }
 
@@ -468,11 +448,6 @@ struct SavedSoundsListView: View {
         }
     }
 
-    /// 사용자가 직접 만든 사운드 (프리셋 제외)
-    private var myCreatedSounds: [CustomSound] {
-        viewModel.customSounds.filter { !$0.isPreset }
-    }
-
     // MARK: - Actions
     private func selectSound(_ sound: CustomSound) {
         print("🎵 [SavedSoundsListView] 사운드 선택: \(sound.title)")
@@ -482,8 +457,14 @@ struct SavedSoundsListView: View {
         dismiss()
     }
 
-    /// 사운드 수정 화면으로 이동
+    /// 내가 만든 소리는 그 소리를 고치고, 기본 소리는 그것에서 출발해 새 소리로 저장한다
+    /// (새 소리가 하나 느는 것이라 만들기와 같은 무료 한도를 따른다).
     private func startEdit(_ sound: CustomSound) {
+        let userCount = viewModel.customSounds.filter { !$0.isPreset }.count
+        if sound.isPreset && !subscriptionManager.canCreateMoreSounds(currentCount: userCount) {
+            showSubscription = true
+            return
+        }
         if viewModel.isPlaying { viewModel.stopSound() }
         editingSound = sound
         showEditView = true
@@ -502,12 +483,12 @@ struct SavedSoundsListView: View {
     /// 카드에 길게 눌러 수정/삭제하는 컨텍스트 메뉴 (내가 만든 사운드 전용)
     @ViewBuilder
     private func cardContextMenu(for sound: CustomSound) -> some View {
+        Button {
+            startEdit(sound)
+        } label: {
+            Label(L.Common.edit.localized, systemImage: "slider.horizontal.3")
+        }
         if !sound.isPreset {
-            Button {
-                startEdit(sound)
-            } label: {
-                Label(L.Common.edit.localized, systemImage: "slider.horizontal.3")
-            }
             Button(role: .destructive) {
                 deleteSound(sound)
             } label: {

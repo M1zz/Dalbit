@@ -31,7 +31,7 @@ class SubscriptionManager: ObservableObject {
     nonisolated static let monthlyGiftProductId = "com.leeo.LullabyRecipe.gift.month"
     nonisolated static let yearlyGiftProductId = "com.leeo.LullabyRecipe.gift.pro.yearly"
     /// 무료로 만들 수 있는 내 소리 개수 — 원본은 계약(`DalbitSpec.gatePolicy`).
-    static let freeMaxCustomSounds = DalbitSpec.gatePolicy.freeLimits[DalbitSpec.GateKey.customSound] ?? 3
+    static let freeMaxCustomSounds = DalbitSpec.gatePolicy.freeLimits[DalbitSpec.GateKey.customSound] ?? 10
     /// 예전 '무료 사용 코드' 가 남긴 만료일 키. **읽기만 한다** — 아래 "예전 무료 사용 코드" 절 참고.
     nonisolated static let legacyPromoExpiryKey = "promoExpiryDate"
     // 무료로 개방된 사운드 카테고리 (6개 중 5개 — ASMR만 프리미엄)

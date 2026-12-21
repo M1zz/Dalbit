@@ -47,7 +47,7 @@
 가끔은 혜성이나 먼 행성이 밤하늘을 스쳐 지나갑니다.
 
 달빛 프리미엄
-무료로 모든 소리를 듣고, 직접 만든 소리는 3개까지 저장할 수 있습니다.
+무료로 모든 소리를 듣고, 직접 만든 소리는 10개까지 저장할 수 있습니다.
 프리미엄을 구독하면 내 소리를 개수 제한 없이 만들고 저장할 수 있습니다. 처음 1주는 무료로 써 볼 수 있습니다.
 구독은 현재 기간이 끝나기 최소 24시간 전에 해지하지 않으면 자동으로 갱신되며, 무료 체험이 끝나면 요금이 청구됩니다. 해지는 설정 앱의 Apple 계정 구독에서 할 수 있습니다.
 이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -114,7 +114,7 @@ While a sound plays, a shadow creeps slowly across the moon, and the moon breath
 Now and then a comet or a distant planet drifts past.
 
 DALBIT PREMIUM
-Free lets you listen to every sound and save up to three mixes of your own.
+Free lets you listen to every sound and save up to ten mixes of your own.
 Premium lets you create and save as many mixes as you like. Try it free for one week.
 The subscription renews automatically unless cancelled at least 24 hours before the end of the current period, and you are charged when the free trial ends. Manage or cancel it in Settings > Apple Account > Subscriptions.
 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -180,7 +180,7 @@ Dalbit：睡眠用ホワイトノイズ
 ときどき、彗星や遠くの惑星が夜空を横切っていきます。
 
 Dalbit プレミアム
-無料版でもすべてのサウンドを聴くことができ、自作サウンドは3つまで保存できます。
+無料版でもすべてのサウンドを聴くことができ、自作サウンドは10個まで保存できます。
 プレミアムに登録すると、自作サウンドを数の制限なく作成・保存できます。最初の1週間は無料でお試しいただけます。
 サブスクリプションは、現在の期間が終了する24時間以上前に解約しない限り自動で更新され、無料体験の終了後に料金が発生します。解約は設定アプリのAppleアカウントのサブスクリプションから行えます。
 利用規約（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -247,7 +247,7 @@ While a sound plays, a shadow creeps slowly across the moon, and the moon breath
 Now and then a comet or a distant planet drifts past.
 
 DALBIT PREMIUM
-Free lets you listen to every sound and save up to three mixes of your own.
+Free lets you listen to every sound and save up to ten mixes of your own.
 Premium lets you create and save as many mixes as you like. Try it free for one week.
 The subscription renews automatically unless cancelled at least 24 hours before the end of the current period, and you are charged when the free trial ends. Manage or cancel it in Settings > Apple Account > Subscriptions.
 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -313,7 +313,7 @@ Dalbit：助眠白噪音与自然声
 偶尔，会有彗星或遥远的行星从夜空中掠过。
 
 Dalbit Premium
-免费版可以听所有声音，并保存最多 3 个自己做的声音。
+免费版可以听所有声音，并保存最多 10 个自己做的声音。
 订阅 Premium 后，可以不限数量地创建和保存自己的声音。前 1 周可免费试用。
 订阅会自动续订，除非在当前订阅期结束前至少 24 小时取消；免费试用结束后将开始扣费。你可以在“设置”应用的 Apple 账户 > 订阅中取消。
 使用条款 (EULA)：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -379,7 +379,7 @@ Dalbit：睡眠白噪音與自然聲
 偶爾還會有彗星或遙遠的行星從夜空中掠過。
 
 Dalbit Premium
-免費版即可收聽所有聲音，並儲存最多 3 個自己製作的聲音。
+免費版即可收聽所有聲音，並儲存最多 10 個自己製作的聲音。
 訂閱 Premium 後，就能不限數量地製作並儲存自己的聲音。前 1 週可免費試用。
 訂閱項目會自動續訂，除非你在目前訂閱期間結束前至少 24 小時取消；免費試用結束後會開始收費。你可以在「設定」App 的 Apple 帳號 > 訂閱項目中取消。
 使用條款（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -445,7 +445,7 @@ Dalbit: сон и белый шум
 Время от времени мимо проплывают комета или далёкая планета.
 
 DALBIT PREMIUM
-Бесплатно можно слушать все звуки и сохранять до трёх собственных миксов.
+Бесплатно можно слушать все звуки и сохранять до десяти собственных миксов.
 С подпиской Premium вы создаёте и сохраняете сколько угодно миксов. Первая неделя — бесплатно.
 Подписка продлевается автоматически, если не отменить её минимум за 24 часа до окончания текущего периода; плата списывается после окончания бесплатного пробного периода. Управлять подпиской и отменить её можно в «Настройки» > «Учётная запись Apple» > «Подписки».
 Условия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -511,7 +511,7 @@ Mientras suena un sonido, una sombra se desliza despacio por la luna, que respir
 De vez en cuando pasa un cometa o un planeta lejano.
 
 DALBIT PREMIUM
-Con la versión gratuita puedes escuchar todos los sonidos y guardar hasta tres mezclas propias.
+Con la versión gratuita puedes escuchar todos los sonidos y guardar hasta diez mezclas propias.
 Con Premium puedes crear y guardar todas las mezclas que quieras. Pruébalo gratis durante una semana.
 La suscripción se renueva automáticamente salvo que la canceles al menos 24 horas antes de que termine el periodo actual, y se te cobra al acabar la prueba gratuita. Puedes gestionarla o cancelarla en Ajustes > tu cuenta de Apple > Suscripciones.
 Términos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -577,7 +577,7 @@ Während ein Sound läuft, schiebt sich langsam ein Schatten über den Mond, und
 Hin und wieder zieht ein Komet oder ein ferner Planet vorbei.
 
 DALBIT PREMIUM
-Kostenlos kannst du alle Sounds anhören und bis zu drei eigene Mixe speichern.
+Kostenlos kannst du alle Sounds anhören und bis zu zehn eigene Mixe speichern.
 Mit Premium erstellst und speicherst du beliebig viele Mixe. Die erste Woche kannst du kostenlos testen.
 Das Abo verlängert sich automatisch, wenn du nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums kündigst, und nach der kostenlosen Testphase wird der Betrag abgebucht. Verwalten oder kündigen kannst du es unter Einstellungen > Apple-Account > Abonnements.
 Nutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -643,7 +643,7 @@ Pendant la lecture, une ombre gagne lentement la lune, qui respire très discrè
 De temps en temps, une comète ou une planète lointaine traverse le ciel.
 
 DALBIT PREMIUM
-La version gratuite vous permet d’écouter tous les sons et d’enregistrer jusqu’à trois mixes de votre création.
+La version gratuite vous permet d’écouter tous les sons et d’enregistrer jusqu’à dix mixes de votre création.
 Avec Premium, créez et enregistrez autant de mixes que vous le souhaitez. Essayez gratuitement pendant une semaine.
 L’abonnement se renouvelle automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours, et le paiement est prélevé à la fin de l’essai gratuit. Vous pouvez le gérer ou l’annuler dans Réglages > compte Apple > Abonnements.
 Conditions d’utilisation (EULA) : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -709,7 +709,7 @@ Mentre un suono è in riproduzione, un’ombra sale lentamente sulla luna, e la 
 Ogni tanto una cometa o un pianeta lontano attraversa il cielo.
 
 DALBIT PREMIUM
-Gratis puoi ascoltare tutti i suoni e salvare fino a tre mix tuoi.
+Gratis puoi ascoltare tutti i suoni e salvare fino a dieci mix tuoi.
 Con Premium puoi creare e salvare tutti i mix che vuoi. Provalo gratis per una settimana.
 L’abbonamento si rinnova automaticamente, a meno che non venga annullato almeno 24 ore prima della fine del periodo in corso, e al termine della prova gratuita viene addebitato il costo. Puoi gestirlo o annullarlo in Impostazioni > Account Apple > Abbonamenti.
 Condizioni d’uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -775,7 +775,7 @@ Enquanto o som toca, uma sombra cobre a lua devagar, e a lua respira de leve sei
 De vez em quando, um cometa ou um planeta distante passa pelo céu.
 
 DALBIT PREMIUM
-No plano gratuito, você ouve todos os sons e salva até três misturas suas.
+No plano gratuito, você ouve todos os sons e salva até dez misturas suas.
 Com o Premium, você cria e salva quantas misturas quiser. Experimente grátis por uma semana.
 A assinatura é renovada automaticamente, a menos que seja cancelada pelo menos 24 horas antes do fim do período atual, e a cobrança começa quando o teste gratuito termina. Gerencie ou cancele em Ajustes > Conta Apple > Assinaturas.
 Termos de Uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -841,7 +841,7 @@ Dalbit: เสียงไวต์นอยส์ช่วยนอน
 บางครั้งมีดาวหางหรือดาวเคราะห์ไกลโพ้นลอยผ่านท้องฟ้า
 
 Dalbit พรีเมียม
-ฟังได้ทุกเสียงฟรี และบันทึกเสียงที่สร้างเองได้สูงสุด 3 เสียง
+ฟังได้ทุกเสียงฟรี และบันทึกเสียงที่สร้างเองได้สูงสุด 10 เสียง
 สมัครพรีเมียมเพื่อสร้างและบันทึกเสียงของคุณได้ไม่จำกัดจำนวน ทดลองใช้ฟรี 1 สัปดาห์แรก
 การสมัครสมาชิกจะต่ออายุอัตโนมัติ เว้นแต่จะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบปัจจุบัน และจะมีการเรียกเก็บเงินเมื่อสิ้นสุดช่วงทดลองใช้ฟรี จัดการหรือยกเลิกได้ที่ การตั้งค่า > บัญชี Apple > การสมัครสมาชิก
 ข้อกำหนดการใช้งาน (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -907,7 +907,7 @@ Khi âm thanh đang phát, một bóng tối từ từ phủ lên mặt trăng, 
 Thỉnh thoảng, một sao chổi hay một hành tinh xa xôi lướt ngang qua.
 
 DALBIT PREMIUM
-Bản miễn phí cho bạn nghe mọi âm thanh và lưu tối đa ba bản phối của riêng bạn.
+Bản miễn phí cho bạn nghe mọi âm thanh và lưu tối đa mười bản phối của riêng bạn.
 Premium cho phép bạn tạo và lưu bao nhiêu bản phối tùy thích. Dùng thử miễn phí một tuần.
 Gói đăng ký tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kết thúc kỳ hiện tại, và bạn sẽ bị tính phí khi hết thời gian dùng thử miễn phí. Bạn có thể quản lý hoặc hủy trong Cài đặt > Tài khoản Apple > Đăng ký.
 Điều khoản sử dụng (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -973,7 +973,7 @@ Dokud zvuk hraje, přes měsíc se pomalu plíží stín a měsíc velmi nenápa
 Čas od času oblohou proletí kometa nebo vzdálená planeta.
 
 DALBIT PREMIUM
-Zdarma si poslechnete všechny zvuky a uložíte až tři vlastní mixy.
+Zdarma si poslechnete všechny zvuky a uložíte až deset vlastních mixů.
 S Premium můžete vytvářet a ukládat mixy bez omezení. První týden si můžete vyzkoušet zdarma.
 Předplatné se automaticky obnovuje, pokud ho nezrušíte alespoň 24 hodin před koncem aktuálního období, a po skončení zkušebního období vám bude účtováno. Spravovat nebo zrušit ho můžete v Nastavení > Účet Apple > Předplatná.
 Podmínky použití (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1039,7 +1039,7 @@ Mens en lyd spiller, kryber en skygge langsomt ind over månen, og månen trækk
 Nu og da driver en komet eller en fjern planet forbi.
 
 DALBIT PREMIUM
-Gratis kan du lytte til alle lyde og gemme op til tre egne mix.
+Gratis kan du lytte til alle lyde og gemme op til ti egne mix.
 Med Premium kan du lave og gemme lige så mange mix, du vil. Prøv gratis i en uge.
 Abonnementet fornyes automatisk, medmindre det opsiges mindst 24 timer før udgangen af den igangværende periode, og du bliver opkrævet, når den gratis prøveperiode slutter. Administrer eller opsig det under Indstillinger > Apple-konto > Abonnementer.
 Brugsvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1105,7 +1105,7 @@ Dalbit: Ήχοι για ύπνο
 Πότε πότε περνά από δίπλα ένας κομήτης ή ένας μακρινός πλανήτης.
 
 DALBIT PREMIUM
-Δωρεάν ακούτε όλους τους ήχους και αποθηκεύετε έως τρία δικά σας μίξ.
+Δωρεάν ακούτε όλους τους ήχους και αποθηκεύετε έως δέκα δικά σας μίξ.
 Με το Premium δημιουργείτε και αποθηκεύετε όσα μίξ θέλετε. Δοκιμάστε το δωρεάν για μία εβδομάδα.
 Η συνδρομή ανανεώνεται αυτόματα, εκτός αν ακυρωθεί τουλάχιστον 24 ώρες πριν από το τέλος της τρέχουσας περιόδου, και η χρέωση γίνεται όταν λήξει η δωρεάν δοκιμή. Διαχειριστείτε ή ακυρώστε τη συνδρομή από τις Ρυθμίσεις > Λογαριασμός Apple > Συνδρομές.
 Όροι χρήσης (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1171,7 +1171,7 @@ Tumma taivas, jossa hohtavat vain kuu ja tarvitsemasi painike.
 Silloin tällöin komeetta tai kaukainen planeetta liitää ohi.
 
 DALBIT PREMIUM
-Ilmaisversiolla voit kuunnella kaikkia ääniä ja tallentaa enintään kolme omaa yhdistelmää.
+Ilmaisversiolla voit kuunnella kaikkia ääniä ja tallentaa enintään kymmenen omaa yhdistelmää.
 Premiumilla voit luoda ja tallentaa niin monta yhdistelmää kuin haluat. Kokeile ensimmäinen viikko ilmaiseksi.
 Tilaus uusiutuu automaattisesti, ellei sitä peruta vähintään 24 tuntia ennen nykyisen jakson päättymistä, ja ilmaisen kokeilun päätyttyä veloitetaan maksu. Voit hallita tai perua tilauksen kohdassa Asetukset > Apple-tili > Tilaukset.
 Käyttöehdot (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1237,7 +1237,7 @@ Selama suara diputar, bayangan perlahan merayap di atas bulan, dan bulan bernapa
 Sesekali, komet atau planet jauh melintas.
 
 DALBIT PREMIUM
-Versi gratis memungkinkanmu mendengarkan semua suara dan menyimpan hingga tiga campuran buatanmu sendiri.
+Versi gratis memungkinkanmu mendengarkan semua suara dan menyimpan hingga sepuluh campuran buatanmu sendiri.
 Premium memungkinkanmu membuat dan menyimpan campuran sebanyak yang kamu mau. Coba gratis selama satu minggu.
 Langganan diperpanjang otomatis kecuali dibatalkan minimal 24 jam sebelum periode berjalan berakhir, dan kamu ditagih saat uji coba gratis berakhir. Kelola atau batalkan di Pengaturan > Akun Apple > Langganan.
 Ketentuan Penggunaan (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1303,7 +1303,7 @@ Mens en lyd spilles, siger en skygge sakte inn over månen, og månen puster hel
 Nå og da driver en komet eller en fjern planet forbi.
 
 DALBIT PREMIUM
-Gratis kan du høre alle lydene og lagre opptil tre egne mikser.
+Gratis kan du høre alle lydene og lagre opptil ti egne mikser.
 Med Premium kan du lage og lagre så mange mikser du vil. Prøv gratis i én uke.
 Abonnementet fornyes automatisk, med mindre det sies opp minst 24 timer før utløpet av den gjeldende perioden, og du belastes når den gratis prøveperioden er over. Administrer eller si opp under Innstillinger > Apple-konto > Abonnementer.
 Bruksvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1369,7 +1369,7 @@ Terwijl een geluid speelt, schuift er langzaam een schaduw over de maan, en de m
 Af en toe zweeft er een komeet of een verre planeet voorbij.
 
 DALBIT PREMIUM
-Gratis kun je alle geluiden beluisteren en tot drie eigen mixes bewaren.
+Gratis kun je alle geluiden beluisteren en tot tien eigen mixes bewaren.
 Met Premium maak en bewaar je zoveel mixes als je wilt. Probeer het een week gratis.
 Het abonnement wordt automatisch verlengd, tenzij je minstens 24 uur voor het einde van de huidige periode opzegt. Zodra de gratis proefperiode afloopt, wordt het bedrag in rekening gebracht. Beheer of zeg op via Instellingen > Apple-account > Abonnementen.
 Gebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1435,7 +1435,7 @@ Gdy gra dźwięk, na księżycu powoli narasta cień, a sam księżyc bardzo sub
 Od czasu do czasu po niebie przesunie się kometa albo odległa planeta.
 
 DALBIT PREMIUM
-W wersji bezpłatnej posłuchasz wszystkich dźwięków i zapiszesz do trzech własnych miksów.
+W wersji bezpłatnej posłuchasz wszystkich dźwięków i zapiszesz do dziesięciu własnych miksów.
 Premium pozwala tworzyć i zapisywać dowolną liczbę miksów. Wypróbuj za darmo przez tydzień.
 Subskrypcja odnawia się automatycznie, o ile nie zostanie anulowana co najmniej 24 godziny przed końcem bieżącego okresu, a opłata zostanie pobrana po zakończeniu bezpłatnego okresu próbnego. Zarządzaj subskrypcją lub anuluj ją w Ustawienia > Konto Apple > Subskrypcje.
 Warunki użytkowania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1501,7 +1501,7 @@ Medan ett ljud spelas kryper en skugga sakta över månen, och månen andas helt
 Då och då glider en komet eller en avlägsen planet förbi.
 
 DALBIT PREMIUM
-Gratis kan du lyssna på alla ljud och spara upp till tre egna mixar.
+Gratis kan du lyssna på alla ljud och spara upp till tio egna mixar.
 Med Premium kan du skapa och spara hur många mixar du vill. Prova gratis i en vecka.
 Prenumerationen förnyas automatiskt om den inte sägs upp minst 24 timmar innan den aktuella perioden tar slut, och du debiteras när gratisperioden är slut. Hantera eller säg upp den i Inställningar > Apple-konto > Prenumerationer.
 Användarvillkor (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1567,7 +1567,7 @@ Ses çalarken Ay'ın üzerine yavaşça bir gölge yayılır ve Ay dakikada alt�
 Ara sıra bir kuyruklu yıldız ya da uzak bir gezegen gökyüzünden geçer.
 
 DALBİT PREMİUM
-Ücretsiz sürümde tüm sesleri dinleyebilir, kendi karışımlarınızdan üçünü kaydedebilirsiniz.
+Ücretsiz sürümde tüm sesleri dinleyebilir, kendi karışımlarınızdan onunu kaydedebilirsiniz.
 Premium ile istediğiniz kadar karışım oluşturup kaydedebilirsiniz. İlk hafta ücretsiz deneyebilirsiniz.
 Abonelik, mevcut dönemin bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; ücretsiz deneme bittiğinde ücretlendirilirsiniz. Aboneliği Ayarlar > Apple Hesabı > Abonelikler bölümünden yönetebilir veya iptal edebilirsiniz.
 Kullanım Koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/

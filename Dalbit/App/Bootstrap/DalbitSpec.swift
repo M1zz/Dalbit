@@ -21,12 +21,13 @@ enum DalbitSpec: LeeoAppSpec {
     /// 확인: `curl "https://itunes.apple.com/lookup?bundleId=com.leeo.LullabyRecipe"`
     static let appStoreID: String? = "1626715109"
 
-    /// 무료 문턱 — 앱에 원래 있던 한도(직접 만든 소리 3개)를 계약으로 선언한다.
+    /// 무료 문턱 — 직접 만든 소리 10개. 여러 조합을 만들어 비교하고 자기 소리를 찾은 뒤에
+    /// 유료를 만나게 하려고 3 → 10 으로 풀었다(2026-12-21). 요금제 규칙상 다시 조이지 않는다.
     /// 판정은 `SubscriptionManager.canCreateMoreSounds` 가 `LeeoGate` 로 한다(페이월이 뜨는 유일한 문턱).
     enum GateKey {
         static let customSound = "customSound"
     }
-    static let gatePolicy = LeeoGatePolicy(freeLimits: [GateKey.customSound: 3])
+    static let gatePolicy = LeeoGatePolicy(freeLimits: [GateKey.customSound: 10])
 
     /// Dalbit.entitlements에 iCloud.com.Ysoup.FeedbackHub 컨테이너가 있어야 한다.
     /// 공용 피드백 허브(FeedbackHub)로 수집 — appIdentifier로 앱을 구분한다.

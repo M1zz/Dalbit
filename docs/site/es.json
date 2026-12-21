@@ -83,7 +83,7 @@
       "items": [
         "Todos los sonidos",
         "Mezclar sonidos en capas",
-        "Guardar hasta tres mezclas",
+        "Guardar hasta diez mezclas",
         "Temporizador de sueño que se desvanece",
         "Alarmas con sonidos suaves",
         "Favoritos"
@@ -123,7 +123,7 @@
       },
       {
         "q": "¿Qué puedo usar gratis?",
-        "a": "Todos los sonidos, mezclar capas y guardar hasta tres mezclas propias. El temporizador y las alarmas también son gratis. Premium quita el límite de mezclas."
+        "a": "Todos los sonidos, mezclar capas y guardar hasta diez mezclas propias. El temporizador y las alarmas también son gratis. Premium quita el límite de mezclas."
       },
       {
         "q": "¿Cómo cancelo la suscripción?",

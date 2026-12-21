@@ -83,7 +83,7 @@
       "items": [
         "Todos os sons",
         "Misturar sons em camadas",
-        "Salvar até três misturas",
+        "Salvar até dez misturas",
         "Timer de sono que vai sumindo",
         "Alarmes com sons suaves",
         "Favoritos"
@@ -123,7 +123,7 @@
       },
       {
         "q": "O que dá para usar de graça?",
-        "a": "Todos os sons, a mistura em camadas e até três misturas suas. O timer de sono e os alarmes também são grátis. O Premium tira o limite de misturas."
+        "a": "Todos os sons, a mistura em camadas e até dez misturas suas. O timer de sono e os alarmes também são grátis. O Premium tira o limite de misturas."
       },
       {
         "q": "Como cancelo a assinatura?",

@@ -70880,145 +70880,145 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orange is people sitting exactly at the free limit of 3 — the group an upgrade offer can reach."
+            "value" : "Orange is people sitting exactly at the free limit of 10 — the group an upgrade offer can reach."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "オレンジは無料枠(3個)にちょうど達した人です。アップグレードの提案が届く層です。"
+            "value" : "オレンジは無料枠(10個)にちょうど達した人です。アップグレードの提案が届く層です。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "주황은 무료 한도(3개)에 딱 걸린 사람이에요 — 결제 제안이 닿을 수 있는 무리입니다."
+            "value" : "주황은 무료 한도(10개)에 딱 걸린 사람이에요 — 결제 제안이 닿을 수 있는 무리입니다."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orange is people sitting exactly at the free limit of 3 — the group an upgrade offer can reach."
+            "value" : "Orange is people sitting exactly at the free limit of 10 — the group an upgrade offer can reach."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "橙色是刚好卡在 3 个免费上限的人，也是付费提示最有可能触达的人群。"
+            "value" : "橙色是刚好卡在 10 个免费上限的人，也是付费提示最有可能触达的人群。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "橘色是剛好卡在免費上限（3 個）的人，也就是升級優惠能觸及的族群。"
+            "value" : "橘色是剛好卡在免費上限（10 個）的人，也就是升級優惠能觸及的族群。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Оранжевым выделены те, кто упёрся в бесплатный лимит (3) — именно до них может дойти предложение подписки."
+            "value" : "Оранжевым выделены те, кто упёрся в бесплатный лимит (10) — именно до них может дойти предложение подписки."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El naranja son quienes están justo en el límite gratuito de 3: el grupo al que puede llegar una oferta de suscripción."
+            "value" : "El naranja son quienes están justo en el límite gratuito de 10: el grupo al que puede llegar una oferta de suscripción."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orange sind Leute genau am kostenlosen Limit von 3 – die Gruppe, die ein Upgrade-Angebot erreichen kann."
+            "value" : "Orange sind Leute genau am kostenlosen Limit von 10 – die Gruppe, die ein Upgrade-Angebot erreichen kann."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’orange désigne ceux qui sont pile à la limite gratuite de 3 : le groupe que peut toucher une offre."
+            "value" : "L’orange désigne ceux qui sont pile à la limite gratuite de 10 : le groupe que peut toucher une offre."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’arancione indica chi è esattamente al limite gratuito di 3: il gruppo che un’offerta di upgrade può raggiungere."
+            "value" : "L’arancione indica chi è esattamente al limite gratuito di 10: il gruppo che un’offerta di upgrade può raggiungere."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Laranja são as pessoas exatamente no limite gratuito de 3, o grupo que uma oferta de upgrade pode alcançar."
+            "value" : "Laranja são as pessoas exatamente no limite gratuito de 10, o grupo que uma oferta de upgrade pode alcançar."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "สีส้มคือคนที่อยู่ที่ขีดจำกัดฟรี 3 มิกซ์พอดี ซึ่งเป็นกลุ่มที่ข้อเสนออัปเกรดเข้าถึงได้"
+            "value" : "สีส้มคือคนที่อยู่ที่ขีดจำกัดฟรี 10 มิกซ์พอดี ซึ่งเป็นกลุ่มที่ข้อเสนออัปเกรดเข้าถึงได้"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Màu cam là những người vừa chạm giới hạn miễn phí (3 bản). Đó là nhóm mà lời mời nâng cấp có thể tới được."
+            "value" : "Màu cam là những người vừa chạm giới hạn miễn phí (10 bản). Đó là nhóm mà lời mời nâng cấp có thể tới được."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oranžová jsou lidé přesně na bezplatném limitu 3 – skupina, kterou může oslovit nabídka upgradu."
+            "value" : "Oranžová jsou lidé přesně na bezplatném limitu 10 – skupina, kterou může oslovit nabídka upgradu."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orange er folk, der netop er på den gratis grænse på 3 – gruppen, et opgraderingstilbud kan nå."
+            "value" : "Orange er folk, der netop er på den gratis grænse på 10 – gruppen, et opgraderingstilbud kan nå."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Με πορτοκαλί εμφανίζονται όσοι βρίσκονται ακριβώς στο όριο των 3 του δωρεάν πακέτου, η ομάδα που μπορεί να φτάσει μια προσφορά αναβάθμισης."
+            "value" : "Με πορτοκαλί εμφανίζονται όσοι βρίσκονται ακριβώς στο όριο των 10 του δωρεάν πακέτου, η ομάδα που μπορεί να φτάσει μια προσφορά αναβάθμισης."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oranssi tarkoittaa täsmälleen ilmaisessa 3 yhdistelmän rajassa olevia – ryhmää, jonka päivitystarjous voi tavoittaa."
+            "value" : "Oranssi tarkoittaa täsmälleen ilmaisessa 10 yhdistelmän rajassa olevia – ryhmää, jonka päivitystarjous voi tavoittaa."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oranye adalah orang yang tepat di batas gratis 3 — kelompok yang bisa dijangkau tawaran upgrade."
+            "value" : "Oranye adalah orang yang tepat di batas gratis 10 — kelompok yang bisa dijangkau tawaran upgrade."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oransje er folk som ligger nøyaktig på gratisgrensen på 3 – gruppen et oppgraderingstilbud kan nå."
+            "value" : "Oransje er folk som ligger nøyaktig på gratisgrensen på 10 – gruppen et oppgraderingstilbud kan nå."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oranje zijn mensen die precies op de gratis limiet van 3 zitten: de groep die een upgradeaanbod kan bereiken."
+            "value" : "Oranje zijn mensen die precies op de gratis limiet van 10 zitten: de groep die een upgradeaanbod kan bereiken."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pomarańczowy to osoby dokładnie na limicie darmowym (3) — grupa, do której może trafić oferta zakupu."
+            "value" : "Pomarańczowy to osoby dokładnie na limicie darmowym (10) — grupa, do której może trafić oferta zakupu."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orange är de som ligger exakt på gratisgränsen på 3 – gruppen som ett uppgraderingserbjudande kan nå."
+            "value" : "Orange är de som ligger exakt på gratisgränsen på 10 – gruppen som ett uppgraderingserbjudande kan nå."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Turuncu, ücretsiz sınır olan 3'te kalanlardır; yükseltme teklifinin ulaşabileceği kitle."
+            "value" : "Turuncu, ücretsiz sınır olan 10'da kalanlardır; yükseltme teklifinin ulaşabileceği kitle."
           }
         }
       }
@@ -78778,145 +78778,145 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Up to 3 custom sounds"
+            "value" : "Up to 10 custom sounds"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "カスタムサウンド3つまで"
+            "value" : "カスタムサウンド10個まで"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "커스텀 사운드 최대 3개"
+            "value" : "커스텀 사운드 최대 10개"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Up to 3 custom sounds"
+            "value" : "Up to 10 custom sounds"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "最多 3 个自制声音"
+            "value" : "最多 10 个自制声音"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "最多 3 個自訂聲音"
+            "value" : "最多 10 個自訂聲音"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "До 3 собственных звуков"
+            "value" : "До 10 собственных звуков"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hasta 3 sonidos propios"
+            "value" : "Hasta 10 sonidos propios"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bis zu 3 eigene Sounds"
+            "value" : "Bis zu 10 eigene Sounds"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jusqu’à 3 sons personnalisés"
+            "value" : "Jusqu’à 10 sons personnalisés"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fino a 3 suoni personalizzati"
+            "value" : "Fino a 10 suoni personalizzati"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Até 3 sons próprios"
+            "value" : "Até 10 sons próprios"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เสียงที่สร้างเองได้สูงสุด 3 เสียง"
+            "value" : "เสียงที่สร้างเองได้สูงสุด 10 เสียง"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tối đa 3 âm thanh tự tạo"
+            "value" : "Tối đa 10 âm thanh tự tạo"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Až 3 vlastní zvuky"
+            "value" : "Až 10 vlastních zvuků"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Op til 3 egne lyde"
+            "value" : "Op til 10 egne lyde"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Έως 3 προσωπικοί ήχοι"
+            "value" : "Έως 10 προσωπικοί ήχοι"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enintään 3 omaa ääntä"
+            "value" : "Enintään 10 omaa ääntä"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hingga 3 suara buatan sendiri"
+            "value" : "Hingga 10 suara buatan sendiri"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opptil 3 egne lyder"
+            "value" : "Opptil 10 egne lyder"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tot 3 eigen geluiden"
+            "value" : "Tot 10 eigen geluiden"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Do 3 własnych dźwięków"
+            "value" : "Do 10 własnych dźwięków"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Upp till 3 egna ljud"
+            "value" : "Upp till 10 egna ljud"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En fazla 3 özel ses"
+            "value" : "En fazla 10 özel ses"
           }
         }
       }
@@ -95555,6 +95555,155 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "通知已關閉，請在設定中開啟。"
+          }
+        }
+      }
+    },
+    "listen.recently_played" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recently Played"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近聴いたサウンド"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "최근 들은 소리"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recently Played"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近播放"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近播放"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Недавно прослушанные"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escuchados recientemente"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuletzt gehört"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Écoutés récemment"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ascoltati di recente"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tocados recentemente"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เล่นล่าสุด"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nghe gần đây"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nedávno přehrané"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Senest afspillet"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Πρόσφατα"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Äskettäin kuunnellut"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baru saja diputar"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nylig spilt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onlangs afgespeeld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ostatnio słuchane"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nyligen spelade"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Son çalınanlar"
           }
         }
       }

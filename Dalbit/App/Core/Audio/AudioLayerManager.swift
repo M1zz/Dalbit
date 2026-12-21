@@ -92,6 +92,12 @@ final class AudioLayerManager {
         if isSpatialAudioEnabled, let environment = environmentNode {
             engine.connect(player, to: pitchEffect, format: format)
             engine.connect(pitchEffect, to: environment, format: format)
+            // ⚠️ 엔진은 켜질 때 입력이 하나도 없는 환경 노드의 출력을 빼 버린다(배경음만 듣고 있을 때가 그렇다).
+            //    그대로 레이어를 틀면 "player started when in a disconnected state" 로 앱이 죽는다 —
+            //    배경음만 듣다가 효과음을 둘 이상 겹치는 순간이었다. 출력이 빠져 있으면 다시 잇는다.
+            if engine.outputConnectionPoints(for: environment, outputBus: 0).isEmpty {
+                engine.connect(environment, to: engine.mainMixerNode, format: nil)
+            }
             player.position = position
         } else {
             engine.connect(player, to: pitchEffect, format: format)

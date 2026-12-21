@@ -83,7 +83,7 @@
       "items": [
         "Tüm sesler",
         "Sesleri katmanlayıp kendi karışımını yapma",
-        "En fazla üç karışım kaydetme",
+        "En fazla on karışım kaydetme",
         "Yavaşça sönen uyku zamanlayıcısı",
         "Yumuşak sesli alarmlar",
         "Favoriler"
@@ -123,7 +123,7 @@
       },
       {
         "q": "Ücretsiz olarak neleri kullanabilirim?",
-        "a": "Tüm sesleri, katmanlamayı ve en fazla üç kendi karışımını. Uyku zamanlayıcısı ve alarmlar da ücretsiz. Premium, karışım sayısındaki sınırı kaldırır."
+        "a": "Tüm sesleri, katmanlamayı ve en fazla on kendi karışımını. Uyku zamanlayıcısı ve alarmlar da ücretsiz. Premium, karışım sayısındaki sınırı kaldırır."
       },
       {
         "q": "Aboneliğimi nasıl iptal ederim?",

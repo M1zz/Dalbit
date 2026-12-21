@@ -62,14 +62,17 @@ final class ComebackReminderDelegate: NSObject, UNUserNotificationCenterDelegate
 }
 
 /// 설정의 스위치 하나 + 시각. 처음 켤 때 권한을 묻고, 막혀 있으면 설정 앱으로 가는 한 줄을 보인다.
-struct ComebackReminderRows: View {
-    let title: LocalizedStringKey
+/// 스위치 줄의 모양은 부르는 쪽이 정한다(`row`) — 목록에서는 기본 Toggle, 설정 판에서는 판의 줄 모양.
+struct ComebackReminderRows<Row: View>: View {
+    /// 시각 · 안내 줄의 안쪽 여백. 설정 판 안에서는 판의 다른 줄과 같게 준다.
+    var inset = EdgeInsets()
+    @ViewBuilder let row: (Binding<Bool>) -> Row
     @AppStorage(ComebackReminder.onKey) private var on = false
     @AppStorage(ComebackReminder.timeKey) private var minutes = ComebackReminder.defaultMinutes
     @State private var denied = false
 
     var body: some View {
-        Toggle(title, isOn: $on)
+        row($on)
             .onChange(of: on) { _, isOn in
                 guard isOn else { return ComebackReminder.refresh() }
                 Task {
@@ -85,13 +88,15 @@ struct ComebackReminderRows: View {
                 denied = on && status == .denied
             }
         if on {
-            DatePicker("Time", selection: time, displayedComponents: .hourAndMinute)
+            DatePicker(L.Reminder.time.localized, selection: time, displayedComponents: .hourAndMinute)
+                .padding(inset)
         }
         if denied {
-            Button("Notifications are off. Turn them on in Settings.") {
+            Button(L.Reminder.denied.localized) {
                 if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
             }
             .font(.footnote)
+            .padding(inset)
         }
     }
 
@@ -103,6 +108,12 @@ struct ComebackReminderRows: View {
             minutes = (c.hour ?? 0) * 60 + (c.minute ?? 0)
             ComebackReminder.refresh()
         }
+    }
+}
+extension ComebackReminderRows where Row == Toggle<Text> {
+    /// 목록(List)에 그대로 넣는 기본 스위치 줄.
+    init(title: LocalizedStringKey) {
+        self.init { Toggle(title, isOn: $0) }
     }
 }
 #endif

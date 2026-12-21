@@ -30,12 +30,12 @@ enum WhatsNewContent {
 
     /// 이번 버전에 실제로 들어간, 쓰는 사람이 알아챌 만한 것만.
     static let items: [Item] = [
+        Item(id: "widget", symbol: "moon.fill",
+             titleKey: L.WhatsNew.widgetTitle, detailKey: L.WhatsNew.widgetDetail),
         Item(id: "bedtime", symbol: "bell.fill",
              titleKey: L.Reminder.toggle, detailKey: L.WhatsNew.bedtimeDetail),
-        Item(id: "siri", symbol: "mic.fill",
-             titleKey: L.WhatsNew.siriTitle, detailKey: L.WhatsNew.siriDetail),
-        Item(id: "mac", symbol: "macbook",
-             titleKey: L.WhatsNew.macTitle, detailKey: L.WhatsNew.macDetail)
+        Item(id: "share", symbol: "square.and.arrow.up",
+             titleKey: L.WhatsNew.shareTitle, detailKey: L.WhatsNew.shareDetail)
     ]
 }
 

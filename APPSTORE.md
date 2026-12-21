@@ -12,7 +12,7 @@
 
 ### 키워드
 
-장작소리,잠오는소리,파도소리,앰비언트,싱잉볼,수면유도,화이트노이즈,수면음악,수면타이머,낮잠,로파이,숲소리,물방울소리,우주소리,정글소리,잔잔한피아노,동굴소리,부엉이,뻐꾸기
+잠오는소리,파도소리,앰비언트,싱잉볼,수면유도,화이트노이즈,수면타이머,숲소리,물방울소리,우주소리,정글소리,잔잔한피아노,동굴소리,카페소음,타이핑소리,명상음악,요가음악,물속소리,딱따구리
 
 ### 프로모션 텍스트
 
@@ -79,7 +79,7 @@ Mix rain sounds, fall asleep
 
 ### 키워드
 
-tinnitus,rainfall,singing,bowl,campfire,timer,baby,brown,tibetan,thunderstorm,ocean,lullaby,insomnia
+singing,bowl,tibetan,ocean,waves,lullaby,insomnia,timer,baby,owl,cave,underwater,typing,asmr,lofi
 
 ### 프로모션 텍스트
 
@@ -146,7 +146,7 @@ Dalbit：睡眠用ホワイトノイズ
 
 ### 키워드
 
-シンギングボウル,鳥のさえずり,扇風機の音,胎内音,雷の音,焚き火の音,寝かしつけ,睡眠用BGM,ブラウンノイズ,ピンクノイズ,波の音,川の音,水の音,睡眠導入,子守唄,昼寝,不眠,ASMR,作業用
+シンギングボウル,鳥のさえずり,寝かしつけ,睡眠用BGM,波の音,水の音,睡眠導入,子守唄,昼寝,不眠,ASMR,作業用,洞窟の音,水中の音,タイピング音,カフェの音,瞑想,宇宙,フクロウ,タイマー
 
 ### 프로모션 텍스트
 
@@ -212,7 +212,7 @@ Mix rain sounds, fall asleep
 
 ### 키워드
 
-ambient,insomnia,lullaby,asmr,tibetan,thunderstorm,crickets,ocean,nap,relax,calm,meditation,focus
+ambient,insomnia,lullaby,asmr,tibetan,owl,cave,ocean,nap,relax,calm,meditation,focus,typing,lofi
 
 ### 프로모션 텍스트
 
@@ -279,7 +279,7 @@ Dalbit：助眠白噪音与自然声
 
 ### 키워드
 
-篝火声,棕色噪音,颂钵音疗,雷声,宝宝哄睡,安眠,粉噪音,失眠,下雨声,粉红噪音,鸟鸣,海浪,颂钵,哄娃,深度睡眠,催眠,雷雨,午睡,冥想音乐,ASMR,睡眠音乐,雨声助眠,白噪声,助眠音乐,放松
+颂钵音疗,宝宝哄睡,安眠,失眠,下雨声,鸟鸣,海浪,颂钵,哄娃,深度睡眠,催眠,午睡,冥想音乐,ASMR,睡眠音乐,雨声助眠,白噪声,助眠音乐,放松,水滴声,洞穴,水下,打字声,咖啡馆,太空,钢琴
 
 ### 프로모션 텍스트
 
@@ -345,7 +345,7 @@ Dalbit：睡眠白噪音與自然聲
 
 ### 키워드
 
-助眠,失眠,午睡,放鬆,冥想,頌缽,環境音,自然音,療癒,ASMR,專注,讀書,鬧鐘,計時器,安眠,哄睡,催眠,營火,雷雨,海浪,鋼琴,宇宙,星空,背景音樂,瑜伽,森林,貓頭鷹,舒眠,蟲鳴,深眠
+助眠,失眠,午睡,放鬆,冥想,頌缽,環境音,自然音,療癒,ASMR,專注,讀書,鬧鐘,計時器,安眠,哄睡,催眠,水滴,洞穴,海浪,鋼琴,宇宙,星空,背景音樂,瑜伽,森林,貓頭鷹,舒眠,打字,深眠
 
 ### 프로모션 텍스트
 
@@ -411,7 +411,7 @@ Dalbit: сон и белый шум
 
 ### 키워드
 
-засыпание,бессонница,релакс,медитация,асмр,колыбельная,эмбиент,прибой,гроза,костёр,чаша,дремота,уют
+засыпание,бессонница,релакс,медитация,асмр,колыбельная,эмбиент,прибой,чаша,дремота,уют,капли,пещера
 
 ### 프로모션 텍스트
 
@@ -477,7 +477,7 @@ Mezcla lluvia, aves y piano
 
 ### 키워드
 
-dormir,insomnio,relajación,naturaleza,olas,mar,tormenta,truenos,nana,siesta,meditación,asmr,cuenco
+dormir,insomnio,relajación,naturaleza,olas,mar,nana,siesta,meditación,asmr,cuenco,cueva,gotas,alarma
 
 ### 프로모션 텍스트
 
@@ -543,7 +543,7 @@ Weißes Rauschen & Naturklänge
 
 ### 키워드
 
-Einschlafen,Durchschlafen,Meditation,Klangschale,Baby,Gewitter,Wecker,Ambient,ASMR,Wellen,Regen,Ruhe
+Einschlafen,Durchschlafen,Meditation,Klangschale,Baby,Höhle,Wecker,Ambient,ASMR,Wellen,Regen,Ruhe
 
 ### 프로모션 텍스트
 
@@ -609,7 +609,7 @@ Mixez pluie, oiseaux et piano
 
 ### 키워드
 
-insomnie,relaxation,méditation,ambiance,ASMR,berceuse,sieste,vagues,orage,minuteur,bruit,blanc,zen
+insomnie,relaxation,méditation,ambiance,ASMR,berceuse,sieste,vagues,grotte,minuteur,bruit,blanc,zen
 
 ### 프로모션 텍스트
 
@@ -675,7 +675,7 @@ Sovrapponi pioggia e uccelli
 
 ### 키워드
 
-rumore,bianco,relax,meditazione,insonnia,nanna,ninnananna,onde,mare,temporale,grilli,ambient,asmr
+rumore,bianco,relax,meditazione,insonnia,nanna,ninnananna,onde,mare,grotta,gocce,ambient,asmr
 
 ### 프로모션 텍스트
 
@@ -807,7 +807,7 @@ Dalbit: เสียงไวต์นอยส์ช่วยนอน
 
 ### 키워드
 
-นอนไม่หลับ,หลับลึก,ธรรมชาติ,ผ่อนคลาย,สมาธิ,ASMR,แอมเบียนต์,เพลงกล่อมนอน,คลื่นทะเล,ฟ้าร้อง,ปลุก,งีบ
+นอนไม่หลับ,หลับลึก,ธรรมชาติ,ผ่อนคลาย,สมาธิ,ASMR,แอมเบียนต์,เพลงกล่อมนอน,คลื่นทะเล,ถ้ำ,ปลุก,งีบ
 
 ### 프로모션 텍스트
 
@@ -873,7 +873,7 @@ Xếp chồng mưa, chim và piano
 
 ### 키워드
 
-thư giãn,thiền,an giấc,ASMR,sóng biển,tiếng suối,sấm sét,lửa trại,chuông xoay,báo thức,ambient,lofi
+thư giãn,thiền,an giấc,ASMR,sóng biển,hang động,giọt nước,chuông xoay,báo thức,ambient,lofi,ngủ trưa
 
 ### 프로모션 텍스트
 
@@ -939,7 +939,7 @@ Vrstvěte déšť, ptáky a klavír
 
 ### 키워드
 
-bílý,hnědý,růžový,usínání,nespavost,relaxace,meditace,ukolébavka,vlny,moře,bouřka,cvrčci,ASMR,mísa
+bílý,usínání,nespavost,relaxace,meditace,ukolébavka,vlny,moře,jeskyně,kapky,sova,ASMR,mísa,budík
 
 ### 프로모션 텍스트
 
@@ -1005,7 +1005,7 @@ Lag regn, fugle og klaver
 
 ### 키워드
 
-naturlyde,afslapning,meditation,søvnløshed,lur,bølger,havet,tordenvejr,ambient,asmr,vuggevise,fokus
+naturlyde,afslapning,meditation,søvnløshed,lur,bølger,havet,hule,ambient,asmr,vuggevise,fokus
 
 ### 프로모션 텍스트
 
@@ -1137,7 +1137,7 @@ Kerrosta sade, linnut, piano
 
 ### 키워드
 
-unettomuus,nukahtaminen,rentoutus,meditaatio,ambient,laulukulho,ukkonen,aallot,päiväunet,herätys,yö
+unettomuus,nukahtaminen,rentoutus,meditaatio,ambient,laulukulho,luola,aallot,päiväunet,herätys,yö
 
 ### 프로모션 텍스트
 
@@ -1203,7 +1203,7 @@ Tumpuk hujan, burung & piano
 
 ### 키워드
 
-white,noise,brown,pink,asmr,meditasi,insomnia,nyenyak,ombak,petir,mangkuk,tibet,fokus,belajar,bayi
+white,noise,asmr,meditasi,insomnia,nyenyak,ombak,gua,tetes,mangkuk,tibet,fokus,belajar,bayi,alarm
 
 ### 프로모션 텍스트
 
@@ -1269,7 +1269,7 @@ Regn, fugler og piano i lag
 
 ### 키워드
 
-sovne,innsovning,søvnløs,natur,bølger,klangskål,ambient,meditasjon,asmr,vuggesang,lur,torden,bål,hav
+sovne,innsovning,søvnløs,natur,bølger,klangskål,ambient,meditasjon,asmr,vuggesang,lur,hule,ugle,hav
 
 ### 프로모션 텍스트
 
@@ -1335,7 +1335,7 @@ Mix regen, vogels en piano
 
 ### 키워드
 
-inslapen,doorslapen,slapeloos,slaapmuziek,wekker,meditatie,klankschaal,golven,onweer,kampvuur,asmr
+inslapen,doorslapen,slapeloos,slaapmuziek,wekker,meditatie,klankschaal,golven,grot,druppels,uil,asmr
 
 ### 프로모션 텍스트
 
@@ -1401,7 +1401,7 @@ Deszcz i ptaki w warstwach
 
 ### 키워드
 
-bezsenność,kołysanka,relaks,medytacja,drzemka,ASMR,fale,ocean,burza,świerszcze,misa,ambient,budzik
+bezsenność,kołysanka,relaks,medytacja,drzemka,ASMR,fale,ocean,jaskinia,krople,misa,ambient,budzik
 
 ### 프로모션 텍스트
 
@@ -1467,7 +1467,7 @@ Mixa regn, fåglar och piano
 
 ### 키워드
 
-naturljud,regnljud,avslappning,insomning,sova,vaggvisa,tupplur,åska,vågor,klangskål,meditation,ASMR
+naturljud,regnljud,avslappning,insomning,vaggvisa,tupplur,grotta,vågor,klangskål,meditation,ASMR
 
 ### 프로모션 텍스트
 
@@ -1533,7 +1533,7 @@ Yağmur, kuş, piyano katmanla
 
 ### 키워드
 
-ninni,uykusuzluk,dalga,ambient,meditasyon,odaklanma,ders,şömine,kamp,ateş,şimşek,şelale,orman,bebek
+ninni,uykusuzluk,dalga,ambient,meditasyon,odaklanma,ders,mağara,damla,baykuş,alarm,orman,bebek
 
 ### 프로모션 텍스트
 

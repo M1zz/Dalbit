@@ -341,7 +341,16 @@ struct SettingsView: View {
 
                 // 개발자 응원하기(팁) · 선물하기: 상품이 와야 서고, 설 때만 앞에 구분선을 단다.
                 if let tipJar = subscriptionManager.tipJar {
-                    TipJarPanelRow(tipJar: tipJar)
+                    TipJarPanelRow(tipJar: tipJar) { jar in
+                        settingRow(icon: "heart.fill",
+                                   iconColor: DS.Colors.warm,
+                                   title: LeeoTipText.entry,
+                                   subtitle: jar.level == nil ? LeeoTipText.entrySubtitle : nil) {
+                            // 낸 사람에게는 설명 대신 후원자 배지.
+                            if jar.level != nil { LeeoSupporterBadge(tipJar: jar) }
+                            chevron()
+                        }
+                    }
                 }
                 if let first = subscriptionManager.gifts.first, let last = subscriptionManager.gifts.last {
                     GiftLink(first: first, last: last, gifts: subscriptionManager.gifts, inPanel: true)
@@ -433,28 +442,41 @@ struct SettingsView: View {
         VStack(alignment: .leading, spacing: DS.Spacing.sm) {
             sectionTitle(L.Settings.sectionDisplay.localized)
 
-            // 잠시 안 쓰면 화면이 서서히 어두워짐 — 자는 동안 눈부시지 않게
-            settingRow(icon: idleDimmingEnabled ? "moon.zzz.fill" : "sun.max",
-                       iconColor: idleDimmingEnabled ? DS.Colors.accent : DS.Colors.textSecondary,
-                       title: L.Settings.idleDim.localized,
-                       subtitle: L.Settings.idleDimHint.localized) {
-                Toggle("", isOn: $idleDimmingEnabled)
-                    .labelsHidden()
-                    .tint(DS.Colors.accent)
-            }
-            .accessibilityElement(children: .combine)
-            .accessibilityLabel(L.Settings.idleDim.localized)
-            .accessibilityValue(idleDimmingEnabled ? L.Common.on.localized : L.Common.off.localized)
-            .dsGlassPanel(radius: DS.Radius.md)
+            VStack(spacing: 0) {
+                // 잠시 안 쓰면 화면이 서서히 어두워짐 — 자는 동안 눈부시지 않게
+                settingRow(icon: idleDimmingEnabled ? "moon.zzz.fill" : "sun.max",
+                           iconColor: idleDimmingEnabled ? DS.Colors.accent : DS.Colors.textSecondary,
+                           title: L.Settings.idleDim.localized,
+                           subtitle: L.Settings.idleDimHint.localized) {
+                    Toggle("", isOn: $idleDimmingEnabled)
+                        .labelsHidden()
+                        .tint(DS.Colors.accent)
+                }
+                .accessibilityElement(children: .combine)
+                .accessibilityLabel(L.Settings.idleDim.localized)
+                .accessibilityValue(idleDimmingEnabled ? L.Common.on.localized : L.Common.off.localized)
 
-            // 정한 잠잘 시간에 마지막 소리를 권하는 알림 — 무료 (→ ComebackReminder.swift)
-            VStack(alignment: .leading, spacing: DS.Spacing.sm) {
-                ComebackReminderRows(title: LocalizedStringKey(L.Reminder.toggle))
+                divider()
+
+                // 정한 잠잘 시간에 마지막 소리를 권하는 알림 — 무료 (→ ComebackReminder.swift)
+                ComebackReminderRows(inset: EdgeInsets(top: DS.Spacing.sm, leading: DS.Spacing.lg,
+                                                       bottom: DS.Spacing.sm, trailing: DS.Spacing.lg)) { isOn in
+                    settingRow(icon: isOn.wrappedValue ? "bell.fill" : "bell",
+                               iconColor: isOn.wrappedValue ? DS.Colors.accent : DS.Colors.textSecondary,
+                               title: L.Reminder.toggle.localized,
+                               subtitle: L.Reminder.hint.localized) {
+                        Toggle("", isOn: isOn)
+                            .labelsHidden()
+                            .tint(DS.Colors.accent)
+                    }
+                    .accessibilityElement(children: .combine)
+                    .accessibilityLabel(L.Reminder.toggle.localized)
+                    .accessibilityValue(isOn.wrappedValue ? L.Common.on.localized : L.Common.off.localized)
+                }
+                .font(DS.Font.subhead())
+                .foregroundColor(DS.Colors.textPrimary)
+                .tint(DS.Colors.accent)
             }
-            .font(DS.Font.subhead().weight(.semibold))
-            .foregroundColor(DS.Colors.textPrimary)
-            .tint(DS.Colors.accent)
-            .padding(DS.Spacing.md)
             .dsGlassPanel(radius: DS.Radius.md)
         }
     }
@@ -572,20 +594,42 @@ struct SettingsView: View {
             }
             .dsGlassPanel(radius: DS.Radius.md)
 
-            // 같은 사람이 만든 다른 앱 — 잠들기 전후에 함께 쓰기 좋은 앱을 이야기로 소개한다.
-            LeeoFamilySettingsRow<DalbitSpec>()
-                // 눌러 들어간 '함께 쓰는 앱' 화면도 이 앱의 밤하늘 색을 입는다.
-                .leeoStyle(.dalbit)
-                .foregroundColor(DS.Colors.textPrimary)
-                .padding(.horizontal, DS.Spacing.lg)
-                .padding(.vertical, DS.Spacing.sm)
-                .dsGlassPanel(radius: DS.Radius.md)
-            LeeoShareAppLink<DalbitSpec>()
-                .foregroundColor(DS.Colors.textPrimary)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.horizontal, DS.Spacing.lg)
-                .padding(.vertical, DS.Spacing.sm)
-                .dsGlassPanel(radius: DS.Radius.md)
+            // 같은 사람이 만든 다른 앱 · 친구에게 소개 — 판 안의 다른 줄과 같은 모양으로 둔다.
+            VStack(spacing: 0) {
+                let others = LeeoFamilyCatalog.others(for: DalbitSpec.self)
+                if !others.isEmpty {
+                    NavigationLink {
+                        // 눌러 들어간 '함께 쓰는 앱' 화면도 이 앱의 밤하늘 색을 입는다.
+                        LeeoFamilyView<DalbitSpec>().leeoStyle(.dalbit)
+                    } label: {
+                        settingRow(icon: "square.grid.2x2",
+                                   iconColor: DS.Colors.accent,
+                                   title: LeeoFamilyText.entry,
+                                   subtitle: others.map(\.name).joined(separator: " · ")) {
+                            chevron()
+                        }
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel(LeeoFamilyText.entry)
+
+                    divider()
+                }
+                if let url = LeeoShareText.appStoreURL(appStoreID: DalbitSpec.appStoreID) {
+                    ShareLink(item: url,
+                              subject: Text(DalbitSpec.displayName),
+                              message: Text(LeeoShareText.message(appName: DalbitSpec.displayName))) {
+                        settingRow(icon: "square.and.arrow.up",
+                                   iconColor: DS.Colors.accent,
+                                   title: LeeoShareText.entry,
+                                   subtitle: nil) {
+                            chevron()
+                        }
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel(LeeoShareText.entry)
+                }
+            }
+            .dsGlassPanel(radius: DS.Radius.md)
         }
     }
 
@@ -876,17 +920,22 @@ private struct RowDivider: View {
 }
 
 /// 요금제 판 안의 '개발자 응원하기' 줄. 상품이 와야 서므로 `LeeoTipJar` 를 따로 관찰한다. 설 때만 앞에 구분선을 단다.
-private struct TipJarPanelRow: View {
+/// 줄 모양(`row`)은 설정 판의 다른 줄과 같게 부르는 쪽이 그린다.
+private struct TipJarPanelRow<Row: View>: View {
     @ObservedObject var tipJar: LeeoTipJar
+    @ViewBuilder let row: (LeeoTipJar) -> Row
 
     var body: some View {
         if tipJar.isAvailable {
             RowDivider()
-            LeeoTipJarLink<DalbitSpec>(tipJar: tipJar)
-                .leeoStyle(.dalbit)
-                .foregroundColor(DS.Colors.textPrimary)
-                .padding(.horizontal, DS.Spacing.lg)
-                .padding(.vertical, DS.Spacing.sm)
+            NavigationLink {
+                LeeoTipJarView<DalbitSpec>(tipJar: tipJar).leeoStyle(.dalbit)
+            } label: {
+                row(tipJar)
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel(LeeoTipText.entry)
+            .task { await tipJar.syncSupporter(containerIdentifier: DalbitSpec.feedback.containerIdentifier) }
         }
     }
 }

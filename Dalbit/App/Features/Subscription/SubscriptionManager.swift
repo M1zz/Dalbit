@@ -44,10 +44,11 @@ class SubscriptionManager: ObservableObject {
     init() {
         store = LeeoStore(
             config: DalbitSpec.paywall!,
-            // 개발(DEBUG) 빌드에서는 결제 없이 프리미엄 사용 — App Store/TestFlight 빌드는 정상 과금.
+            // 개발(DEBUG) 빌드에서 실행 인자 `-devPremium` 을 줄 때만 결제 없이 프리미엄.
+            // 시험은 표시 없이 켜서 실제 무료 상태(3개 한도)를 본다. App Store/TestFlight 빌드는 정상 과금.
             unlockOverride: {
                 #if DEBUG
-                return true
+                return ProcessInfo.processInfo.arguments.contains("-devPremium") ? true : nil
                 #else
                 return nil
                 #endif

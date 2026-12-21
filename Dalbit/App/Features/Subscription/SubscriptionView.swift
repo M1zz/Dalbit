@@ -158,8 +158,7 @@ struct SubscriptionView: View {
             icon: "crown.fill",
             color: DS.Colors.accent,
             features: [
-                (L.Subscription.unlimitedSounds.localized, true),
-                (L.Subscription.allCategories.localized, true)
+                (L.Subscription.unlimitedSounds.localized, true)
             ],
             highlighted: true
         )

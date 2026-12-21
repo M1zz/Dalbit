@@ -619,7 +619,8 @@ struct ListenListView: View {
                             orbPressed = false
                         }
                         flashSatellite()   // 달을 돌리면 위성이 나와서 궤도를 돈다
-                        nextSound()
+                        // 왼쪽으로 밀면 다음, 오른쪽으로 밀면 앞 소리 — 되밀면 듣던 소리로 돌아온다.
+                        if dir < 0 { nextSound() } else { prevSound() }
                     } else {
                         withAnimation(.spring(response: 0.4, dampingFraction: 0.7)) {
                             orbDragAngle = 0
@@ -902,16 +903,21 @@ struct ListenListView: View {
         return Self.orbPalette[idx % Self.orbPalette.count]
     }
 
-    /// 다음 배경음으로 전환 (마지막이면 처음으로 순환). 재생 중이 아니면 자동 재생.
-    private func nextSound() {
+    /// 다음 배경음으로 전환 (마지막이면 처음으로 순환). 재생 중이 아니면 선택만 바꾼다.
+    private func nextSound() { stepSound(1) }
+
+    /// 이전 배경음으로 전환 (처음이면 마지막으로 순환).
+    private func prevSound() { stepSound(-1) }
+
+    private func stepSound(_ step: Int) {
         let pool = playPool
         guard !pool.isEmpty else { return }
         Haptics.selection()
-        let idx = pool.firstIndex(where: { $0.id == viewModel.selectedSound?.id }) ?? -1
-        let next = pool[(idx + 1) % pool.count]
+        let idx = pool.firstIndex(where: { $0.id == viewModel.selectedSound?.id }) ?? (step > 0 ? -1 : 0)
+        let target = pool[((idx + step) % pool.count + pool.count) % pool.count]
         // 색/제목은 즉시 갱신(가벼움) — 시각 피드백은 바로
-        viewModel.selectedSound = next
-        flashLabel(next.title)
+        viewModel.selectedSound = target
+        flashLabel(target.title)
         // 오디오 전환은 디바운스: 연속 스와이프 중엔 디코딩하지 않고,
         // 멈춘 뒤(롤 애니메이션이 끝난 시점) 최종 선택된 소리만 한 번 로딩 → 롤이 끊기지 않음
         scheduleAudioSwitch()
@@ -928,20 +934,6 @@ struct ListenListView: View {
         audioSwitchWork = work
         // 롤(0.6s)이 끝난 뒤 실행 → 디코딩 블록이 정지 상태의 구체에서 일어나 눈에 띄지 않음
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.62, execute: work)
-    }
-
-    /// 이전 배경음으로 전환 (처음이면 마지막으로 순환). 잠금화면 ⏮ 버튼용.
-    private func prevSound() {
-        let pool = playPool
-        guard !pool.isEmpty else { return }
-        let idx = pool.firstIndex(where: { $0.id == viewModel.selectedSound?.id }) ?? 0
-        let prev = pool[(idx - 1 + pool.count) % pool.count]
-        let wasPlaying = viewModel.isPlaying
-        viewModel.selectedSound = prev
-        if wasPlaying {
-            viewModel.play(with: prev)
-        }
-        flashLabel(prev.title)
     }
 
     // MARK: - Now Playing (잠금화면 / 제어센터)

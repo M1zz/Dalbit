@@ -473,7 +473,6 @@ enum L {
         static let freeSoundsLimit = "subscription.free_sounds_limit"
         static let freeCategoriesLimit = "subscription.free_categories_limit"
         static let unlimitedSounds = "subscription.unlimited_sounds"
-        static let allCategories = "subscription.all_categories"
         static let priceFormat = "subscription.price_format"
         static let error = "subscription.error"
         static let freeTrialWeek = "subscription.free_trial_week"
@@ -794,6 +793,9 @@ enum L {
         static let title = "reminder.title"
         static let bodySound = "reminder.body_sound"
         static let bodyGeneric = "reminder.body_generic"
+        static let hint = "reminder.hint"
+        static let time = "reminder.time"
+        static let denied = "reminder.denied"
     }
 
     enum Roadmap {
@@ -870,10 +872,10 @@ enum L {
         static let done = "whats_new.done"
         static let entry = "whats_new.entry"
         static let bedtimeDetail = "whats_new.bedtime.detail"
-        static let siriTitle = "whats_new.siri.title"
-        static let siriDetail = "whats_new.siri.detail"
-        static let macTitle = "whats_new.mac.title"
-        static let macDetail = "whats_new.mac.detail"
+        static let widgetTitle = "whats_new.widget.title"
+        static let widgetDetail = "whats_new.widget.detail"
+        static let shareTitle = "whats_new.share.title"
+        static let shareDetail = "whats_new.share.detail"
     }
 
     // MARK: - Support (설정 ▸ 지원 — 메일·리뷰)

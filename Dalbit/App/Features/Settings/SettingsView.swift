@@ -159,6 +159,11 @@ struct SettingsView: View {
                             ? L.Subscription.premiumTier.localized
                             : L.Subscription.upgradeBadge.localized,
                         identifier: "settings.plan") { showSubscription = true }
+                // 내 회원 카드 — 요금제 · 응원 등급이 있을 때만 선다(LeeoKit).
+                LeeoMemberCardRow<DalbitSpec>()
+                    .leeoStyle(.dalbit)
+                    .foregroundColor(DS.Colors.textPrimary)
+                    .listRowBackground(Color.clear)
                 if let tipJar = subscriptionManager.tipJar {
                     TipJarListRow(tipJar: tipJar)
                 }
@@ -338,6 +343,16 @@ struct SettingsView: View {
                 }
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("settings.plan")
+
+                // 내 회원 카드 — 요금제 · 응원 등급이 있을 때만 선다.
+                MemberCardPanelRow { grade in
+                    settingRow(icon: "creditcard.fill",
+                               iconColor: grade.tint,
+                               title: LeeoMemberCardText.entry,
+                               subtitle: grade.title) {
+                        chevron()
+                    }
+                }
 
                 // 개발자 응원하기(팁) · 선물하기: 상품이 와야 서고, 설 때만 앞에 구분선을 단다.
                 if let tipJar = subscriptionManager.tipJar {
@@ -936,6 +951,25 @@ private struct TipJarPanelRow<Row: View>: View {
             .buttonStyle(.plain)
             .accessibilityLabel(LeeoTipText.entry)
             .task { await tipJar.syncSupporter(containerIdentifier: DalbitSpec.feedback.containerIdentifier) }
+        }
+    }
+}
+
+/// 요금제 판 안의 '내 회원 카드' 줄. 등급은 LeeoKit 이 기억한다(`LeeoMembership`). 설 때만 앞에 구분선을 단다.
+private struct MemberCardPanelRow<Row: View>: View {
+    @ObservedObject private var membership = LeeoMembership.shared
+    @ViewBuilder let row: (LeeoCardGrade) -> Row
+
+    var body: some View {
+        if let grade = membership.grade {
+            RowDivider()
+            NavigationLink {
+                LeeoMemberCardView<DalbitSpec>().leeoStyle(.dalbit)
+            } label: {
+                row(grade)
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel(LeeoMemberCardText.entry)
         }
     }
 }

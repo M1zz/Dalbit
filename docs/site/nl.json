@@ -77,7 +77,7 @@
     "note": "Je kunt ook pauzeren en verdergaan via de afspeelknoppen op het toegangsscherm."
   },
   "pricing": {
-    "title": "Luisteren is gratis. Premium is om meer te maken.",
+    "title": "Luisteren is gratis. Pro is om meer te maken.",
     "free": {
       "name": "Gratis",
       "items": [
@@ -90,7 +90,7 @@
       ]
     },
     "pro": {
-      "name": "Dalbit Premium",
+      "name": "Dalbit Pro",
       "items": [
         "Maak en bewaar zoveel mixen als je wilt"
       ],
@@ -123,7 +123,7 @@
       },
       {
         "q": "Wat kan ik gratis gebruiken?",
-        "a": "Alle geluiden, lagen stapelen en tot tien eigen mixen. De slaaptimer en wekkers zijn ook gratis. Premium haalt de limiet op het aantal mixen weg."
+        "a": "Alle geluiden, lagen stapelen en tot tien eigen mixen. De slaaptimer en wekkers zijn ook gratis. Pro haalt de limiet op het aantal mixen weg."
       },
       {
         "q": "Hoe zeg ik mijn abonnement op?",

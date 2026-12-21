@@ -27433,7 +27433,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A vu l’offre Premium"
+            "value" : "A vu l’offre Pro"
           }
         },
         "it" : {
@@ -52851,145 +52851,145 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gift Premium"
+            "value" : "Gift Pro"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "プレミアムを贈る"
+            "value" : "Proを贈る"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "프리미엄 선물하기"
+            "value" : "Pro 선물하기"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gift Premium"
+            "value" : "Gift Pro"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "赠送 Premium"
+            "value" : "赠送 Pro"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "贈送 Premium"
+            "value" : "贈送 Pro"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подарить Premium"
+            "value" : "Подарить Pro"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Regalar Premium"
+            "value" : "Regalar Pro"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium verschenken"
+            "value" : "Pro verschenken"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Offrir Premium"
+            "value" : "Offrir Pro"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Regala Premium"
+            "value" : "Regala Pro"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Presentear com o Premium"
+            "value" : "Presentear com o Pro"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ส่งมอบ Premium เป็นของขวัญ"
+            "value" : "ส่งมอบ Pro เป็นของขวัญ"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tặng Premium"
+            "value" : "Tặng Pro"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Darovat Premium"
+            "value" : "Darovat Pro"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Giv Premium i gave"
+            "value" : "Giv Pro i gave"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Δώρο Premium"
+            "value" : "Δώρο Pro"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lahjoita Premium"
+            "value" : "Lahjoita Pro"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hadiahkan Premium"
+            "value" : "Hadiahkan Pro"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gi bort Premium"
+            "value" : "Gi bort Pro"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium cadeau geven"
+            "value" : "Pro cadeau geven"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Podaruj Premium"
+            "value" : "Podaruj Pro"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ge bort Premium"
+            "value" : "Ge bort Pro"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium hediye et"
+            "value" : "Pro hediye et"
           }
         }
       }
@@ -53000,145 +53000,145 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Give Dalbit Premium to a friend or family member who could use better sleep."
+            "value" : "Give Dalbit Pro to a friend or family member who could use better sleep."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "なかなか眠れない家族や友だちに、Dalbitプレミアムをプレゼントできます。"
+            "value" : "なかなか眠れない家族や友だちに、Dalbit Proをプレゼントできます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "잠 못 드는 가족이나 친구에게 달빛 프리미엄을 선물해요."
+            "value" : "잠 못 드는 가족이나 친구에게 달빛 Pro를 선물해요."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Give Dalbit Premium to a friend or family member who could use better sleep."
+            "value" : "Give Dalbit Pro to a friend or family member who could use better sleep."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "把 Dalbit Premium 送给睡不好的家人或朋友。"
+            "value" : "把 Dalbit Pro 送给睡不好的家人或朋友。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "把 Dalbit Premium 送給睡不好的家人或朋友。"
+            "value" : "把 Dalbit Pro 送給睡不好的家人或朋友。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подарите Dalbit Premium близким или друзьям, которым трудно уснуть."
+            "value" : "Подарите Dalbit Pro близким или друзьям, которым трудно уснуть."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Regala Dalbit Premium a un amigo o familiar que necesite dormir mejor."
+            "value" : "Regala Dalbit Pro a un amigo o familiar que necesite dormir mejor."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verschenke Dalbit Premium an Freunde oder Familie, die besser schlafen könnten."
+            "value" : "Verschenke Dalbit Pro an Freunde oder Familie, die besser schlafen könnten."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Offrez Dalbit Premium à un proche qui dort mal."
+            "value" : "Offrez Dalbit Pro à un proche qui dort mal."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Regala Dalbit Premium a un familiare o a un amico che dorme male."
+            "value" : "Regala Dalbit Pro a un familiare o a un amico che dorme male."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dê o Dalbit Premium a um amigo ou familiar que precise dormir melhor."
+            "value" : "Dê o Dalbit Pro a um amigo ou familiar que precise dormir melhor."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "มอบ Dalbit Premium ให้เพื่อนหรือคนในครอบครัวที่นอนไม่หลับ"
+            "value" : "มอบ Dalbit Pro ให้เพื่อนหรือคนในครอบครัวที่นอนไม่หลับ"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tặng Dalbit Premium cho người thân hay bạn bè đang khó ngủ."
+            "value" : "Tặng Dalbit Pro cho người thân hay bạn bè đang khó ngủ."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Darujte Dalbit Premium příbuznému nebo příteli, který špatně spí."
+            "value" : "Darujte Dalbit Pro příbuznému nebo příteli, který špatně spí."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Giv Dalbit Premium til en ven eller et familiemedlem, der kunne trænge til bedre søvn."
+            "value" : "Giv Dalbit Pro til en ven eller et familiemedlem, der kunne trænge til bedre søvn."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χαρίστε το Dalbit Premium σε έναν φίλο ή συγγενή που θα ήθελε καλύτερο ύπνο."
+            "value" : "Χαρίστε το Dalbit Pro σε έναν φίλο ή συγγενή που θα ήθελε καλύτερο ύπνο."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lahjoita Dalbit Premium ystävälle tai perheenjäsenelle, joka tarvitsisi parempia unia."
+            "value" : "Lahjoita Dalbit Pro ystävälle tai perheenjäsenelle, joka tarvitsisi parempia unia."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Berikan Dalbit Premium kepada teman atau keluarga yang perlu tidur lebih nyenyak."
+            "value" : "Berikan Dalbit Pro kepada teman atau keluarga yang perlu tidur lebih nyenyak."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gi Dalbit Premium til en venn eller et familiemedlem som trenger bedre søvn."
+            "value" : "Gi Dalbit Pro til en venn eller et familiemedlem som trenger bedre søvn."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geef Dalbit Premium aan een vriend of familielid die wat beter slaap kan gebruiken."
+            "value" : "Geef Dalbit Pro aan een vriend of familielid die wat beter slaap kan gebruiken."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Podaruj Dalbit Premium bliskiej osobie, której przydałby się lepszy sen."
+            "value" : "Podaruj Dalbit Pro bliskiej osobie, której przydałby się lepszy sen."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ge Dalbit Premium till en vän eller anhörig som behöver sova bättre."
+            "value" : "Ge Dalbit Pro till en vän eller anhörig som behöver sova bättre."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uykusuzluk çeken bir arkadaşınıza ya da yakınınıza Dalbit Premium hediye edin."
+            "value" : "Uykusuzluk çeken bir arkadaşınıza ya da yakınınıza Dalbit Pro hediye edin."
           }
         }
       }
@@ -78331,145 +78331,145 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Every sound is free to listen to\nPremium lets you save unlimited sounds of your own"
+            "value" : "Every sound is free to listen to\nPro lets you save unlimited sounds of your own"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "すべての音は無料で聴けます\nプレミアムなら自分の音を無制限に保存できます"
+            "value" : "すべての音は無料で聴けます\nProなら自分の音を無制限に保存できます"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "모든 소리는 무료로 들을 수 있어요\n프리미엄이면 내 소리를 개수 제한 없이 저장해요"
+            "value" : "모든 소리는 무료로 들을 수 있어요\nPro면 내 소리를 개수 제한 없이 저장해요"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Every sound is free to listen to\nPremium lets you save unlimited sounds of your own"
+            "value" : "Every sound is free to listen to\nPro lets you save unlimited sounds of your own"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "所有声音都可免费收听\n高级版可无限保存你自己调的声音"
+            "value" : "所有声音都可免费收听\nPro 可无限保存你自己调的声音"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "所有聲音都能免費聆聽\n進階版可無限儲存你自己調的聲音"
+            "value" : "所有聲音都能免費聆聽\nPro 可無限儲存你自己調的聲音"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Все звуки можно слушать бесплатно\nС Premium сохраняйте свои звуки без ограничений"
+            "value" : "Все звуки можно слушать бесплатно\nС Pro сохраняйте свои звуки без ограничений"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todos los sonidos son gratis\nCon Premium guarda tus propios sonidos sin límite"
+            "value" : "Todos los sonidos son gratis\nCon Pro guarda tus propios sonidos sin límite"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle Klänge kannst du kostenlos hören\nMit Premium speicherst du eigene Klänge ohne Limit"
+            "value" : "Alle Klänge kannst du kostenlos hören\nMit Pro speicherst du eigene Klänge ohne Limit"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tous les sons sont gratuits\nAvec Premium, enregistrez vos propres sons sans limite"
+            "value" : "Tous les sons sont gratuits\nAvec Pro, enregistrez vos propres sons sans limite"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tutti i suoni sono gratuiti\nCon Premium salvi i tuoi suoni senza limiti"
+            "value" : "Tutti i suoni sono gratuiti\nCon Pro salvi i tuoi suoni senza limiti"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todos os sons são gratuitos\nCom o Premium, salve seus próprios sons sem limite"
+            "value" : "Todos os sons são gratuitos\nCom o Pro, salve seus próprios sons sem limite"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ฟังเสียงทั้งหมดได้ฟรี\nพรีเมียมบันทึกเสียงของคุณเองได้ไม่จำกัด"
+            "value" : "ฟังเสียงทั้งหมดได้ฟรี\nPro บันทึกเสียงของคุณเองได้ไม่จำกัด"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mọi âm thanh đều nghe miễn phí\nBản Premium cho lưu âm thanh của bạn không giới hạn"
+            "value" : "Mọi âm thanh đều nghe miễn phí\nBản Pro cho lưu âm thanh của bạn không giới hạn"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Všechny zvuky si poslechnete zdarma\nS Premium uložíte vlastní zvuky bez omezení"
+            "value" : "Všechny zvuky si poslechnete zdarma\nS Pro uložíte vlastní zvuky bez omezení"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle lyde er gratis at lytte til\nMed Premium gemmer du dine egne lyde uden grænse"
+            "value" : "Alle lyde er gratis at lytte til\nMed Pro gemmer du dine egne lyde uden grænse"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Όλοι οι ήχοι ακούγονται δωρεάν\nΜε το Premium αποθηκεύετε απεριόριστους δικούς σας ήχους"
+            "value" : "Όλοι οι ήχοι ακούγονται δωρεάν\nΜε το Pro αποθηκεύετε απεριόριστους δικούς σας ήχους"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kaikkia ääniä voi kuunnella ilmaiseksi\nPremiumilla tallennat omia ääniä rajattomasti"
+            "value" : "Kaikkia ääniä voi kuunnella ilmaiseksi\nPro-tilauksella tallennat omia ääniä rajattomasti"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Semua suara bisa didengar gratis\nDengan Premium, simpan suara buatanmu tanpa batas"
+            "value" : "Semua suara bisa didengar gratis\nDengan Pro, simpan suara buatanmu tanpa batas"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle lyder er gratis å lytte til\nMed Premium lagrer du egne lyder uten grense"
+            "value" : "Alle lyder er gratis å lytte til\nMed Pro lagrer du egne lyder uten grense"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle geluiden zijn gratis te beluisteren\nMet Premium bewaar je onbeperkt eigen geluiden"
+            "value" : "Alle geluiden zijn gratis te beluisteren\nMet Pro bewaar je onbeperkt eigen geluiden"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wszystkich dźwięków słuchasz za darmo\nZ Premium zapiszesz własne dźwięki bez limitu"
+            "value" : "Wszystkich dźwięków słuchasz za darmo\nZ Pro zapiszesz własne dźwięki bez limitu"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alla ljud är gratis att lyssna på\nMed Premium sparar du egna ljud utan gräns"
+            "value" : "Alla ljud är gratis att lyssna på\nMed Pro sparar du egna ljud utan gräns"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tüm sesler ücretsiz dinlenebilir\nPremium ile kendi seslerini sınırsız kaydet"
+            "value" : "Tüm sesler ücretsiz dinlenebilir\nPro ile kendi seslerini sınırsız kaydet"
           }
         }
       }
@@ -79673,145 +79673,145 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "プレミアム"
+            "value" : "Pro"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "프리미엄"
+            "value" : "Pro"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "พรีเมียม"
+            "value" : "Pro"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium"
+            "value" : "Pro"
           }
         }
       }
@@ -80716,145 +80716,145 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbitプレミアム"
+            "value" : "Dalbit Pro"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "달빛 프리미엄"
+            "value" : "달빛 Pro"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit พรีเมียม"
+            "value" : "Dalbit Pro"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit Premium"
+            "value" : "Dalbit Pro"
           }
         }
       }
@@ -81014,145 +81014,145 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Upgrade to Premium"
+            "value" : "Upgrade to Pro"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "プレミアムにアップグレード"
+            "value" : "Proにアップグレード"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "프리미엄으로 업그레이드"
+            "value" : "Pro로 업그레이드"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Upgrade to Premium"
+            "value" : "Upgrade to Pro"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "升级到 Premium"
+            "value" : "升级到 Pro"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "升級至 Premium"
+            "value" : "升級至 Pro"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Перейти на Premium"
+            "value" : "Перейти на Pro"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pasar a Premium"
+            "value" : "Pasar a Pro"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Auf Premium upgraden"
+            "value" : "Auf Pro upgraden"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Passer à Premium"
+            "value" : "Passer à Pro"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Passa a Premium"
+            "value" : "Passa a Pro"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Assine o Premium"
+            "value" : "Assine o Pro"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "อัปเกรดเป็นพรีเมียม"
+            "value" : "อัปเกรดเป็น Pro"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nâng cấp lên Premium"
+            "value" : "Nâng cấp lên Pro"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přejít na Premium"
+            "value" : "Přejít na Pro"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opgradér til Premium"
+            "value" : "Opgradér til Pro"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αναβάθμιση σε Premium"
+            "value" : "Αναβάθμιση σε Pro"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Päivitä Premiumiin"
+            "value" : "Päivitä Pro-tilaukseen"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Upgrade ke Premium"
+            "value" : "Upgrade ke Pro"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oppgrader til Premium"
+            "value" : "Oppgrader til Pro"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Upgrade naar Premium"
+            "value" : "Upgrade naar Pro"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przejdź na Premium"
+            "value" : "Przejdź na Pro"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uppgradera till Premium"
+            "value" : "Uppgradera till Pro"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium'a yükselt"
+            "value" : "Pro'ya yükselt"
           }
         }
       }
@@ -89134,145 +89134,145 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Code applied. Premium is now unlocked."
+            "value" : "Code applied. Pro is now unlocked."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "コードが適用され、プレミアムが使えるようになりました。"
+            "value" : "コードが適用され、Proが使えるようになりました。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "코드가 적용되어 프리미엄이 열렸어요."
+            "value" : "코드가 적용되어 Pro가 열렸어요."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Code applied. Premium is now unlocked."
+            "value" : "Code applied. Pro is now unlocked."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "兑换码已生效，Premium 已解锁。"
+            "value" : "兑换码已生效，Pro 已解锁。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "代碼已套用，Premium 已解鎖。"
+            "value" : "代碼已套用，Pro 已解鎖。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Код применён, Premium открыт."
+            "value" : "Код применён, Pro открыт."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Código aplicado. Premium ya está desbloqueado."
+            "value" : "Código aplicado. Pro ya está desbloqueado."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Code eingelöst. Premium ist jetzt freigeschaltet."
+            "value" : "Code eingelöst. Pro ist jetzt freigeschaltet."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Code appliqué. Premium est maintenant débloqué."
+            "value" : "Code appliqué. Pro est maintenant débloqué."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Codice applicato. Premium è ora sbloccato."
+            "value" : "Codice applicato. Pro è ora sbloccato."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Código aplicado. O Premium foi desbloqueado."
+            "value" : "Código aplicado. O Pro foi desbloqueado."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ใช้โค้ดแล้ว ปลดล็อกพรีเมียมเรียบร้อย"
+            "value" : "ใช้โค้ดแล้ว ปลดล็อก Pro เรียบร้อย"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đã áp dụng mã. Premium đã được mở khóa."
+            "value" : "Đã áp dụng mã. Pro đã được mở khóa."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kód byl použit. Premium je odemčeno."
+            "value" : "Kód byl použit. Pro je odemčeno."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Koden er indløst. Premium er nu låst op."
+            "value" : "Koden er indløst. Pro er nu låst op."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο κωδικός εφαρμόστηκε. Το Premium ξεκλειδώθηκε."
+            "value" : "Ο κωδικός εφαρμόστηκε. Το Pro ξεκλειδώθηκε."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Koodi otettu käyttöön. Premium on nyt avattu."
+            "value" : "Koodi otettu käyttöön. Pro on nyt avattu."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kode diterapkan. Premium kini terbuka."
+            "value" : "Kode diterapkan. Pro kini terbuka."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Koden er brukt. Premium er nå låst opp."
+            "value" : "Koden er brukt. Pro er nå låst opp."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Code toegepast. Premium is nu ontgrendeld."
+            "value" : "Code toegepast. Pro is nu ontgrendeld."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kod zastosowano. Premium jest odblokowane."
+            "value" : "Kod zastosowano. Pro jest odblokowane."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Koden har aktiverats. Premium är nu upplåst."
+            "value" : "Koden har aktiverats. Pro är nu upplåst."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kod uygulandı. Premium artık açık."
+            "value" : "Kod uygulandı. Pro artık açık."
           }
         }
       }

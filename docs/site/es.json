@@ -77,7 +77,7 @@
     "note": "También puedes pausar y reanudar desde los controles de reproducción de la pantalla bloqueada."
   },
   "pricing": {
-    "title": "Escuchar es gratis. Premium es para crear más.",
+    "title": "Escuchar es gratis. Pro es para crear más.",
     "free": {
       "name": "Gratis",
       "items": [
@@ -90,7 +90,7 @@
       ]
     },
     "pro": {
-      "name": "Dalbit Premium",
+      "name": "Dalbit Pro",
       "items": [
         "Crea y guarda todas las mezclas que quieras"
       ],
@@ -123,7 +123,7 @@
       },
       {
         "q": "¿Qué puedo usar gratis?",
-        "a": "Todos los sonidos, mezclar capas y guardar hasta diez mezclas propias. El temporizador y las alarmas también son gratis. Premium quita el límite de mezclas."
+        "a": "Todos los sonidos, mezclar capas y guardar hasta diez mezclas propias. El temporizador y las alarmas también son gratis. Pro quita el límite de mezclas."
       },
       {
         "q": "¿Cómo cancelo la suscripción?",

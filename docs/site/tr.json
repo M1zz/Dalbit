@@ -77,7 +77,7 @@
     "note": "Kilitli ekrandaki oynatma denetimlerinden de duraklatıp devam ettirebilirsin."
   },
   "pricing": {
-    "title": "Dinlemek ücretsiz. Daha fazlasını yapmak için Premium.",
+    "title": "Dinlemek ücretsiz. Daha fazlasını yapmak için Pro.",
     "free": {
       "name": "Ücretsiz",
       "items": [
@@ -90,7 +90,7 @@
       ]
     },
     "pro": {
-      "name": "Dalbit Premium",
+      "name": "Dalbit Pro",
       "items": [
         "İstediğin kadar karışım yap ve kaydet"
       ],
@@ -123,7 +123,7 @@
       },
       {
         "q": "Ücretsiz olarak neleri kullanabilirim?",
-        "a": "Tüm sesleri, katmanlamayı ve en fazla on kendi karışımını. Uyku zamanlayıcısı ve alarmlar da ücretsiz. Premium, karışım sayısındaki sınırı kaldırır."
+        "a": "Tüm sesleri, katmanlamayı ve en fazla on kendi karışımını. Uyku zamanlayıcısı ve alarmlar da ücretsiz. Pro, karışım sayısındaki sınırı kaldırır."
       },
       {
         "q": "Aboneliğimi nasıl iptal ederim?",

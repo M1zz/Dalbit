@@ -77,7 +77,7 @@
     "note": "Vous pouvez aussi mettre en pause et reprendre depuis les commandes de lecture de l’écran verrouillé."
   },
   "pricing": {
-    "title": "L’écoute est gratuite. Premium sert à créer davantage.",
+    "title": "L’écoute est gratuite. Pro sert à créer davantage.",
     "free": {
       "name": "Gratuit",
       "items": [
@@ -90,7 +90,7 @@
       ]
     },
     "pro": {
-      "name": "Dalbit Premium",
+      "name": "Dalbit Pro",
       "items": [
         "Créez et enregistrez autant de mélanges que vous voulez"
       ],
@@ -123,7 +123,7 @@
       },
       {
         "q": "Qu’est-ce qui est gratuit ?",
-        "a": "Tous les sons, la superposition et jusqu’à dix mélanges personnels. Le minuteur et les alarmes sont aussi gratuits. Premium supprime la limite de mélanges."
+        "a": "Tous les sons, la superposition et jusqu’à dix mélanges personnels. Le minuteur et les alarmes sont aussi gratuits. Pro supprime la limite de mélanges."
       },
       {
         "q": "Comment résilier mon abonnement ?",

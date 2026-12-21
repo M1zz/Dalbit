@@ -77,7 +77,7 @@
     "note": "Du kan også pause og fortsette fra avspillingskontrollene på låseskjermen."
   },
   "pricing": {
-    "title": "Det er gratis å lytte. Premium er for å lage flere.",
+    "title": "Det er gratis å lytte. Pro er for å lage flere.",
     "free": {
       "name": "Gratis",
       "items": [
@@ -90,7 +90,7 @@
       ]
     },
     "pro": {
-      "name": "Dalbit Premium",
+      "name": "Dalbit Pro",
       "items": [
         "Lag og lagre så mange mikser du vil"
       ],
@@ -123,7 +123,7 @@
       },
       {
         "q": "Hva kan jeg bruke gratis?",
-        "a": "Alle lyder, lag på lag og opptil ti egne mikser. Søvntimeren og alarmene er også gratis. Premium fjerner grensen for antall mikser."
+        "a": "Alle lyder, lag på lag og opptil ti egne mikser. Søvntimeren og alarmene er også gratis. Pro fjerner grensen for antall mikser."
       },
       {
         "q": "Hvordan sier jeg opp abonnementet?",

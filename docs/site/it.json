@@ -77,7 +77,7 @@
     "note": "Puoi anche mettere in pausa e riprendere dai controlli di riproduzione della schermata di blocco."
   },
   "pricing": {
-    "title": "Ascoltare è gratis. Premium serve per creare di più.",
+    "title": "Ascoltare è gratis. Pro serve per creare di più.",
     "free": {
       "name": "Gratis",
       "items": [
@@ -90,7 +90,7 @@
       ]
     },
     "pro": {
-      "name": "Dalbit Premium",
+      "name": "Dalbit Pro",
       "items": [
         "Crea e salva tutti i mix che vuoi"
       ],
@@ -123,7 +123,7 @@
       },
       {
         "q": "Cosa posso usare gratis?",
-        "a": "Tutti i suoni, la sovrapposizione e fino a dieci mix personali. Anche timer del sonno e sveglie sono gratis. Premium toglie il limite ai mix."
+        "a": "Tutti i suoni, la sovrapposizione e fino a dieci mix personali. Anche timer del sonno e sveglie sono gratis. Pro toglie il limite ai mix."
       },
       {
         "q": "Come annullo l’abbonamento?",

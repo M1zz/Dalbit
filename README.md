@@ -49,10 +49,10 @@ iPhone · iPad
 - 소리가 흐르는 동안 달에 그림자가 천천히 스며들고, 달은 1분에 여섯 번 아주 미묘하게 숨을 쉽니다.
 - 가끔은 혜성이나 먼 행성이 밤하늘을 스쳐 지나갑니다.
 
-#### 달빛 프리미엄
+#### 달빛 Pro
 
 - 무료로 모든 소리를 듣고, 직접 만든 소리는 3개까지 저장할 수 있습니다.
-- 프리미엄을 구독하면 내 소리를 개수 제한 없이 만들고 저장할 수 있습니다. 처음 1주는 무료로 써 볼 수 있습니다.
+- Pro를 구독하면 내 소리를 개수 제한 없이 만들고 저장할 수 있습니다. 처음 1주는 무료로 써 볼 수 있습니다.
 - 구독은 현재 기간이 끝나기 최소 24시간 전에 해지하지 않으면 자동으로 갱신되며, 무료 체험이 끝나면 요금이 청구됩니다. 해지는 설정 앱의 Apple 계정 구독에서 할 수 있습니다.
 - 이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 - 개인정보처리방침: https://m1zz.github.io/Dalbit/privacy.html
@@ -95,7 +95,7 @@ Water drops over rain, piano over that. Layer the sounds you like, save the mix 
 #### DALBIT PREMIUM
 
 - Free lets you listen to every sound and save up to three mixes of your own.
-- Premium lets you create and save as many mixes as you like. Try it free for one week.
+- Pro lets you create and save as many mixes as you like. Try it free for one week.
 - The subscription renews automatically unless cancelled at least 24 hours before the end of the current period, and you are charged when the free trial ends. Manage or cancel it in Settings > Apple Account > Subscriptions.
 - Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 - Privacy Policy: https://m1zz.github.io/Dalbit/en/privacy.html

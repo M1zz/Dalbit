@@ -77,7 +77,7 @@
     "note": "Bạn cũng có thể dừng và phát tiếp bằng điều khiển phát lại trên màn hình khóa."
   },
   "pricing": {
-    "title": "Nghe miễn phí, muốn tạo nhiều hơn thì dùng Premium",
+    "title": "Nghe miễn phí, muốn tạo nhiều hơn thì dùng Pro",
     "free": {
       "name": "Miễn phí",
       "items": [
@@ -90,7 +90,7 @@
       ]
     },
     "pro": {
-      "name": "Dalbit Premium",
+      "name": "Dalbit Pro",
       "items": [
         "Tạo và lưu bản phối riêng không giới hạn"
       ],
@@ -123,7 +123,7 @@
       },
       {
         "q": "Miễn phí thì dùng được những gì?",
-        "a": "Nghe mọi âm thanh, chồng các lớp và lưu tối đa 10 bản phối riêng. Hẹn giờ ngủ và báo thức cũng miễn phí. Premium bỏ giới hạn số bản phối."
+        "a": "Nghe mọi âm thanh, chồng các lớp và lưu tối đa 10 bản phối riêng. Hẹn giờ ngủ và báo thức cũng miễn phí. Pro bỏ giới hạn số bản phối."
       },
       {
         "q": "Làm sao để hủy gói đăng ký?",

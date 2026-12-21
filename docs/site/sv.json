@@ -77,7 +77,7 @@
     "note": "Du kan också pausa och fortsätta från uppspelningsreglagen på låsskärmen."
   },
   "pricing": {
-    "title": "Att lyssna är gratis. Premium är till för att skapa fler.",
+    "title": "Att lyssna är gratis. Pro är till för att skapa fler.",
     "free": {
       "name": "Gratis",
       "items": [
@@ -90,7 +90,7 @@
       ]
     },
     "pro": {
-      "name": "Dalbit Premium",
+      "name": "Dalbit Pro",
       "items": [
         "Skapa och spara så många mixar du vill"
       ],
@@ -123,7 +123,7 @@
       },
       {
         "q": "Vad kan jag använda gratis?",
-        "a": "Alla ljud, lager på lager och upp till tio egna mixar. Sömntimern och larmen är också gratis. Premium tar bort gränsen för antal mixar."
+        "a": "Alla ljud, lager på lager och upp till tio egna mixar. Sömntimern och larmen är också gratis. Pro tar bort gränsen för antal mixar."
       },
       {
         "q": "Hur säger jag upp prenumerationen?",

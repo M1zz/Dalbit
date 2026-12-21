@@ -77,7 +77,7 @@
     "note": "Voit myös keskeyttää ja jatkaa lukitusnäytön toistosäätimistä."
   },
   "pricing": {
-    "title": "Kuuntelu on ilmaista. Premium on lisää luomista varten.",
+    "title": "Kuuntelu on ilmaista. Pro on lisää luomista varten.",
     "free": {
       "name": "Ilmainen",
       "items": [
@@ -90,7 +90,7 @@
       ]
     },
     "pro": {
-      "name": "Dalbit Premium",
+      "name": "Dalbit Pro",
       "items": [
         "Luo ja tallenna miksauksia niin monta kuin haluat"
       ],
@@ -123,7 +123,7 @@
       },
       {
         "q": "Mitä voin käyttää ilmaiseksi?",
-        "a": "Kaikkia ääniä, kerrostamista ja enintään kymmentä omaa miksausta. Uniajastin ja herätykset ovat myös ilmaisia. Premium poistaa miksausten määrärajan."
+        "a": "Kaikkia ääniä, kerrostamista ja enintään kymmentä omaa miksausta. Uniajastin ja herätykset ovat myös ilmaisia. Pro poistaa miksausten määrärajan."
       },
       {
         "q": "Miten peruutan tilauksen?",

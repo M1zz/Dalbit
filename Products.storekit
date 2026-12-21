@@ -19,12 +19,12 @@
       "localizations" : [
         {
           "description" : "Every sound and category, pay once",
-          "displayName" : "Dalbit Premium Lifetime",
+          "displayName" : "Dalbit Pro Lifetime",
           "locale" : "en_US"
         }
       ],
       "productID" : "com.leeo.LullabyRecipe.pro.lifetime",
-      "referenceName" : "Premium Lifetime",
+      "referenceName" : "Pro Lifetime",
       "type" : "NonConsumable"
     },
     {
@@ -171,13 +171,13 @@
           "localizations" : [
             {
               "description" : "Every sound and category, billed once a year",
-              "displayName" : "Dalbit Premium Yearly",
+              "displayName" : "Dalbit Pro Yearly",
               "locale" : "en_US"
             }
           ],
           "productID" : "com.leeo.LullabyRecipe.pro.yearly",
           "recurringSubscriptionPeriod" : "P1Y",
-          "referenceName" : "Premium Yearly",
+          "referenceName" : "Pro Yearly",
           "subscriptionGroupID" : "21907361",
           "type" : "RecurringSubscription",
           "winbackOffers" : []

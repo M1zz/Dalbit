@@ -77,7 +77,7 @@
     "note": "Kamu juga bisa menjeda dan melanjutkan dari kontrol pemutaran di layar kunci."
   },
   "pricing": {
-    "title": "Mendengarkan gratis. Premium untuk meracik lebih banyak.",
+    "title": "Mendengarkan gratis. Pro untuk meracik lebih banyak.",
     "free": {
       "name": "Gratis",
       "items": [
@@ -90,7 +90,7 @@
       ]
     },
     "pro": {
-      "name": "Dalbit Premium",
+      "name": "Dalbit Pro",
       "items": [
         "Buat dan simpan racikan sebanyak yang kamu mau"
       ],
@@ -123,7 +123,7 @@
       },
       {
         "q": "Apa saja yang gratis?",
-        "a": "Semua suara, menumpuk lapisan, dan menyimpan hingga sepuluh racikan sendiri. Timer tidur dan alarm juga gratis. Premium menghapus batas jumlah racikan."
+        "a": "Semua suara, menumpuk lapisan, dan menyimpan hingga sepuluh racikan sendiri. Timer tidur dan alarm juga gratis. Pro menghapus batas jumlah racikan."
       },
       {
         "q": "Bagaimana cara membatalkan langganan?",

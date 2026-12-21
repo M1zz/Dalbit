@@ -77,7 +77,7 @@
     "note": "Pozastavit a pokračovat můžete i z ovládání přehrávání na zamčené obrazovce."
   },
   "pricing": {
-    "title": "Poslech je zdarma. Premium je na tvoření víc.",
+    "title": "Poslech je zdarma. Pro je na tvoření víc.",
     "free": {
       "name": "Zdarma",
       "items": [
@@ -90,7 +90,7 @@
       ]
     },
     "pro": {
-      "name": "Dalbit Premium",
+      "name": "Dalbit Pro",
       "items": [
         "Tvořte a ukládejte libovolný počet mixů"
       ],
@@ -123,7 +123,7 @@
       },
       {
         "q": "Co můžu používat zdarma?",
-        "a": "Všechny zvuky, vrstvení a až deset vlastních mixů. Časovač spánku a budíky jsou také zdarma. Premium ruší limit počtu mixů."
+        "a": "Všechny zvuky, vrstvení a až deset vlastních mixů. Časovač spánku a budíky jsou také zdarma. Pro ruší limit počtu mixů."
       },
       {
         "q": "Jak zruším předplatné?",

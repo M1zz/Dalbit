@@ -77,7 +77,7 @@
     "note": "Wstrzymać i wznowić możesz też przyciskami odtwarzania na ekranie blokady."
   },
   "pricing": {
-    "title": "Słuchanie jest darmowe. Premium służy do tworzenia więcej.",
+    "title": "Słuchanie jest darmowe. Pro służy do tworzenia więcej.",
     "free": {
       "name": "Za darmo",
       "items": [
@@ -90,7 +90,7 @@
       ]
     },
     "pro": {
-      "name": "Dalbit Premium",
+      "name": "Dalbit Pro",
       "items": [
         "Twórz i zapisuj dowolnie wiele miksów"
       ],
@@ -123,7 +123,7 @@
       },
       {
         "q": "Z czego mogę korzystać za darmo?",
-        "a": "Ze wszystkich dźwięków, nakładania warstw i maksymalnie dziesięciu własnych miksów. Wyłącznik czasowy i alarmy też są darmowe. Premium znosi limit miksów."
+        "a": "Ze wszystkich dźwięków, nakładania warstw i maksymalnie dziesięciu własnych miksów. Wyłącznik czasowy i alarmy też są darmowe. Pro znosi limit miksów."
       },
       {
         "q": "Jak anulować subskrypcję?",

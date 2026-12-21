@@ -77,7 +77,7 @@
     "note": "Você também pode pausar e retomar pelos controles de reprodução da tela bloqueada."
   },
   "pricing": {
-    "title": "Ouvir é grátis. O Premium é para criar mais.",
+    "title": "Ouvir é grátis. O Pro é para criar mais.",
     "free": {
       "name": "Grátis",
       "items": [
@@ -90,7 +90,7 @@
       ]
     },
     "pro": {
-      "name": "Dalbit Premium",
+      "name": "Dalbit Pro",
       "items": [
         "Crie e salve quantas misturas quiser"
       ],
@@ -123,7 +123,7 @@
       },
       {
         "q": "O que dá para usar de graça?",
-        "a": "Todos os sons, a mistura em camadas e até dez misturas suas. O timer de sono e os alarmes também são grátis. O Premium tira o limite de misturas."
+        "a": "Todos os sons, a mistura em camadas e até dez misturas suas. O timer de sono e os alarmes também são grátis. O Pro tira o limite de misturas."
       },
       {
         "q": "Como cancelo a assinatura?",

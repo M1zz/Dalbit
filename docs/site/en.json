@@ -77,7 +77,7 @@
     "note": "You can also pause and resume from the playback controls on the Lock Screen."
   },
   "pricing": {
-    "title": "Listening is free. Premium is for making more.",
+    "title": "Listening is free. Pro is for making more.",
     "free": {
       "name": "Free",
       "items": [
@@ -90,7 +90,7 @@
       ]
     },
     "pro": {
-      "name": "Dalbit Premium",
+      "name": "Dalbit Pro",
       "items": [
         "Create and save as many mixes as you like"
       ],
@@ -123,7 +123,7 @@
       },
       {
         "q": "What can I do for free?",
-        "a": "Play every sound, layer them, and save up to ten mixes of your own. The sleep timer and alarms are free as well. Premium removes the limit on how many mixes you can make."
+        "a": "Play every sound, layer them, and save up to ten mixes of your own. The sleep timer and alarms are free as well. Pro removes the limit on how many mixes you can make."
       },
       {
         "q": "How do I cancel my subscription?",

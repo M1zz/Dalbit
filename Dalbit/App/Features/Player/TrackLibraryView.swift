@@ -218,6 +218,7 @@ struct TrackLibraryView: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
+        .dsDepth()
         .listRowBackground(Color.clear)
         .listRowSeparatorTint(DS.Colors.separator)
         .accessibilityElement(children: .ignore)

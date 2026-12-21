@@ -163,7 +163,8 @@ struct SettingsView: View {
                 LeeoMemberCardRow<DalbitSpec>()
                     .leeoStyle(.dalbit)
                     .foregroundColor(DS.Colors.textPrimary)
-                    .listRowBackground(Color.clear)
+                    .dsDepth()
+                .listRowBackground(Color.clear)
                 if let tipJar = subscriptionManager.tipJar {
                     TipJarListRow(tipJar: tipJar)
                 }
@@ -171,7 +172,8 @@ struct SettingsView: View {
                     GiftLink(first: first, last: last, gifts: subscriptionManager.gifts)
                         .leeoStyle(.dalbit)
                         .foregroundColor(DS.Colors.textPrimary)
-                        .listRowBackground(Color.clear)
+                        .dsDepth()
+                .listRowBackground(Color.clear)
                 }
                 Button {
                     isRestoring = true
@@ -189,6 +191,7 @@ struct SettingsView: View {
                 }
                 .buttonStyle(.plain)
                 .disabled(isRestoring)
+                .dsDepth()
                 .listRowBackground(Color.clear)
             } header: {
                 Text(LeeoTipText.planSection)
@@ -215,7 +218,8 @@ struct SettingsView: View {
                 // 정한 잠잘 시간에 마지막 소리를 권하는 알림 — 무료 (→ ComebackReminder.swift)
                 ComebackReminderRows(title: LocalizedStringKey(L.Reminder.toggle))
                     .foregroundColor(DS.Colors.textPrimary)
-                    .listRowBackground(Color.clear)
+                    .dsDepth()
+                .listRowBackground(Color.clear)
             }
 
             Section {
@@ -246,24 +250,29 @@ struct SettingsView: View {
                 LeeoFamilySettingsRow<DalbitSpec>()
                     .leeoStyle(.dalbit)
                     .foregroundColor(DS.Colors.textPrimary)
-                    .listRowBackground(Color.clear)
+                    .dsDepth()
+                .listRowBackground(Color.clear)
                 LeeoShareAppLink<DalbitSpec>()
                     .foregroundColor(DS.Colors.textPrimary)
-                    .listRowBackground(Color.clear)
+                    .dsDepth()
+                .listRowBackground(Color.clear)
                 // 백업 및 복원 (LeeoKit 금고)
                 NavigationLink { LeeoVaultView(appName: DalbitSpec.displayName) } label: {
                     Text(LeeoVaultText.entry).foregroundColor(DS.Colors.textPrimary)
                 }
+                .dsDepth()
                 .listRowBackground(Color.clear)
                 // Siri와 단축어 (LeeoKit)
                 NavigationLink { LeeoShortcutsView(appName: DalbitSpec.displayName) } label: {
                     Text(LeeoShortcutsText.entry).foregroundColor(DS.Colors.textPrimary)
                 }
+                .dsDepth()
                 .listRowBackground(Color.clear)
                 // 내 데이터는 어디에 (LeeoKit)
                 NavigationLink { LeeoDataPromiseView<DalbitSpec>() } label: {
                     Text(LeeoDataPromiseText.entry).foregroundColor(DS.Colors.textPrimary)
                 }
+                .dsDepth()
                 .listRowBackground(Color.clear)
                 // 앱 버전 — 7번 연속 누르면 개발자 도구가 아래에 드러난다
                 Button(action: versionTapped) {
@@ -275,6 +284,7 @@ struct SettingsView: View {
                     .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
+                .dsDepth()
                 .listRowBackground(Color.clear)
                 .accessibilityLabel("\(L.Settings.version.localized) \(appVersion)")
             }
@@ -282,7 +292,8 @@ struct SettingsView: View {
             if developerMode {
                 Section {
                     developerSection()
-                        .listRowBackground(Color.clear)
+                        .dsDepth()
+                .listRowBackground(Color.clear)
                         .listRowInsets(EdgeInsets())
                 }
             }
@@ -304,7 +315,8 @@ struct SettingsView: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .listRowBackground(Color.clear)
+        .dsDepth()
+                .listRowBackground(Color.clear)
         .accessibilityIdentifier(identifier ?? "")
     }
 
@@ -319,7 +331,8 @@ struct SettingsView: View {
                     .foregroundColor(DS.Colors.textSecondary)
             }
         }
-        .listRowBackground(Color.clear)
+        .dsDepth()
+                .listRowBackground(Color.clear)
     }
 
     // MARK: - Pro Section (지금 등급 · 요금제 보기 · 응원 · 선물 · 구매 복원)
@@ -393,6 +406,7 @@ struct SettingsView: View {
                 .disabled(isRestoring)
             }
             .dsGlassPanel(radius: DS.Radius.md)
+            .dsDepth()
         }
     }
 
@@ -447,6 +461,7 @@ struct SettingsView: View {
                 .accessibilityValue(favoritesOnlyPlayback ? L.Common.on.localized : L.Common.off.localized)
             }
             .dsGlassPanel(radius: DS.Radius.md)
+            .dsDepth()
         }
     }
 
@@ -493,6 +508,7 @@ struct SettingsView: View {
                 .tint(DS.Colors.accent)
             }
             .dsGlassPanel(radius: DS.Radius.md)
+            .dsDepth()
         }
     }
 
@@ -608,6 +624,7 @@ struct SettingsView: View {
                 .accessibilityIdentifier("settings.review")
             }
             .dsGlassPanel(radius: DS.Radius.md)
+            .dsDepth()
 
             // 같은 사람이 만든 다른 앱 · 친구에게 소개 — 판 안의 다른 줄과 같은 모양으로 둔다.
             VStack(spacing: 0) {
@@ -645,6 +662,7 @@ struct SettingsView: View {
                 }
             }
             .dsGlassPanel(radius: DS.Radius.md)
+            .dsDepth()
         }
     }
 
@@ -747,6 +765,7 @@ struct SettingsView: View {
                 .accessibilityLabel("\(L.Settings.version.localized) \(appVersion)")
             }
             .dsGlassPanel(radius: DS.Radius.md)
+            .dsDepth()
         }
     }
 
@@ -836,6 +855,7 @@ struct SettingsView: View {
                 .buttonStyle(.plain)
             }
             .dsGlassPanel(radius: DS.Radius.md)
+            .dsDepth()
         }
     }
 
@@ -983,6 +1003,7 @@ private struct TipJarListRow: View {
             LeeoTipJarLink<DalbitSpec>(tipJar: tipJar)
                 .leeoStyle(.dalbit)
                 .foregroundColor(DS.Colors.textPrimary)
+                .dsDepth()
                 .listRowBackground(Color.clear)
         }
     }

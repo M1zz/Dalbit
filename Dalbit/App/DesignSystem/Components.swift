@@ -436,7 +436,29 @@ struct GlassPanelModifier: ViewModifier {
     }
 }
 
+// MARK: - Depth
+
+/// 목록의 줄이 **멀리서 다가왔다가 멀어진다** — 화면 가운데가 가장 가깝고, 위아래 끝으로 갈수록
+/// 작아지고 흐려진다. 별만 깊이가 있고 그 위의 줄은 종이처럼 붙어 있던 것을 같은 공간에 띄운다.
+/// 동작 줄이기에서는 크기는 그대로 두고 밝기만 바뀐다.
+struct DepthModifier: ViewModifier {
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    func body(content: Content) -> some View {
+        let still = reduceMotion
+        content.scrollTransition(.interactive, axis: .vertical) { view, phase in
+            let far = abs(phase.value)
+            return view
+                .scaleEffect(still ? 1 : 1 - 0.10 * far)
+                .opacity(1 - 0.6 * far)
+        }
+    }
+}
+
 extension View {
+    /// 스크롤되는 줄 · 패널에 깊이를 준다 (`DepthModifier`).
+    func dsDepth() -> some View { modifier(DepthModifier()) }
+
     /// 우주 배경이 비치는 유리 패널 배경 (설정·통계 행/카드용)
     func dsGlassPanel(radius: CGFloat = DS.Radius.md, tint: Double = 0.34) -> some View {
         modifier(GlassPanelModifier(radius: radius, tint: tint))

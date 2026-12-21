@@ -329,6 +329,7 @@ struct SavedSoundsListView: View {
         .padding(.vertical, 6)
         .contentShape(Rectangle())
         .onTapGesture { selectSound(sound) }
+        .dsDepth()
         .listRowBackground(Color.clear)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(soundCardAccessibilityLabel(sound))

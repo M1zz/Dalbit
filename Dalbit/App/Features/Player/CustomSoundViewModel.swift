@@ -232,6 +232,37 @@ extension CustomSoundViewModel {
     func loadSound() {
         customSounds = userDefaults.customSounds
     }
+
+    // MARK: - 친구에게 권하기 (→ ClipInvite.swift)
+
+    /// 이 소리를 담은 링크 — 받은 사람은 앱 없이(앱 클립) 듣고, 앱이 있으면 앱에서 그대로 듣는다.
+    func invite(for sound: CustomSound) -> ClipInvite {
+        var layers = (sound.soundLayers ?? []).map { "\($0.category.rawValue).\($0.filter.rawValue)" }
+        if layers.isEmpty, sound.filter != .none { layers = ["\(sound.category.rawValue).\(sound.filter.rawValue)"] }
+        return ClipInvite(layers: layers, background: sound.backgroundSound, title: sound.title)
+    }
+
+    /// 링크에 담긴 소리. 이 앱이 모르는 소리 이름은 버린다. 틀 것이 하나도 없으면 nil.
+    func customSound(from invite: ClipInvite) -> CustomSound? {
+        let layers: [CustomSound.SoundLayer] = invite.layers.compactMap { name in
+            let parts = name.split(separator: ".", maxSplits: 1).map(String.init)
+            guard parts.count == 2, let category = SoundCategory(rawValue: parts[0]),
+                  let filter = AudioFilter(rawValue: parts[1]), filter != .none else { return nil }
+            return .init(category: category, filter: filter)
+        }
+        let background = invite.background.flatMap(BackgroundSound.from)?.rawValue
+        guard !layers.isEmpty || background != nil else { return nil }
+        return CustomSound(title: invite.title ?? "", category: layers.first?.category ?? .none,
+                           backgroundSound: background, backgroundVolume: background == nil ? nil : 0.5,
+                           soundLayers: layers.isEmpty ? nil : layers)
+    }
+
+    /// 친구가 보낸 링크로 열렸다 — 그 소리를 튼다(보관함에는 넣지 않는다).
+    func open(_ invite: ClipInvite?) {
+        guard let invite, let sound = customSound(from: invite) else { return }
+        selectedSound = sound
+        play(with: sound)
+    }
     
     func playPreviousSound() {
         if currentSoundIndex > 0 {

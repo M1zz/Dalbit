@@ -23,6 +23,41 @@ struct StudioLayer: Identifiable, Equatable {
     var id: AudioFilter { filter }
 }
 
+// MARK: - Mood (한 번에 만들기)
+
+/// 기분 하나로 시작한다 — 누르면 그 분위기의 배경과 소리 한두 개가 겹쳐져 바로 들린다.
+/// 빈 화면에서 수십 개 중에 고르게 하지 않으려는 것이다. 다시 누르면 다른 조합이 나온다.
+struct StudioMood: Identifiable {
+    let id: String
+    let titleKey: String
+    let icon: String
+    /// 깔리는 배경(여럿이면 하나를 고른다). 비어 있으면 배경 없이 소리만 겹친다.
+    let backgrounds: [BackgroundSound]
+    /// 늘 들어가는 소리와, 그 위에 하나를 골라 얹는 소리.
+    let base: [AudioFilter]
+    let extras: [AudioFilter]
+
+    static let all: [StudioMood] = [
+        .init(id: "rain", titleKey: L.Studio.moodRain, icon: "cloud.rain.fill",
+              backgrounds: [.rain], base: [], extras: [.Owl, .Cave, .WaterDrop, .SingingBowl, .RainMaker]),
+        .init(id: "forest", titleKey: L.Studio.moodForest, icon: "tree.fill",
+              backgrounds: [], base: [.ForestBird, .SpringForest, .Jungle], extras: [.Owl, .Cuckoo, .Woodpecker, .WaterDrop]),
+        .init(id: "sea", titleKey: L.Studio.moodSea, icon: "water.waves",
+              backgrounds: [.wave], base: [], extras: [.Bird, .SingingBowl, .Underwater, .Atmosphere]),
+        .init(id: "meditation", titleKey: L.Studio.moodMeditation, icon: "figure.mind.and.body",
+              backgrounds: [.meditation], base: [], extras: [.TibetanBowl, .Bell, .BowlDeep, .SingingBowl]),
+        .init(id: "space", titleKey: L.Studio.moodSpace, icon: "moon.stars.fill",
+              backgrounds: [.space, .spaceDeep, .spaceDrift, .spaceOrbit], base: [], extras: [.Atmosphere, .Underwater, .Vibration, .MeditationPad]),
+    ]
+
+    /// 이번에 틀 조합. 숲처럼 바탕이 소리인 분위기는 바탕 하나 + 얹는 소리 하나, 나머지는 얹는 소리 하나나 둘.
+    func roll() -> (background: BackgroundSound?, filters: [AudioFilter]) {
+        var filters = base.randomElement().map { [$0] } ?? []
+        filters += extras.shuffled().prefix(base.isEmpty ? Int.random(in: 1...2) : 1)
+        return (backgrounds.randomElement(), filters)
+    }
+}
+
 // MARK: - Studio View
 
 struct SoundStudioView: View {
@@ -72,6 +107,9 @@ struct SoundStudioView: View {
     // 저장
     @State private var showSaveAlert = false
     @State private var soundTitle = ""
+    @State private var didSave = false
+    /// 만들다 나간 소리 — 저장하지 않고 나가도 다음에 열면 그대로 이어진다.
+    private static let draftKey = "studio.draft"
 
     /// 배경음 선택지: 맨 앞에 "없음"(nil) + 8개 배경음
     private var backgroundOptions: [BackgroundSound?] {
@@ -93,7 +131,11 @@ struct SoundStudioView: View {
         #endif
         .toolbar {
             ToolbarItem(placement: Self.doneButtonPlacement) {
-                Button(action: { showSaveAlert = true }) {
+                Button(action: {
+                    // 이름을 지어 주고 시작한다 — 그대로 저장만 누르면 된다.
+                    if soundTitle.isEmpty { soundTitle = suggestedTitle }
+                    showSaveAlert = true
+                }) {
                     if newDesign {
                         Text(L.Common.save.localized)
                             .fontWeight(.semibold)
@@ -115,6 +157,7 @@ struct SoundStudioView: View {
         }
         .onAppear(perform: loadSource)
         .onDisappear {
+            keepDraft()
             viewModel.stopSound()
             AudioEngineManager.shared.stopBackground()
             AudioEngineManager.shared.stopMetering()
@@ -123,7 +166,8 @@ struct SoundStudioView: View {
 
     /// 고칠 소리를 화면에 펼친다(한 번만) — 배경 · 겹친 소리 · 음량이 저장한 그대로 놓이고 바로 들린다.
     private func loadSource() {
-        guard let source, !didLoadSource else { return }
+        // 새로 만드는 중이었다면 만들다 나간 데서 이어 간다.
+        guard !didLoadSource, let source = source ?? Self.draft() else { return }
         didLoadSource = true
         selectedBackground = source.backgroundSound.flatMap(BackgroundSound.from)
         backgroundVolume = source.backgroundVolume ?? backgroundVolume
@@ -151,6 +195,9 @@ struct SoundStudioView: View {
             ScrollViewReader { proxy in
                 ScrollView(.vertical, showsIndicators: false) {
                     VStack(spacing: DS.Spacing.lg) {
+                        // 한 번에 만들기 — 새로 만들 때만. 고칠 때는 이미 내 소리가 펼쳐져 있다.
+                        if source == nil { quickSection() }
+
                         // STEP 1 — 어디서 들리나요? (배경음)
                         backgroundSection()
 
@@ -191,6 +238,55 @@ struct SoundStudioView: View {
     /// 저장 가능 여부: 배경음만 골라도, 효과음만 골라도 저장 가능
     private var canSave: Bool {
         selectedBackground != nil || !selectedLayers.isEmpty
+    }
+
+    // MARK: - 한 번에 만들기
+
+    @ViewBuilder
+    private func quickSection() -> some View {
+        VStack(alignment: .leading, spacing: DS.Spacing.sm) {
+            SectionHeader(title: L.Studio.quickTitle.localized, systemIcon: "sparkles")
+                .padding(.horizontal, DS.Spacing.screen)
+
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: DS.Spacing.sm) {
+                    ForEach(StudioMood.all) { mood in
+                        Button { apply(mood) } label: {
+                            Label(mood.titleKey.localized, systemImage: mood.icon)
+                                .font(DS.Font.subhead().weight(.semibold))
+                                .foregroundColor(DS.Colors.textPrimary)
+                                .padding(.horizontal, DS.Spacing.md)
+                                .padding(.vertical, DS.Spacing.sm)
+                                .dsGlassPanel(radius: DS.Radius.md)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityIdentifier("studio.mood.\(mood.id)")
+                    }
+                }
+                .padding(.horizontal, DS.Spacing.screen)
+            }
+
+            Text(L.Studio.quickHint.localized)
+                .font(DS.Font.caption())
+                .foregroundColor(DS.Colors.textSecondary)
+                .padding(.horizontal, DS.Spacing.screen)
+        }
+    }
+
+    /// 분위기 하나를 누르면 배경과 소리가 한 번에 놓이고 바로 들린다. 아래에 그대로 펼쳐져 고칠 수 있다.
+    private func apply(_ mood: StudioMood) {
+        let pick = mood.roll()
+        withAnimation(.easeInOut(duration: 0.3)) {
+            selectedBackground = pick.background
+            backgroundChosen = true
+            editingFilter = nil
+            selectedLayers = pick.filters.compactMap { filter in
+                guard let category = viewModel.filterDictionary.first(where: { $0.value.contains(filter) })?.key else { return nil }
+                return StudioLayer(filter: filter, category: category, variation: AudioVariation(volume: 0.6, interval: 1.0))
+            }
+        }
+        Haptics.selection()
+        restartPreview()
     }
 
     // MARK: - STEP 1: 어디서 들리나요? (배경음)
@@ -858,7 +954,28 @@ struct SoundStudioView: View {
         AudioEngineManager.shared.startMetering()   // 파형 동기화를 위한 실시간 음량 측정
     }
 
+    /// 지어 주는 이름 — 배경과 겹친 소리 이름을 이어 붙인다("비 · 부엉이").
+    private var suggestedTitle: String {
+        let names = [selectedBackground?.displayName].compactMap { $0 } + selectedLayers.prefix(2).map(\.filter.displayName)
+        return names.joined(separator: " · ")
+    }
+
+    private static func draft() -> CustomSound? {
+        UserDefaults.standard.data(forKey: draftKey).flatMap { try? JSONDecoder().decode(CustomSound.self, from: $0) }
+    }
+
+    /// 새로 만들다 저장하지 않고 나가면 담아 둔다. 저장했거나 비웠으면 지운다.
+    private func keepDraft() {
+        guard source == nil else { return }
+        if canSave, !didSave, let data = try? JSONEncoder().encode(buildSound(title: "")) {
+            UserDefaults.standard.set(data, forKey: Self.draftKey)
+        } else {
+            UserDefaults.standard.removeObject(forKey: Self.draftKey)
+        }
+    }
+
     private func saveSound() {
+        didSave = true
         viewModel.stopSound()
         AudioEngineManager.shared.stopBackground()
         let title = soundTitle.isEmpty ? L.SaveView.defaultSoundName.localized : soundTitle

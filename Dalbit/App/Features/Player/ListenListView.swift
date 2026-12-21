@@ -220,7 +220,9 @@ struct ListenListView: View {
             // 처음 켰거나 그 소리를 지웠으면 첫 기본 소리(우주)로.
             if !didAutoPlay {
                 didAutoPlay = true
-                let startup = viewModel.customSounds.first { $0.id == viewModel.lastSound.id }
+                // 앱 클립에서 친구의 소리를 듣다가 앱을 받았으면 그 소리가 먼저다 (→ ClipInvite.swift).
+                let startup = ClipInvite.takeFromClip().flatMap(viewModel.customSound(from:))
+                    ?? viewModel.customSounds.first { $0.id == viewModel.lastSound.id }
                     ?? viewModel.presetSounds.first
                     ?? CustomSound(title: L.PresetSpace.Space.name.localized,
                                    backgroundSound: BackgroundSound.space.rawValue,

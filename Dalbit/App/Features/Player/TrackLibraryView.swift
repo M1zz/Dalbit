@@ -237,6 +237,10 @@ struct TrackLibraryView: View {
                 Label(L.A11y.favorite.localized, systemImage: sound.isFavorite ? "star.slash.fill" : "star.fill")
             }
             .tint(DS.Colors.accentFillBottom)
+            ShareLink(item: viewModel.invite(for: sound).url, message: Text(L.Invite.message.localized)) {
+                Label(L.Invite.share.localized, systemImage: "square.and.arrow.up")
+            }
+            .tint(DS.Colors.accent)
         }
         .swipeActions(edge: .trailing, allowsFullSwipe: !sound.isPreset) {
             if !sound.isPreset {

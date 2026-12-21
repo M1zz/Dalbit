@@ -89,6 +89,13 @@ Dalbit/App/
   **아이폰 전용 화면 파일을 새로 만들면 이 목록에 더한다.** 맥 빌드가 깨지면 먼저 이걸 본다.
 - 맥 음량은 `AudioEngineManager.masterVolume`(아이폰은 늘 1).
 
+### 앱 클립 — 친구에게 권하기 (`DalbitClip` 타깃, 2026-12-22)
+
+- 링크 하나(`ClipInvite.url`, Apple 기본 앱 클립 주소)로 앱 없이 열린다. 앱이 깔려 있으면 앱이 그 소리를 튼다.
+- 앱 클립은 용량 때문에 작은 소리 8개(`ClipInvite.kit`)만 담는다 — 눌러 겹쳐 보는 맛보기. 소리를 더하려면 `kit` 과 타깃의 리소스를 같이 고친다.
+- 보낸 사람의 소리는 링크에 담겨 앱 그룹으로 넘어가고, 앱을 받아 처음 열면 그대로 나온다(`ClipInvite.takeFromClip`).
+- 앱 클립 연결 권한은 맥에 없어서 맥은 `Dalbit/Dalbit-mac.entitlements` 를 쓴다. 권한을 더할 때는 두 파일을 같이 본다.
+
 ### 어디에 둘지 고를 때
 
 - 화면 하나에서만 쓰는 것 → 그 `Features/<기능>/` 안에. **미리 공용으로 빼지 말 것.**
@@ -140,6 +147,9 @@ audioLayerManager.startAllLayers()
 - 토글 방식 선택/해제
 - 실시간 미리듣기
 - FlowLayout으로 선택된 레이어 표시
+
+**쉽게 만들기** (2026-12-22): 맨 위 "한 번에 만들기"(`StudioMood`) 가 분위기 하나로 배경과 소리를 한 번에 놓는다.
+저장할 때 이름은 지어 준다. 저장하지 않고 나가도 다음에 열면 이어진다(`studio.draft`).
 
 **만들기와 고치기는 같은 화면이다** (`SoundStudioView(source:)`, 2026-12-21).
 - 내가 만든 소리를 고치면 그 소리를 덮어쓴다(`CustomSoundViewModel.replace` — id · 즐겨찾기 · 재생 기록 유지).

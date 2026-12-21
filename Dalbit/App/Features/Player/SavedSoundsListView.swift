@@ -349,6 +349,11 @@ struct SavedSoundsListView: View {
                 Label(L.A11y.favorite.localized, systemImage: sound.isFavorite ? "star.slash.fill" : "star.fill")
             }
             .tint(DS.Colors.warm)
+            // 친구에게 들려주기 — 앱 없이 열리는 링크 (→ ClipInvite.swift)
+            ShareLink(item: viewModel.invite(for: sound).url, message: Text(L.Invite.message.localized)) {
+                Label(L.Invite.share.localized, systemImage: "square.and.arrow.up")
+            }
+            .tint(DS.Colors.accent)
         }
         // 오른쪽으로 밀기 → 삭제(내 사운드만) + 편집(기본 소리는 고쳐서 내 소리로 저장)
         .swipeActions(edge: .trailing, allowsFullSwipe: !sound.isPreset) {

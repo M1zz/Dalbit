@@ -149,6 +149,8 @@ struct DalbitApp: App {
                 .leeoPaywallLink { SubscriptionView().environmentObject(subscriptionManager) }
                 // 다른 앱(걱정주차장 · 불타는내인생)이 잠들기 직전에 넘기면 소리를 튼다.
                 .onOpenURL { viewModel.handoff($0) }
+                // 친구가 보낸 링크 — 앱이 깔려 있으면 앱 클립 대신 여기로 온다 (→ ClipInvite.swift).
+                .onContinueUserActivity(NSUserActivityTypeBrowsingWeb) { viewModel.open(ClipInvite(url: $0.webpageURL)) }
                 // 아이폰 듀오: 접힘을 재서 아래로 흘리고, 시트 · 알림창이 접힌 선을 비킨다 (LeeoKit Fold)
                 .foldAware()
                 // 유료가 되면 축하, 모든 사용자에게 한 번 감사 (LeeoKit). 이름은 그 언어의 홈 화면 이름.

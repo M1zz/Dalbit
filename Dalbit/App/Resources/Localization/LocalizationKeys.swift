@@ -506,6 +506,14 @@ enum L {
         static let addSound = "studio.add_sound"
         static let remove = "studio.remove"
         static let backgroundGroup = "studio.background_group"
+        // 한 번에 만들기
+        static let quickTitle = "studio.quick_title"
+        static let quickHint = "studio.quick_hint"
+        static let moodRain = "studio.mood_rain"
+        static let moodForest = "studio.mood_forest"
+        static let moodSea = "studio.mood_sea"
+        static let moodMeditation = "studio.mood_meditation"
+        static let moodSpace = "studio.mood_space"
     }
 
     // MARK: - Alarm (알람 시계)
@@ -594,6 +602,13 @@ enum L {
     // MARK: - TipJar (응원 부탁 카드 — 나머지 문구는 LeeoKit 에 있다. TipKit 안내는 위의 `Tip`)
     enum TipJar {
         static let hoursFormat = "tipjar.hours_format"       // %lld = 누적 청취 시간(시간)
+    }
+
+    // MARK: - Invite (친구에게 권하기 — 앱 클립 링크, → ClipInvite.swift)
+    enum Invite {
+        static let share = "invite.share"
+        static let entryHint = "invite.entry_hint"
+        static let message = "invite.message"
     }
 
     // MARK: - Recap (나의 기록 — 사용자가 자기 청취 기록을 보는 화면)

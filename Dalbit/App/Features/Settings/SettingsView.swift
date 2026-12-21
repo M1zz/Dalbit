@@ -57,6 +57,11 @@ struct SettingsView: View {
     @State private var versionTapCount = 0
     @State private var versionTapResetWork: DispatchWorkItem?
 
+    /// 친구에게 보낼 링크 — 지금 고른(없으면 마지막에 들은) 소리.
+    private var inviteURL: URL {
+        viewModel.invite(for: viewModel.selectedSound ?? viewModel.lastSound).url
+    }
+
     private var appVersion: String {
         let version = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "-"
         let build = Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? "-"
@@ -224,6 +229,13 @@ struct SettingsView: View {
 
             Section {
                 linkRow(L.Recap.entry.localized) { showRecap = true }
+                // 친구에게 권하기 — 지금 듣는 소리를 앱 없이 열리는 링크로 보낸다 (→ ClipInvite.swift).
+                ShareLink(item: inviteURL, message: Text(L.Invite.message.localized)) {
+                    Label(L.Invite.share.localized, systemImage: "square.and.arrow.up")
+                        .foregroundColor(DS.Colors.textPrimary)
+                }
+                .dsDepth()
+                .listRowBackground(Color.clear)
                 linkRow(L.Roadmap.entry.localized) { showRoadmap = true }
                 linkRow(L.Settings.supportInfo.localized, identifier: "settings.supportInfo") { showSupportInfo = true }
             }
@@ -547,6 +559,21 @@ struct SettingsView: View {
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel(L.Recap.entry.localized)
+
+                divider()
+
+                // 친구에게 권하기 — 지금 듣는 소리를 앱 없이 열리는 링크로 보낸다 (→ ClipInvite.swift).
+                ShareLink(item: inviteURL, message: Text(L.Invite.message.localized)) {
+                    settingRow(icon: "square.and.arrow.up",
+                               iconColor: DS.Colors.accent,
+                               title: L.Invite.share.localized,
+                               subtitle: L.Invite.entryHint.localized) {
+                        Image(systemName: "chevron.right")
+                            .font(.system(size: 13, weight: .semibold))
+                            .foregroundColor(DS.Colors.textSecondary)
+                    }
+                }
+                .buttonStyle(.plain)
 
                 divider()
 

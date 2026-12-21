@@ -315,3 +315,61 @@ final class SiriSoundTests: XCTestCase {
         XCTAssertEqual(audio.getLayerCount(), 2)
     }
 }
+
+// MARK: - 친구에게 권하기 · 한 번에 만들기
+
+@MainActor
+final class InviteAndMoodTests: XCTestCase {
+
+    /// 보낸 소리가 링크를 거쳐 그대로 돌아온다 — 겹친 소리 · 배경 · 이름.
+    func testInviteLinkCarriesTheMix() throws {
+        let viewModel = CustomSoundViewModel()
+        let mine = CustomSound(title: "비와 부엉이", category: .Bird, backgroundSound: BackgroundSound.rain.rawValue,
+                               backgroundVolume: 0.4,
+                               soundLayers: [.init(category: .Bird, filter: .Owl), .init(category: .WaterDrop, filter: .Cave)])
+        let url = viewModel.invite(for: mine).url
+        XCTAssertEqual(url.host, "appclip.apple.com")
+
+        let received = try XCTUnwrap(ClipInvite(url: url).flatMap(viewModel.customSound(from:)))
+        XCTAssertEqual(received.title, "비와 부엉이")
+        XCTAssertEqual(received.backgroundSound, BackgroundSound.rain.rawValue)
+        XCTAssertEqual(received.soundLayers?.map(\.filter), [.Owl, .Cave])
+    }
+
+    /// 모르는 소리 이름 · 남의 주소는 버린다.
+    func testInviteIgnoresWhatItDoesNotKnow() {
+        let viewModel = CustomSoundViewModel()
+        XCTAssertNil(ClipInvite(url: URL(string: "https://example.com/id?p=x&l=Bird.Owl")))
+        let odd = ClipInvite(url: URL(string: "https://appclip.apple.com/id?p=com.leeo.LullabyRecipe.Clip&l=Nope.Nothing,Bird.Owl"))
+        XCTAssertEqual(odd.flatMap(viewModel.customSound(from:))?.soundLayers?.map(\.filter), [.Owl])
+        let empty = ClipInvite(url: URL(string: "https://appclip.apple.com/id?p=com.leeo.LullabyRecipe.Clip"))
+        XCTAssertNil(empty.flatMap(viewModel.customSound(from:)))
+    }
+
+    /// 앱 클립에 담는 소리는 모두 앱이 아는 소리이고 파일이 있다.
+    func testClipKitSoundsExist() {
+        for name in ClipInvite.kit {
+            let parts = name.split(separator: ".").map(String.init)
+            XCTAssertNotNil(SoundCategory(rawValue: parts[0]), name)
+            XCTAssertNotNil(AudioFilter(rawValue: parts[1]), name)
+            XCTAssertNotNil(Bundle.main.url(forResource: parts[1], withExtension: "mp3"), name)
+        }
+    }
+
+    /// 한 번에 만들기: 어느 분위기를 눌러도 틀 것이 나오고, 그 소리는 모두 실제로 있다.
+    func testEveryMoodRollsAPlayableMix() {
+        let viewModel = CustomSoundViewModel()
+        for mood in StudioMood.all {
+            for filter in mood.base + mood.extras {
+                XCTAssertTrue(viewModel.filterDictionary.values.contains { $0.contains(filter) }, "\(mood.id) \(filter)")
+                XCTAssertNotNil(Bundle.main.url(forResource: filter.rawValue, withExtension: "mp3"), "\(mood.id) \(filter)")
+            }
+            for _ in 0..<20 {
+                let pick = mood.roll()
+                XCTAssertFalse(pick.filters.isEmpty, mood.id)
+                XCTAssertEqual(Set(pick.filters).count, pick.filters.count, mood.id)
+                XCTAssertEqual(pick.background == nil, mood.backgrounds.isEmpty, mood.id)
+            }
+        }
+    }
+}

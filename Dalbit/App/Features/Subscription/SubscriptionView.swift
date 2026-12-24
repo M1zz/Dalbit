@@ -344,3 +344,15 @@ struct SubscriptionView: View {
         .padding(.top, DS.Spacing.xs)
     }
 }
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+extension SubscriptionManager {
+    /// 무료면 nil.
+    var plan: LeeoPlan? {
+        guard isPremium else { return nil }
+        return LeeoPlan(id: "premium", name: L.Subscription.premiumTier.localized, features: [
+            .init(icon: "infinity", title: L.Subscription.unlimitedSounds.localized),
+        ])
+    }
+}

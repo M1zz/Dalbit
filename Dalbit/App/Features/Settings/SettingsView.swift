@@ -160,16 +160,16 @@ struct SettingsView: View {
         List {
             // 설정 화면에서 프리미엄 묶음은 언제나 맨 위다.
             Section {
-                linkRow(subscriptionManager.isPremium
-                            ? L.Subscription.premiumTier.localized
-                            : L.Subscription.upgradeBadge.localized,
-                        identifier: "settings.plan") { showSubscription = true }
-                // 내 회원 카드 — 요금제 · 응원 등급이 있을 때만 선다(LeeoKit).
-                LeeoMemberCardRow<DalbitSpec>()
-                    .leeoStyle(.dalbit)
-                    .foregroundColor(DS.Colors.textPrimary)
-                    .dsDepth()
-                .listRowBackground(Color.clear)
+                // 산 사람은 이 자리에서 내 회원 카드로, 무료면 요금제 화면으로 간다.
+                if let plan = subscriptionManager.plan {
+                    LeeoMemberCardRow<DalbitSpec>(plan) { SubscriptionView().environmentObject(subscriptionManager) }
+                        .leeoStyle(.dalbit)
+                        .foregroundColor(DS.Colors.textPrimary)
+                        .dsDepth()
+                        .listRowBackground(Color.clear)
+                } else {
+                    linkRow(L.Subscription.upgradeBadge.localized, identifier: "settings.plan") { showSubscription = true }
+                }
                 if let tipJar = subscriptionManager.tipJar {
                     TipJarListRow(tipJar: tipJar)
                 }
@@ -355,28 +355,28 @@ struct SettingsView: View {
             sectionTitle(LeeoTipText.planSection)
 
             VStack(spacing: 0) {
-                // 프리미엄이어도 요금제 화면으로 갈 수 있어야 한다(연·평생으로 옮기기, 코드 입력).
-                Button { showSubscription = true } label: {
-                    settingRow(icon: "crown.fill",
-                               iconColor: DS.Colors.warm,
-                               title: subscriptionManager.isPremium
-                                   ? L.Subscription.premiumTier.localized
-                                   : L.Subscription.upgradeBadge.localized,
-                               subtitle: nil) {
-                        chevron()
+                // 산 사람은 이 자리에서 내 회원 카드로, 무료면 요금제 화면으로 간다.
+                // 프리미엄이어도 카드 아래 '요금제 보기' 로 갈 수 있다(연·평생으로 옮기기, 코드 입력).
+                if subscriptionManager.plan != nil {
+                    MemberCardPanelRow(subscriptionManager: subscriptionManager) { grade in
+                        settingRow(icon: "creditcard.fill",
+                                   iconColor: grade.tint,
+                                   title: LeeoMemberCardText.entry,
+                                   subtitle: grade.title) {
+                            chevron()
+                        }
                     }
-                }
-                .buttonStyle(.plain)
-                .accessibilityIdentifier("settings.plan")
-
-                // 내 회원 카드 — 요금제 · 응원 등급이 있을 때만 선다.
-                MemberCardPanelRow { grade in
-                    settingRow(icon: "creditcard.fill",
-                               iconColor: grade.tint,
-                               title: LeeoMemberCardText.entry,
-                               subtitle: grade.title) {
-                        chevron()
+                } else {
+                    Button { showSubscription = true } label: {
+                        settingRow(icon: "crown.fill",
+                                   iconColor: DS.Colors.warm,
+                                   title: L.Subscription.upgradeBadge.localized,
+                                   subtitle: nil) {
+                            chevron()
+                        }
                     }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("settings.plan")
                 }
 
                 // 개발자 응원하기(팁) · 선물하기: 상품이 와야 서고, 설 때만 앞에 구분선을 단다.
@@ -1002,16 +1002,20 @@ private struct TipJarPanelRow<Row: View>: View {
     }
 }
 
-/// 요금제 판 안의 '내 회원 카드' 줄. 등급은 LeeoKit 이 기억한다(`LeeoMembership`). 설 때만 앞에 구분선을 단다.
+/// 요금제 판 안의 '내 회원 카드' 줄. 산 사람에게만 선다.
 private struct MemberCardPanelRow<Row: View>: View {
+    @ObservedObject var subscriptionManager: SubscriptionManager
     @ObservedObject private var membership = LeeoMembership.shared
     @ViewBuilder let row: (LeeoCardGrade) -> Row
 
     var body: some View {
-        if let grade = membership.grade {
-            RowDivider()
+        if let plan = subscriptionManager.plan,
+           let grade = LeeoCardGrade.of(planID: plan.id, supporter: membership.supporter) {
             NavigationLink {
-                LeeoMemberCardView<DalbitSpec>().leeoStyle(.dalbit)
+                LeeoMemberCardView<DalbitSpec>(plan) {
+                    SubscriptionView().environmentObject(subscriptionManager)
+                }
+                .leeoStyle(.dalbit)
             } label: {
                 row(grade)
             }

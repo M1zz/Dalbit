@@ -1059,8 +1059,10 @@ extension AudioEngineManager {
             }
             // 파일마다 포맷이 다르다(대부분 44.1kHz, 몇은 24 · 48kHz). 처음 연결한 포맷에 묶어 두면
             // 다른 배경음으로 넘어갈 때 재생기와 파일의 포맷이 어긋난다 — 다르면 이어 붙인다.
+            // 막 붙인 재생기의 기본 포맷이 44.1kHz 스테레오라 포맷만 보면 첫 연결을 건너뛰고, 이어지지 않은 채 재생하다 죽는다.
             if let format = backgroundAudioFile?.processingFormat,
-               backgroundPlayer.outputFormat(forBus: 0) != format {
+               engine.outputConnectionPoints(for: backgroundPlayer, outputBus: 0).isEmpty
+                || backgroundPlayer.outputFormat(forBus: 0) != format {
                 backgroundPlayer.stop()
                 engine.disconnectNodeOutput(backgroundPlayer)
                 engine.disconnectNodeOutput(backgroundVolumeEffect)

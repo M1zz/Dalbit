@@ -20,6 +20,7 @@ PROJECT="Dalbit.xcodeproj"
 # 시뮬레이터는 **가장 최신 iOS 런타임의 iPhone** 으로 고른다.
 # `grep iPhone | head -1` 로 고르면 구버전 런타임 기기가 먼저 잡혀
 # "Unable to find a destination matching..." (exit 70) 로 죽는다.
+# iPhone Duo 는 뒤로 가기 버튼이 옆에 있어 일반 아이폰 기준의 화면 테스트가 헛짚는다 — 뺀다.
 DEST_ID="$(xcrun simctl list devices available --json | python3 -c '
 import json, re, sys
 best = None
@@ -29,7 +30,7 @@ for runtime, devices in json.load(sys.stdin)["devices"].items():
         continue
     version = (int(m.group(1)), int(m.group(2)))
     for d in devices:
-        if d.get("isAvailable") and "iPhone" in d.get("name", ""):
+        if d.get("isAvailable") and "iPhone" in d.get("name", "") and "Duo" not in d["name"]:
             if best is None or version > best[0]:
                 best = (version, d["udid"])
 print(best[1] if best else "")

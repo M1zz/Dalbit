@@ -168,7 +168,7 @@
 ## 무료 음원 확장 + v4.0.3 - 완료 (2026-07-13)
 - [x] 무료 카테고리 2개 → 5개 확장 (물방울·싱잉볼 + 새소리·빗소리·앰비언트, ASMR만 프리미엄 유지) — SubscriptionManager.freeCategories
 - [x] MARKETING_VERSION 4.0.1 → 4.0.3 (빌드번호 4 유지)
-- [x] RELEASE_NOTES_4.0.3.md 작성 (한/영 App Store용)
+- [x] notes/RELEASE_NOTES_4.0.3.md 작성 (한/영 App Store용)
 - [x] 시뮬레이터 빌드 검증 (BUILD SUCCEEDED)
 
 ## 무료 사용 코드 (개발자용 프로모션) - 완료 (2026-07-13)
@@ -219,7 +219,7 @@
 ## v4.0.4 릴리즈 - 완료 (2026-07-14)
 - [x] MARKETING_VERSION 4.0.3 → 4.0.4 (Debug/Release 둘 다)
 - [x] CURRENT_PROJECT_VERSION(빌드번호) 4 → 5 (새 바이너리 업로드용)
-- [x] RELEASE_NOTES_4.0.4.md 작성 (한/영 App Store용): 미디 음원 3곡·배경음악 프리뷰·효과음 끄기·위성 조정
+- [x] notes/RELEASE_NOTES_4.0.4.md 작성 (한/영 App Store용): 미디 음원 3곡·배경음악 프리뷰·효과음 끄기·위성 조정
 - [ ] (수동) 아카이브·업로드 후 App Store Connect 제출
 
 ## 인앱 피드백(CloudKit) + 호흡·위성 조정 + v4.0.5 - 완료 (2026-07-19)
@@ -232,7 +232,7 @@
 - [x] 로컬라이제이션 19키(ko/en) + L.Feedback 키 추가
 - [x] 달 호흡을 공명 호흡 연구에 맞춤: 분당 6회(반주기 5초, 0.1Hz), 진폭 ±3.25%→±1.5%로 더 미묘하게
 - [x] 위성 흰색 방지: 채도 하한↑(0.35~0.62)·명도 상한↓(0.52~0.82) — 어떤 달 색에서도 쨍한 흰 톤 없음
-- [x] MARKETING_VERSION 4.0.4→4.0.5, 빌드번호 5→6, RELEASE_NOTES_4.0.5.md 작성
+- [x] MARKETING_VERSION 4.0.4→4.0.5, 빌드번호 5→6, notes/RELEASE_NOTES_4.0.5.md 작성
 - [x] 시뮬레이터 빌드 검증 (BUILD SUCCEEDED)
 - [ ] (수동) CloudKit Dashboard: Feedback 레코드 타입 확인, World=create만 허용, admin 역할(read/write)+개발자 userRecordName 등록, 스키마 Production 배포
 - [ ] (수동) Xcode Signing & Capabilities에서 iCloud 컨테이너가 프로비저닝에 반영되는지 실기기 확인

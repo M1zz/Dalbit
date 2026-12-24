@@ -949,6 +949,7 @@ struct SettingsView: View {
 
             trailing()
         }
+        .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, DS.Spacing.lg)
         .padding(.vertical, DS.Spacing.sm)
         .contentShape(Rectangle())

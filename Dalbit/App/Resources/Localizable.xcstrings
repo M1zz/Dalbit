@@ -121,7 +121,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Støtte og info"
+            "value" : "Hjelp og info"
           }
         },
         "nl" : {
@@ -174,7 +174,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "バックグラウンド音楽"
+            "value" : "BGM"
           }
         },
         "zh-Hans" : {
@@ -502,7 +502,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klang hinzufügen"
+            "value" : "Sound hinzufügen"
           }
         },
         "fr" : {
@@ -669,7 +669,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Na mixagem"
+            "value" : "Na mistura"
           }
         },
         "th" : {
@@ -705,7 +705,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Miksauksessa"
+            "value" : "Yhdistelmässä nyt"
           }
         },
         "id" : {
@@ -916,7 +916,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hodiny strávené s Dalbit: %lld"
+            "value" : "Hodiny strávené s Dalbitem: %lld"
           }
         },
         "da" : {
@@ -1042,7 +1042,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit ile şimdiye kadar %lld saat geçirdin"
+            "value" : "Dalbit ile şimdiye kadar %lld saat geçirdiniz"
           }
         },
         "vi" : {
@@ -1794,7 +1794,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@分"
+            "value" : "%@m"
           }
         },
         "en-GB" : {
@@ -1812,43 +1812,43 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@分"
+            "value" : "%@m"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@m"
+            "value" : "%@ м"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ min"
+            "value" : "%@ m"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ Min."
+            "value" : "%@ m"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ min"
+            "value" : "%@ m"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ min"
+            "value" : "%@ m"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@m"
+            "value" : "%@ min"
           }
         },
         "th" : {
@@ -1860,37 +1860,37 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ phút"
+            "value" : "%@ m"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ min"
+            "value" : "%@ m"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ min."
+            "value" : "%@ m"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@λ"
+            "value" : "%@ μ."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ min"
+            "value" : "%@ m"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ mnt"
+            "value" : "%@ m"
           }
         },
         "nb" : {
@@ -1908,19 +1908,19 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ min"
+            "value" : "%@ m"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ min"
+            "value" : "%@ m"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ dk"
+            "value" : "%@ m"
           }
         }
       }
@@ -4380,7 +4380,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πατήστε δύο φορές για να ανοίξει ο πλήρης player"
+            "value" : "Πατήστε δύο φορές για να ανοίξει η πλήρης οθόνη αναπαραγωγής"
           }
         },
         "fi" : {
@@ -4618,7 +4618,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Играть"
+            "value" : "Воспроизвести"
           }
         },
         "es" : {
@@ -5208,7 +5208,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "移除圖層"
+            "value" : "移除音層"
           }
         },
         "ru" : {
@@ -5232,13 +5232,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Retirer la couche"
+            "value" : "Retirer ce son"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rimuovi livello"
+            "value" : "Rimuovi questo suono"
           }
         },
         "pt-BR" : {
@@ -5894,7 +5894,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "De maan zwelt aan en zakt weer weg in een cyclus van tien seconden: zes ademhalingen per minuut. Onderzoek laat zien dat de hartslagvariabiliteit dan het hoogst is en het parasympathische zenuwstelsel actief wordt bij vijf tot zeven ademhalingen per minuut. De beweging is bewust bijna onzichtbaar: je hoeft niet mee te ademen, je ademhaling vertraagt **zonder dat je het merkt**."
+            "value" : "De maan wordt heel subtiel groter en weer kleiner, in een cyclus van tien seconden: zes keer per minuut. Onderzoek laat zien dat bij vijf tot zeven ademhalingen per minuut de hartslagvariabiliteit het hoogst is en het parasympathische zenuwstelsel actief wordt. De beweging is bewust bijna onzichtbaar: je hoeft niet mee te ademen, je ademhaling vertraagt **zonder dat je het merkt**."
           }
         },
         "pl" : {
@@ -6102,7 +6102,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "計時器結束時若聲音突然停止，那一瞬間的寂靜反而會把人驚醒。所以我們讓聲音在結束前就慢慢淡出，切換曲目時也是一樣。"
+            "value" : "計時器結束時若聲音突然停止，那一瞬間的寂靜反而會把人驚醒。所以我們讓聲音在結束前就慢慢淡出，切換聲音時也是一樣。"
           }
         },
         "ru" : {
@@ -6901,7 +6901,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Protože ji pozorujete v noci"
+            "value" : "Protože se na displej díváte v noci"
           }
         },
         "da" : {
@@ -7115,7 +7115,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Your sound names never leave"
+            "value" : "Your sound names are never sent"
           }
         },
         "ja" : {
@@ -7133,7 +7133,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Your sound names never leave"
+            "value" : "Your sound names are never sent"
           }
         },
         "zh-Hans" : {
@@ -8009,7 +8009,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "You'll see it next time you're on the home screen"
+            "value" : "You'll see it next time you're on the main screen"
           }
         },
         "ja" : {
@@ -8027,7 +8027,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "You'll see it next time you're on the home screen"
+            "value" : "You'll see it next time you're on the main screen"
           }
         },
         "zh-Hans" : {
@@ -8039,7 +8039,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "下次回到主畫面時會再顯示"
+            "value" : "下次回到首頁時會再顯示"
           }
         },
         "ru" : {
@@ -8057,7 +8057,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du siehst es beim nächsten Mal auf dem Startbildschirm"
+            "value" : "Du siehst es, wenn du das nächste Mal zum Hauptbildschirm gehst"
           }
         },
         "fr" : {
@@ -8069,13 +8069,13 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lo vedrai la prossima volta che torni alla schermata Home"
+            "value" : "Lo vedrai la prossima volta che torni alla schermata principale"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Você verá na próxima vez que voltar à tela inicial"
+            "value" : "Você verá na próxima vez que voltar à tela principal do app"
           }
         },
         "th" : {
@@ -8087,7 +8087,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mình sẽ cho bạn xem lại khi bạn trở về màn hình chính"
+            "value" : "Lần tới bạn quay lại trang chính của Dalbit, chúng tôi sẽ cho bạn xem lại"
           }
         },
         "cs" : {
@@ -8117,7 +8117,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kamu akan melihatnya lagi saat berada di layar utama"
+            "value" : "Kamu akan melihatnya lagi saat kembali ke halaman utama Dalbit"
           }
         },
         "nb" : {
@@ -8129,7 +8129,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Je ziet het de volgende keer op het beginscherm"
+            "value" : "Je ziet het zodra je teruggaat naar het hoofdscherm"
           }
         },
         "pl" : {
@@ -8808,13 +8808,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "· Enregistrez un mix qui vous plaît : la nuit suivante, un seul toucher suffit.\n· Les sons se superposent : pluie, gouttes d’eau et piano, par exemple.\n· Au-delà du volume, réglez l’intervalle des gouttes et la hauteur des sons.\n· Le minuteur de sommeil retire le son pour vous."
+            "value" : "· Enregistrez un mix qui vous plaît : la nuit suivante, une seule pression suffit.\n· Les sons se superposent : pluie, gouttes d’eau et piano, par exemple.\n· Au-delà du volume, réglez l’intervalle des gouttes et la hauteur des sons.\n· Le minuteur de sommeil retire le son pour vous."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "· Salva un mix che ti piace e la sera dopo basta un tocco.\n· I suoni si sovrappongono: pioggia, gocce d’acqua e pianoforte.\n· Oltre al volume, regoli ogni quanto cadono le gocce e quanto è acuto il suono.\n· Il timer del sonno porta via il suono al posto tuo."
+            "value" : "· Salva un mix che ti piace e la sera dopo basta un tocco.\n· I suoni si sovrappongono: pioggia, gocce d’acqua e pianoforte.\n· Oltre al volume, regoli ogni quanto cadono le gocce e quanto è acuto il suono.\n· A spegnere il suono ci pensa il timer del sonno."
           }
         },
         "pt-BR" : {
@@ -8862,13 +8862,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "· Simpan campuran favoritmu, dan malam berikutnya cukup satu ketukan.\n· Suara bisa ditumpuk — hujan, tetesan air, dan piano.\n· Selain volume, kamu bisa mengatur seberapa sering tetesan jatuh dan setinggi apa posisinya.\n· Timer tidur yang menyingkirkan suara untukmu."
+            "value" : "· Simpan campuran favoritmu, dan malam berikutnya cukup satu ketukan.\n· Suara bisa ditumpuk — hujan, tetesan air, dan piano.\n· Selain volume, kamu bisa mengatur seberapa sering tetesan jatuh dan setinggi apa nadanya.\n· Timer tidur yang menyingkirkan suara untukmu."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "· Lagre en miks du liker, så er det ett trykk neste natt.\n· Lydene kan legges i lag – regn, vanndråper og piano.\n· Ved siden av volum kan du justere hvor ofte dråpene faller og hvor høyt lydene ligger.\n· Søvntimeren tar bort lyden for deg."
+            "value" : "· Lagre en miks du liker, så er det ett trykk neste kveld.\n· Lydene kan legges i lag – regn, vanndråper og piano.\n· Ved siden av volum kan du justere hvor ofte dråpene faller og hvor høyt lydene ligger.\n· Søvntimeren tar bort lyden for deg."
           }
         },
         "nl" : {
@@ -9178,7 +9178,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Białego szumu jest aż nadto. Problemem nigdy nie była ich liczba, tylko **czas potrzebny, by znaleźć ten jeden dla siebie**. Przewijasz listę, sprawdzasz kilkadziesiąt nagrań, w końcu trafiasz na coś dobrego, a następnej nocy zaczynasz od nowa.\n\nDalbit powstał, by przerwać to błędne koło. Zamiast szukać, tworzysz, a to, co stworzysz, zostaje."
+            "value" : "Białego szumu jest aż nadto. Problemem nigdy nie była jego ilość, tylko **czas potrzebny, by znaleźć ten jeden dla siebie**. Przewijasz listę, sprawdzasz kilkadziesiąt nagrań, w końcu trafiasz na coś dobrego, a następnej nocy zaczynasz od nowa.\n\nDalbit powstał, by przerwać to błędne koło. Zamiast szukać, tworzysz, a to, co stworzysz, zostaje."
           }
         },
         "sv" : {
@@ -9386,7 +9386,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Будильник «%1$@»%2$@, %3$@"
+            "value" : "Будильник %1$@%2$@, %3$@"
           }
         },
         "es" : {
@@ -11746,7 +11746,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "수면타이머"
+            "value" : "수면 타이머"
           }
         },
         "en-GB" : {
@@ -12122,7 +12122,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klokke"
+            "value" : "Klokkeklang"
           }
         },
         "el" : {
@@ -12146,7 +12146,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klokke"
+            "value" : "Klokkeklang"
           }
         },
         "nl" : {
@@ -12164,7 +12164,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klocka"
+            "value" : "Klockklang"
           }
         },
         "tr" : {
@@ -12408,7 +12408,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chim cu gáy"
+            "value" : "Chim cúc cu"
           }
         },
         "cs" : {
@@ -12468,7 +12468,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Guguklu saat"
+            "value" : "Guguk kuşu"
           }
         }
       }
@@ -12938,7 +12938,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "티베탄 볼"
+            "value" : "티벳 싱잉볼"
           }
         },
         "en-GB" : {
@@ -12986,7 +12986,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Campana tibetana"
+            "value" : "Ciotola tibetana"
           }
         },
         "pt-BR" : {
@@ -13016,7 +13016,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tibetansk skål"
+            "value" : "Tibetansk klangskål"
           }
         },
         "el" : {
@@ -13040,7 +13040,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tibetansk skål"
+            "value" : "Tibetansk klangskål"
           }
         },
         "nl" : {
@@ -13058,7 +13058,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tibetansk skål"
+            "value" : "Tibetansk klangskål"
           }
         },
         "tr" : {
@@ -13427,7 +13427,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Répète : %@"
+            "value" : "Répétition : %@"
           }
         },
         "it" : {
@@ -15102,7 +15102,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bright"
+            "value" : "Lys"
           }
         },
         "el" : {
@@ -15543,7 +15543,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Minimalistický drón"
+            "value" : "Minimalistický dron"
           }
         },
         "da" : {
@@ -15698,7 +15698,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Brain massage"
+            "value" : "Hjernemassage"
           }
         },
         "el" : {
@@ -15847,7 +15847,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Glow"
+            "value" : "Glød"
           }
         },
         "el" : {
@@ -15895,7 +15895,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Glow"
+            "value" : "Işıltı"
           }
         }
       }
@@ -17039,13 +17039,13 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvid støj"
+            "value" : "Tv-støj"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Λευκός θόρυβος"
+            "value" : "Παράσιτα τηλεόρασης"
           }
         },
         "fi" : {
@@ -17081,7 +17081,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vitt brus"
+            "value" : "Tv-brus"
           }
         },
         "tr" : {
@@ -20466,7 +20466,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klar"
+            "value" : "Tydelig"
           }
         },
         "el" : {
@@ -20490,7 +20490,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klar"
+            "value" : "Tydelig"
           }
         },
         "nl" : {
@@ -20508,7 +20508,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klar"
+            "value" : "Tydlig"
           }
         },
         "tr" : {
@@ -22373,7 +22373,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tasti ambient"
+            "value" : "Tastiere ambient"
           }
         },
         "pt-BR" : {
@@ -22784,13 +22784,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "铃声"
+            "value" : "铃音"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "鈴聲"
+            "value" : "鈴音"
           }
         },
         "ru" : {
@@ -22820,7 +22820,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Campanello"
+            "value" : "Campanella"
           }
         },
         "pt-BR" : {
@@ -22850,7 +22850,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klokke"
+            "value" : "Klokkeklang"
           }
         },
         "el" : {
@@ -22892,13 +22892,13 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klocka"
+            "value" : "Klockklang"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zil"
+            "value" : "Çan"
           }
         }
       }
@@ -23148,7 +23148,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dyb skål"
+            "value" : "Dyb klang"
           }
         },
         "el" : {
@@ -23166,7 +23166,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mangkuk Dalam"
+            "value" : "Gema Dalam"
           }
         },
         "nb" : {
@@ -23190,7 +23190,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Djup skål"
+            "value" : "Djup klang"
           }
         },
         "tr" : {
@@ -23297,7 +23297,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kraftig skål"
+            "value" : "Kraftig klang"
           }
         },
         "el" : {
@@ -23315,7 +23315,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mangkuk Nyaring"
+            "value" : "Gema Kuat"
           }
         },
         "nb" : {
@@ -23339,7 +23339,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stark skål"
+            "value" : "Stark klang"
           }
         },
         "tr" : {
@@ -23881,7 +23881,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chim cu gáy"
+            "value" : "Chim cúc cu"
           }
         },
         "cs" : {
@@ -23941,7 +23941,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Guguk"
+            "value" : "Guguk kuşu"
           }
         }
       }
@@ -23958,7 +23958,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "空間"
+            "value" : "何もない空間"
           }
         },
         "ko" : {
@@ -24072,7 +24072,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Leeg"
+            "value" : "Lege ruimte"
           }
         },
         "pl" : {
@@ -24137,7 +24137,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Фокус"
+            "value" : "Концентрация"
           }
         },
         "es" : {
@@ -25043,7 +25043,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Meditations-Pad"
+            "value" : "Meditationssound"
           }
         },
         "fr" : {
@@ -25055,7 +25055,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pad per meditare"
+            "value" : "Tappeto sonoro per meditare"
           }
         },
         "pt-BR" : {
@@ -25091,13 +25091,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pad διαλογισμού"
+            "value" : "Συνθεσάιζερ διαλογισμού"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Meditaatiopadi"
+            "value" : "Meditaatiosyntikka"
           }
         },
         "id" : {
@@ -25115,7 +25115,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Meditatiepad"
+            "value" : "Meditatieklank"
           }
         },
         "pl" : {
@@ -25133,7 +25133,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Meditasyon pad'i"
+            "value" : "Meditasyon synth sesi"
           }
         }
       }
@@ -25329,7 +25329,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Труба"
+            "value" : "Вода в трубе"
           }
         },
         "es" : {
@@ -25538,7 +25538,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rain maker"
+            "value" : "Ραβδί βροχής"
           }
         },
         "fi" : {
@@ -26068,7 +26068,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "閃亮鈴聲"
+            "value" : "閃亮鈴音"
           }
         },
         "ru" : {
@@ -26396,7 +26396,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Campana tibetana"
+            "value" : "Ciotola tibetana"
           }
         },
         "pt-BR" : {
@@ -27022,7 +27022,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vanddråbe"
+            "value" : "Vanddråber"
           }
         },
         "el" : {
@@ -27046,7 +27046,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vanndråpe"
+            "value" : "Vanndråper"
           }
         },
         "nl" : {
@@ -27314,7 +27314,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přehrál zvuk"
+            "value" : "Zvuk přehrán"
           }
         },
         "da" : {
@@ -28661,13 +28661,13 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Afspil kun baggrundsmusik"
+            "value" : "Afspil kun baggrundsmusik (uden vanddråber, fugle m.m.)"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αναπαραγωγή μόνο της μουσικής υποβάθρου"
+            "value" : "Αναπαραγωγή μόνο της μουσικής υποβάθρου (χωρίς σταγόνες, πουλιά κ.ά.)"
           }
         },
         "fi" : {
@@ -28679,7 +28679,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Putar musik latar saja"
+            "value" : "Putar musik latar saja (tanpa tetesan air, burung, dll.)"
           }
         },
         "nb" : {
@@ -28703,7 +28703,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Spela bara bakgrundsmusik"
+            "value" : "Spela bara bakgrundsmusik (utan vattendroppar, fåglar m.m.)"
           }
         },
         "tr" : {
@@ -29138,7 +29138,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alleen geluiden die je als favoriet hebt gemarkeerd, komen aan bod"
+            "value" : "Alleen geluiden die je als favoriet hebt bewaard door de maan ingedrukt te houden, spelen om de beurt"
           }
         },
         "pl" : {
@@ -29889,7 +29889,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przesuń w górę, by włączyć wyłącznik czasowy"
+            "value" : "Przesuń w górę, by ustawić wyłącznik czasowy"
           }
         },
         "sv" : {
@@ -29948,7 +29948,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Коснитесь — играть / пауза"
+            "value" : "Коснитесь — воспроизведение / пауза"
           }
         },
         "es" : {
@@ -31700,7 +31700,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Calm your mind with comfortable rain sounds"
+            "value" : "Calm your mind with soothing rain"
           }
         },
         "ja" : {
@@ -31718,7 +31718,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Calm your mind with comfortable rain sounds"
+            "value" : "Calm your mind with soothing rain"
           }
         },
         "zh-Hans" : {
@@ -31849,7 +31849,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Relaxing evening recommendations"
+            "value" : "For a relaxing evening"
           }
         },
         "ja" : {
@@ -31867,7 +31867,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Relaxing evening recommendations"
+            "value" : "For a relaxing evening"
           }
         },
         "zh-Hans" : {
@@ -31891,7 +31891,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para una tarde tranquila"
+            "value" : "Para una noche tranquila"
           }
         },
         "de" : {
@@ -32147,7 +32147,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fresh morning recommendations"
+            "value" : "For a fresh morning"
           }
         },
         "ja" : {
@@ -32165,7 +32165,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fresh morning recommendations"
+            "value" : "For a fresh morning"
           }
         },
         "zh-Hans" : {
@@ -32636,7 +32636,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld resultados"
+            "value" : "Resultados: %lld"
           }
         },
         "de" : {
@@ -32660,7 +32660,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld encontrados"
+            "value" : "Resultados: %lld"
           }
         },
         "th" : {
@@ -32690,7 +32690,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld αποτελέσματα"
+            "value" : "Αποτελέσματα: %lld"
           }
         },
         "fi" : {
@@ -34727,7 +34727,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Des gouttes d’eau sur la pluie, du piano par-dessus. Réglez chaque volume et l’intervalle des gouttes, enregistrez une fois : dès la nuit suivante, un seul toucher suffit."
+            "value" : "Des gouttes d’eau sur la pluie, du piano par-dessus. Réglez chaque volume et l’intervalle des gouttes, enregistrez une fois : dès la nuit suivante, une seule pression suffit."
           }
         },
         "it" : {
@@ -34787,7 +34787,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vanndråper over regnet, piano over det igjen. Still inn volumet og hvor ofte dråpene faller, lagre én gang – så er det ett trykk fra neste natt."
+            "value" : "Vanndråper over regnet, piano over det igjen. Still inn volumet og hvor ofte dråpene faller, lagre én gang – så er det ett trykk fra neste kveld."
           }
         },
         "nl" : {
@@ -34954,7 +34954,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lägg ljuden i lager\ntill ditt eget"
+            "value" : "Lägg ljuden i lager\noch skapa ditt eget"
           }
         },
         "tr" : {
@@ -35156,7 +35156,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Создано для того,\nчто будет после засыпания"
+            "value" : "Мы подумали и о том,\nчто будет, когда вы уснёте"
           }
         },
         "es" : {
@@ -35174,7 +35174,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pensée pour\nl’après-endormissement"
+            "value" : "Conçue pour le moment\noù vous dormez déjà"
           }
         },
         "it" : {
@@ -35246,7 +35246,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pomyślany\no tym, co po zaśnięciu"
+            "value" : "Stworzony z myślą\no tym, co po zaśnięciu"
           }
         },
         "sv" : {
@@ -35329,7 +35329,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tocca la luna, scorrila, tienila premuta. Subito dopo ti mostreremo come si fa."
+            "value" : "Tocca la luna, falla scorrere, tienila premuta. Subito dopo ti mostreremo come si fa."
           }
         },
         "pt-BR" : {
@@ -36342,7 +36342,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "圖層 %d：%@"
+            "value" : "音層 %d：%@"
           }
         },
         "ru" : {
@@ -36366,13 +36366,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Couche %d : %@"
+            "value" : "Son %d : %@"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Livello %d: %@"
+            "value" : "Suono %d: %@"
           }
         },
         "pt-BR" : {
@@ -36461,7 +36461,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Position Adjust"
+            "value" : "Adjust Position"
           }
         },
         "ja" : {
@@ -36479,7 +36479,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Position Adjust"
+            "value" : "Adjust Position"
           }
         },
         "zh-Hans" : {
@@ -36944,7 +36944,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Фокус"
+            "value" : "Концентрация"
           }
         },
         "es" : {
@@ -37898,7 +37898,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cozy Lo-Fi"
+            "value" : "Ζεστό lo-fi"
           }
         },
         "fi" : {
@@ -38732,7 +38732,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Фокус в кафе"
+            "value" : "Концентрация в кафе"
           }
         },
         "es" : {
@@ -39292,7 +39292,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cave Explore"
+            "value" : "Cave Exploration"
           }
         },
         "ja" : {
@@ -39310,7 +39310,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cave Explore"
+            "value" : "Cave Exploration"
           }
         },
         "zh-Hans" : {
@@ -39406,7 +39406,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hulefarten"
+            "value" : "Huleutforsking"
           }
         },
         "nl" : {
@@ -39441,7 +39441,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Urban rain with birdsong atmosphere"
+            "value" : "City rain mingled with birdsong"
           }
         },
         "ja" : {
@@ -39459,7 +39459,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Urban rain with birdsong atmosphere"
+            "value" : "City rain mingled with birdsong"
           }
         },
         "zh-Hans" : {
@@ -40037,7 +40037,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enhance concentration with soft white noise and ambient"
+            "value" : "Sharpen your focus with soft white noise and ambient sounds"
           }
         },
         "ja" : {
@@ -40055,7 +40055,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enhance concentration with soft white noise and ambient"
+            "value" : "Sharpen your focus with soft white noise and ambient sounds"
           }
         },
         "zh-Hans" : {
@@ -40222,7 +40222,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Глубокий фокус"
+            "value" : "Глубокая концентрация"
           }
         },
         "es" : {
@@ -40276,7 +40276,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dyb fokus"
+            "value" : "Dybt fokus"
           }
         },
         "el" : {
@@ -40300,7 +40300,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dyp fokus"
+            "value" : "Dypt fokus"
           }
         },
         "nl" : {
@@ -40318,7 +40318,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Djup fokus"
+            "value" : "Djupt fokus"
           }
         },
         "tr" : {
@@ -40449,7 +40449,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rolig ekko fra en hule og vanndråper gir dyp søvn"
+            "value" : "Rolige ekko fra en hule og vanndråper for dyp søvn"
           }
         },
         "nl" : {
@@ -40508,7 +40508,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "深度安眠"
+            "value" : "深度好眠"
           }
         },
         "zh-Hant" : {
@@ -41229,7 +41229,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Purify your mind with the clear sound of singing bowl"
+            "value" : "Clear your mind with the pure tone of a singing bowl"
           }
         },
         "ja" : {
@@ -41247,7 +41247,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Purify your mind with the clear sound of singing bowl"
+            "value" : "Clear your mind with the pure tone of a singing bowl"
           }
         },
         "zh-Hans" : {
@@ -41527,7 +41527,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Relaxing rest with sink sounds like rain and echoes"
+            "value" : "Unwind to a running sink that sounds like rain, with soft echoes"
           }
         },
         "ja" : {
@@ -41545,7 +41545,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Relaxing rest with sink sounds like rain and echoes"
+            "value" : "Unwind to a running sink that sounds like rain, with soft echoes"
           }
         },
         "zh-Hans" : {
@@ -41617,13 +41617,13 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvile med en vask, der lyder som regn, og ekkoer"
+            "value" : "Slap af til lyden af en køkkenvask, der minder om regn, med ekko"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χαλαρωτική ανάπαυση με ήχους νεροχύτη, σαν βροχή και ηχώ"
+            "value" : "Χαλαρωτική ανάπαυση με αντήχηση και ήχο νεροχύτη που θυμίζει βροχή"
           }
         },
         "fi" : {
@@ -41778,7 +41778,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sateen uni"
+            "value" : "Uneen sateen äänellä"
           }
         },
         "id" : {
@@ -41825,7 +41825,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Relax with gentle rain sounds outside the window"
+            "value" : "Relax to gentle rain falling outside the window"
           }
         },
         "ja" : {
@@ -41843,7 +41843,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Relax with gentle rain sounds outside the window"
+            "value" : "Relax to gentle rain falling outside the window"
           }
         },
         "zh-Hans" : {
@@ -41915,7 +41915,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slap af til blid regn udenfor vinduet"
+            "value" : "Slap af til blid regn uden for vinduet"
           }
         },
         "el" : {
@@ -42326,7 +42326,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chants dans la forêt de printemps"
+            "value" : "Chants d’oiseaux dans la forêt de printemps"
           }
         },
         "it" : {
@@ -42421,7 +42421,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A good environment for studying with lo-fi music"
+            "value" : "Just right for studying with lo-fi music"
           }
         },
         "ja" : {
@@ -42439,7 +42439,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A good environment for studying with lo-fi music"
+            "value" : "Just right for studying with lo-fi music"
           }
         },
         "zh-Hans" : {
@@ -43202,7 +43202,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Фокус за клавиатурой"
+            "value" : "Концентрация за клавиатурой"
           }
         },
         "es" : {
@@ -43327,7 +43327,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "물속에서 느끼는 고요한 화이트노이즈"
+            "value" : "물속에서 느끼는 고요한 백색소음"
           }
         },
         "en-GB" : {
@@ -43613,7 +43613,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Undisturbed sleep with deep, uniform white noise"
+            "value" : "Deep, even white noise for undisturbed sleep"
           }
         },
         "ja" : {
@@ -43631,7 +43631,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Undisturbed sleep with deep, uniform white noise"
+            "value" : "Deep, even white noise for undisturbed sleep"
           }
         },
         "zh-Hans" : {
@@ -43774,7 +43774,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "화이트노이즈 수면"
+            "value" : "백색소음 수면"
           }
         },
         "en-GB" : {
@@ -43864,7 +43864,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Valkoisen kohinan uni"
+            "value" : "Uneen valkoisella kohinalla"
           }
         },
         "id" : {
@@ -43911,7 +43911,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Relax body and mind with water drops and singing bowl"
+            "value" : "Relax body and mind with water drops and a singing bowl"
           }
         },
         "ja" : {
@@ -43929,7 +43929,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Relax body and mind with water drops and singing bowl"
+            "value" : "Relax body and mind with water drops and a singing bowl"
           }
         },
         "zh-Hans" : {
@@ -44043,7 +44043,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vattendroppar och klangskål som slappnar av kropp och själ"
+            "value" : "Vattendroppar och klangskål som får kropp och själ att slappna av"
           }
         },
         "tr" : {
@@ -44299,7 +44299,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ambient rumlyd, der blidt driver forbi"
+            "value" : "Ambient fra rummet, der blidt driver forbi"
           }
         },
         "el" : {
@@ -44329,7 +44329,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Een kosmische sfeer die zachtjes voorbij drijft"
+            "value" : "Een kosmische sfeer die zachtjes voorbijdrijft"
           }
         },
         "pl" : {
@@ -44454,7 +44454,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Space Ambient I"
+            "value" : "Διαστημικό ambient I"
           }
         },
         "fi" : {
@@ -44597,7 +44597,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ambient rumlyd, der flyder som svagt stjernelys"
+            "value" : "Ambient fra rummet, der flyder som svagt stjernelys"
           }
         },
         "el" : {
@@ -44752,7 +44752,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Space Ambient II"
+            "value" : "Διαστημικό ambient II"
           }
         },
         "fi" : {
@@ -44895,7 +44895,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ambient rumlyd, der synker ned i en stille afgrund"
+            "value" : "Ambient fra rummet, der synker ned i en stille afgrund"
           }
         },
         "el" : {
@@ -44943,7 +44943,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sessiz bir uçuruma batan bir uzay ambient'i"
+            "value" : "Sessiz derinliklere dalan bir uzay ambient'i"
           }
         }
       }
@@ -45050,7 +45050,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Space Ambient III"
+            "value" : "Διαστημικό ambient III"
           }
         },
         "fi" : {
@@ -45288,7 +45288,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Космос, кино II"
+            "value" : "Космическое кино II"
           }
         },
         "es" : {
@@ -45348,13 +45348,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Space Cinematic II"
+            "value" : "Κινηματογραφικό διάστημα II"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avaruuselokuva II"
+            "value" : "Elokuvallinen avaruus II"
           }
         },
         "id" : {
@@ -45378,7 +45378,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kosmiczny filmowy II"
+            "value" : "Kosmiczne kino II"
           }
         },
         "sv" : {
@@ -45390,7 +45390,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uzay sinematik II"
+            "value" : "Sinematik uzay II"
           }
         }
       }
@@ -45491,7 +45491,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En filmisk rumlyd, farvet af følelse"
+            "value" : "Filmisk lyd fra rummet, farvet af følelse"
           }
         },
         "el" : {
@@ -45515,7 +45515,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Filmatisk romlyd fylt av følelser"
+            "value" : "Filmatisk lyd fra verdensrommet, fylt av følelser"
           }
         },
         "nl" : {
@@ -45586,7 +45586,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Космос, кино III"
+            "value" : "Космическое кино III"
           }
         },
         "es" : {
@@ -45646,13 +45646,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Space Cinematic III"
+            "value" : "Κινηματογραφικό διάστημα III"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avaruuselokuva III"
+            "value" : "Elokuvallinen avaruus III"
           }
         },
         "id" : {
@@ -45676,7 +45676,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kosmiczny filmowy III"
+            "value" : "Kosmiczne kino III"
           }
         },
         "sv" : {
@@ -45688,7 +45688,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uzay sinematik III"
+            "value" : "Sinematik uzay III"
           }
         }
       }
@@ -45789,7 +45789,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Filmisk, vidtstrakt ambient rumlyd"
+            "value" : "Filmisk, vidtstrakt ambient fra rummet"
           }
         },
         "el" : {
@@ -45884,7 +45884,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Космос, кино"
+            "value" : "Космическое кино"
           }
         },
         "es" : {
@@ -45944,13 +45944,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Space Cinematic"
+            "value" : "Κινηματογραφικό διάστημα"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avaruuselokuva"
+            "value" : "Elokuvallinen avaruus"
           }
         },
         "id" : {
@@ -45974,7 +45974,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kosmiczny filmowy"
+            "value" : "Kosmiczne kino"
           }
         },
         "sv" : {
@@ -45986,7 +45986,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uzay sinematik"
+            "value" : "Sinematik uzay"
           }
         }
       }
@@ -46087,7 +46087,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dybe, fjerne toner fra det yderste rum"
+            "value" : "Dybe, fjerne toner fra rummets dyb"
           }
         },
         "el" : {
@@ -46111,7 +46111,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dype, fjerne bassturer fra det ytterste rommet"
+            "value" : "Dype, fjerne basstoner fra verdensrommets dyp"
           }
         },
         "nl" : {
@@ -46236,7 +46236,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dybt rum"
+            "value" : "Rummets dyb"
           }
         },
         "el" : {
@@ -46260,7 +46260,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dypt rom"
+            "value" : "Verdensrommets dyp"
           }
         },
         "nl" : {
@@ -46683,7 +46683,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En rytmisk rumlyd som at kredse om en planet"
+            "value" : "Rytmisk lyd fra rummet, som at kredse om en planet"
           }
         },
         "el" : {
@@ -46707,7 +46707,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rytmisk romlyd som kretser rundt en planet"
+            "value" : "Rytmisk lyd fra verdensrommet, som kretser rundt en planet"
           }
         },
         "nl" : {
@@ -46719,13 +46719,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rytmiczny dźwięk, jakbyś krążył wokół planety"
+            "value" : "Rytmiczny kosmiczny dźwięk niczym krążenie wokół planety"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rytmiskt rymdljud som en bana runt en planet"
+            "value" : "Rytmiskt rymdljud, som att kretsa runt en planet"
           }
         },
         "tr" : {
@@ -47279,7 +47279,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ambient rumlyd, strøget af en varm solvind"
+            "value" : "Ambient fra rummet, strøget af en varm solvind"
           }
         },
         "el" : {
@@ -47595,7 +47595,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suasana gelap yang dibalut kehampaan tanpa ujung"
+            "value" : "Suasana gelap yang menyelimuti kehampaan tanpa ujung"
           }
         },
         "nb" : {
@@ -47607,7 +47607,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Een donkere sfeer, gehuld in eindeloze leegte"
+            "value" : "Een donkere sfeer die eindeloze leegte omhult"
           }
         },
         "pl" : {
@@ -47875,7 +47875,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rolig ambient rumlyd, der møder dig, når du åbner appen"
+            "value" : "Rolig ambient fra rummet, der møder dig, når du åbner appen"
           }
         },
         "el" : {
@@ -48083,7 +48083,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nights played"
+            "value" : "Days listened"
           }
         },
         "ja" : {
@@ -48101,7 +48101,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nights played"
+            "value" : "Days listened"
           }
         },
         "zh-Hans" : {
@@ -48119,19 +48119,19 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ночей со звуком"
+            "value" : "Дней со звуком"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Noches con sonido"
+            "value" : "Días con sonido"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nächte mit Sound"
+            "value" : "Tage mit Sound"
           }
         },
         "fr" : {
@@ -48149,37 +48149,37 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Noites com som"
+            "value" : "Dias com som"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "คืนที่เปิดฟัง"
+            "value" : "วันที่เปิดฟัง"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Số đêm bạn đã nghe"
+            "value" : "Số ngày bạn đã nghe"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Noci se zvukem"
+            "value" : "Dny se zvukem"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nætter med lyd"
+            "value" : "Dage med lyd"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Νύχτες με ήχο"
+            "value" : "Ημέρες με ήχο"
           }
         },
         "fi" : {
@@ -48191,31 +48191,31 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Malam memutar"
+            "value" : "Hari mendengarkan"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Netter med lyd"
+            "value" : "Dager med lyd"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nachten afgespeeld"
+            "value" : "Dagen met geluid"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Noce z dźwiękiem"
+            "value" : "Dni z dźwiękiem"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nätter med ljud"
+            "value" : "Dagar med ljud"
           }
         },
         "tr" : {
@@ -48230,9 +48230,21 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld days"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld days"
+                }
+              }
+            }
           }
         },
         "ja" : {
@@ -48248,9 +48260,21 @@
           }
         },
         "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld days"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld days"
+                }
+              }
+            }
           }
         },
         "zh-Hans" : {
@@ -48272,15 +48296,39 @@
           }
         },
         "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld días"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld día"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld días"
+                }
+              }
+            }
           }
         },
         "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld Tage"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Tag"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Tage"
+                }
+              }
+            }
           }
         },
         "fr" : {
@@ -48296,9 +48344,21 @@
           }
         },
         "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld dias"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dia"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dias"
+                }
+              }
+            }
           }
         },
         "th" : {
@@ -48316,19 +48376,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld dní"
+            "value" : "Dny: %lld"
           }
         },
         "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld dage"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dag"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dage"
+                }
+              }
+            }
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld ημέρες"
+            "value" : "%lld ημ."
           }
         },
         "fi" : {
@@ -48344,15 +48416,39 @@
           }
         },
         "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld dager"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dag"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dager"
+                }
+              }
+            }
           }
         },
         "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld dagen"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dag"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dagen"
+                }
+              }
+            }
           }
         },
         "pl" : {
@@ -48362,9 +48458,21 @@
           }
         },
         "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld dagar"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dag"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dagar"
+                }
+              }
+            }
           }
         },
         "tr" : {
@@ -49639,7 +49747,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ouvido à noite"
+            "value" : "Reproduções à noite"
           }
         },
         "th" : {
@@ -49979,7 +50087,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beruntun saat ini"
+            "value" : "Hari mendengarkan beruntun"
           }
         },
         "nb" : {
@@ -50018,9 +50126,21 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld times"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld time"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld times"
+                }
+              }
+            }
           }
         },
         "ja" : {
@@ -50036,9 +50156,21 @@
           }
         },
         "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld times"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld time"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld times"
+                }
+              }
+            }
           }
         },
         "zh-Hans" : {
@@ -50056,13 +50188,25 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld раз"
+            "value" : "%lld×"
           }
         },
         "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld veces"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld vez"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld veces"
+                }
+              }
+            }
           }
         },
         "de" : {
@@ -50080,13 +50224,25 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld volte"
+            "value" : "%lld×"
           }
         },
         "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld vezes"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld vez"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld vezes"
+                }
+              }
+            }
           }
         },
         "th" : {
@@ -50108,15 +50264,27 @@
           }
         },
         "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld gange"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld gang"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld gange"
+                }
+              }
+            }
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld φορές"
+            "value" : "%lld×"
           }
         },
         "fi" : {
@@ -50132,9 +50300,21 @@
           }
         },
         "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld ganger"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld gang"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ganger"
+                }
+              }
+            }
           }
         },
         "nl" : {
@@ -50150,9 +50330,21 @@
           }
         },
         "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld gånger"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld gång"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld gånger"
+                }
+              }
+            }
           }
         },
         "tr" : {
@@ -50587,7 +50779,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Binnenkort"
+            "value" : "Geplande functies"
           }
         },
         "pl" : {
@@ -50914,7 +51106,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VoiceOver reads every sound and button in a sensible order."
+            "value" : "VoiceOver will read every sound and button in a sensible order."
           }
         },
         "ja" : {
@@ -50932,7 +51124,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VoiceOver reads every sound and button in a sensible order."
+            "value" : "VoiceOver will read every sound and button in a sensible order."
           }
         },
         "zh-Hans" : {
@@ -50956,7 +51148,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VoiceOver lee todos los sonidos y botones, sin saltarse ninguno y en un orden lógico."
+            "value" : "VoiceOver leerá todos los sonidos y botones, sin saltarse ninguno y en un orden lógico."
           }
         },
         "de" : {
@@ -50968,19 +51160,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VoiceOver lit chaque son et chaque bouton, dans un ordre logique."
+            "value" : "VoiceOver lira chaque son et chaque bouton, dans un ordre logique."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VoiceOver legge ogni suono e ogni pulsante, nell’ordine giusto."
+            "value" : "VoiceOver leggerà ogni suono e ogni pulsante, nell’ordine giusto."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O VoiceOver lê todos os sons e botões, em uma ordem que faz sentido."
+            "value" : "O VoiceOver lerá todos os sons e botões, em uma ordem que faz sentido."
           }
         },
         "th" : {
@@ -51040,7 +51232,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VoiceOver czyta wszystkie dźwięki i przyciski, w sensownej kolejności."
+            "value" : "VoiceOver odczyta wszystkie dźwięki i przyciski w sensownej kolejności."
           }
         },
         "sv" : {
@@ -51212,7 +51404,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Screens stay readable and tidy at the very largest text sizes."
+            "value" : "Screens will stay readable and tidy at the very largest text sizes."
           }
         },
         "ja" : {
@@ -51230,7 +51422,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Screens stay readable and tidy at the very largest text sizes."
+            "value" : "Screens will stay readable and tidy at the very largest text sizes."
           }
         },
         "zh-Hans" : {
@@ -51248,13 +51440,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Даже при самом крупном размере шрифта экраны остаются аккуратными и читаемыми."
+            "value" : "Даже при самом крупном размере шрифта экраны останутся аккуратными и читаемыми."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Las pantallas se ven bien y se leen con facilidad incluso con el tamaño de letra más grande."
+            "value" : "Las pantallas se verán bien y se leerán con facilidad incluso con el tamaño de letra más grande."
           }
         },
         "de" : {
@@ -51266,19 +51458,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les écrans restent lisibles et bien rangés, même avec la plus grande taille de texte."
+            "value" : "Les écrans resteront lisibles et bien rangés, même avec la plus grande taille de texte."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le schermate restano ordinate e leggibili anche con la dimensione del testo più grande."
+            "value" : "Le schermate resteranno ordinate e leggibili anche con la dimensione del testo più grande."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "As telas continuam legíveis e organizadas até no maior tamanho de texto."
+            "value" : "As telas continuarão legíveis e organizadas até no maior tamanho de texto."
           }
         },
         "th" : {
@@ -51338,7 +51530,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ekrany pozostają czytelne i uporządkowane nawet przy największym rozmiarze tekstu."
+            "value" : "Ekrany pozostaną czytelne i uporządkowane nawet przy największym rozmiarze tekstu."
           }
         },
         "sv" : {
@@ -51522,7 +51714,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "대비 높이기를 켜면 어두운 화면에서도 글자와 단추가 또렷해져요."
+            "value" : "대비 증가를 켜면 어두운 화면에서도 글자와 단추가 또렷해져요."
           }
         },
         "en-GB" : {
@@ -51540,13 +51732,13 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "開啟「提高對比」後，即使在深色畫面上，文字與按鈕也會更清楚。"
+            "value" : "開啟「增加對比」後，即使在深色畫面上，文字與按鈕也會更清楚。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "С включённым повышенным контрастом текст и кнопки на тёмных экранах видны чётче."
+            "value" : "Если включить «Увеличение контрастности», текст и кнопки на тёмных экранах станут чётче."
           }
         },
         "es" : {
@@ -51582,7 +51774,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เมื่อเปิดเพิ่มคอนทราสต์ ตัวอักษรและปุ่มบนหน้าจอมืดจะชัดขึ้น"
+            "value" : "เมื่อเปิดเพิ่มความต่างระดับสี ตัวอักษรและปุ่มบนหน้าจอมืดจะชัดขึ้น"
           }
         },
         "vi" : {
@@ -51594,13 +51786,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se zapnutým Zvýšeným kontrastem budou text a tlačítka na tmavých obrazovkách výraznější."
+            "value" : "Když zapnete Zvýšit kontrast, jsou text a tlačítka na tmavých obrazovkách výraznější."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Med Øg kontrast slået til træder tekst og knapper tydeligere frem på de mørke skærme."
+            "value" : "Med Forøg kontrast slået til træder tekst og knapper tydeligere frem på de mørke skærme."
           }
         },
         "el" : {
@@ -51618,7 +51810,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Saat Tingkatkan Kontras aktif, teks dan tombol lebih menonjol di layar gelap."
+            "value" : "Saat Tambah Kontras aktif, teks dan tombol lebih menonjol di layar gelap."
           }
         },
         "nb" : {
@@ -51636,7 +51828,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przy włączonym zwiększonym kontraście tekst i przyciski na ciemnych ekranach są wyraźniejsze."
+            "value" : "Przy włączonej opcji Zwiększ kontrast tekst i przyciski na ciemnych ekranach są wyraźniejsze."
           }
         },
         "sv" : {
@@ -51671,7 +51863,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "움직임 줄이기"
+            "value" : "동작 줄이기"
           }
         },
         "en-GB" : {
@@ -51743,7 +51935,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Omezení pohybu"
+            "value" : "Omezit pohyb"
           }
         },
         "da" : {
@@ -51785,7 +51977,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ograniczenie ruchu"
+            "value" : "Redukuj ruch"
           }
         },
         "sv" : {
@@ -51820,7 +52012,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "움직임 줄이기를 켜면 별과 혜성 같은 화면 효과가 차분해져요."
+            "value" : "동작 줄이기를 켜면 별과 혜성 같은 화면 효과가 차분해져요."
           }
         },
         "en-GB" : {
@@ -51892,7 +52084,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se zapnutým Omezením pohybu se efekty jako plynoucí hvězdy a komety zklidní."
+            "value" : "Když zapnete Omezit pohyb, efekty jako plynoucí hvězdy a komety se zklidní."
           }
         },
         "da" : {
@@ -51934,19 +52126,19 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przy włączonym ograniczaniu ruchu efekty, takie jak dryfujące gwiazdy i komety, stają się spokojniejsze."
+            "value" : "Przy włączonej opcji Redukuj ruch efekty, takie jak dryfujące gwiazdy i komety, stają się spokojniejsze."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Med Minska rörelser på blir effekter som stjärnor och kometer lugnare."
+            "value" : "Med Minska rörelse på blir effekter som stjärnor och kometer lugnare."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hareketi Azalt açıkken kayan yıldızlar ve kuyruklu yıldızlar gibi ekran efektleri sakinleşir."
+            "value" : "Hareketi Azalt açıkken yıldızlar ve kuyruklu yıldızlar gibi ekran efektleri sakinleşir."
           }
         }
       }
@@ -52106,7 +52298,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "On iPad with a keyboard, play and pause sounds with keys."
+            "value" : "On iPad with a keyboard, you'll be able to play and pause sounds with keys."
           }
         },
         "ja" : {
@@ -52124,7 +52316,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "On iPad with a keyboard, play and pause sounds with keys."
+            "value" : "On iPad with a keyboard, you'll be able to play and pause sounds with keys."
           }
         },
         "zh-Hans" : {
@@ -52142,13 +52334,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "На iPad с клавиатурой звук можно включать и выключать клавишами."
+            "value" : "На iPad с клавиатурой звук можно будет включать и выключать клавишами."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En un iPad con teclado, reproduce y pausa los sonidos con las teclas."
+            "value" : "En un iPad con teclado, podrás reproducir y pausar los sonidos con las teclas."
           }
         },
         "de" : {
@@ -52160,19 +52352,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sur iPad avec un clavier, lancez et arrêtez les sons avec des touches."
+            "value" : "Sur iPad avec un clavier, vous pourrez lancer et arrêter les sons à l’aide des touches."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Su iPad con una tastiera, avvii e metti in pausa i suoni con i tasti."
+            "value" : "Su iPad con una tastiera, potrai avviare e fermare i suoni con i tasti."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No iPad com teclado, reproduza e pause os sons com as teclas."
+            "value" : "No iPad com teclado, você poderá reproduzir e pausar os sons com as teclas."
           }
         },
         "th" : {
@@ -52190,7 +52382,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Na iPadu s klávesnicí můžete zvuky spouštět a zastavovat klávesami."
+            "value" : "Na iPadu s klávesnicí budete moci zvuk zapínat a vypínat klávesami."
           }
         },
         "da" : {
@@ -52232,7 +52424,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Na iPadzie z klawiaturą możesz odtwarzać i wstrzymywać dźwięki klawiszami."
+            "value" : "Na iPadzie z klawiaturą włączysz i wyłączysz dźwięk klawiszami."
           }
         },
         "sv" : {
@@ -52440,7 +52632,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit заговорит и на других языках — не только на корейском и английском."
+            "value" : "Dalbit говорит и на других языках — не только на корейском и английском."
           }
         },
         "es" : {
@@ -52464,7 +52656,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit sarà disponibile in più lingue, non solo coreano e inglese."
+            "value" : "Dalbit è disponibile in più lingue, non solo coreano e inglese."
           }
         },
         "pt-BR" : {
@@ -52488,13 +52680,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit si budete moci zapnout i v dalších jazycích."
+            "value" : "Dalbit můžete používat i v dalších jazycích, nejen v korejštině a angličtině."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Brug Dalbit på flere sprog, ikke kun koreansk, engelsk og japansk."
+            "value" : "Brug Dalbit på flere sprog, ikke kun koreansk og engelsk."
           }
         },
         "el" : {
@@ -52530,7 +52722,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit będzie dostępny w jeszcze większej liczbie języków, nie tylko po koreańsku i angielsku."
+            "value" : "Dalbit jest dostępny w większej liczbie języków, nie tylko po koreańsku i angielsku."
           }
         },
         "sv" : {
@@ -53036,13 +53228,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подарите Dalbit Pro близким или друзьям, которым трудно уснуть."
+            "value" : "Вы сможете подарить Dalbit Pro близким или друзьям, которым трудно уснуть."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Regala Dalbit Pro a un amigo o familiar que necesite dormir mejor."
+            "value" : "Podrás regalar Dalbit Pro a un amigo o familiar al que le cueste dormir."
           }
         },
         "de" : {
@@ -53054,19 +53246,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Offrez Dalbit Pro à un proche qui dort mal."
+            "value" : "Vous pourrez offrir Dalbit Pro à un proche qui dort mal."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Regala Dalbit Pro a un familiare o a un amico che dorme male."
+            "value" : "Potrai regalare Dalbit Pro a un familiare o a un amico che dorme male."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dê o Dalbit Pro a um amigo ou familiar que precise dormir melhor."
+            "value" : "Você poderá dar o Dalbit Pro a um amigo ou familiar com dificuldade para dormir."
           }
         },
         "th" : {
@@ -53084,7 +53276,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Darujte Dalbit Pro příbuznému nebo příteli, který špatně spí."
+            "value" : "Dalbit Pro budete moci darovat příbuznému nebo příteli, který špatně spí."
           }
         },
         "da" : {
@@ -53126,7 +53318,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Podaruj Dalbit Pro bliskiej osobie, której przydałby się lepszy sen."
+            "value" : "Podarujesz Dalbit Pro bliskiej osobie, której trudno zasnąć."
           }
         },
         "sv" : {
@@ -53227,7 +53419,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget Màn hình chính"
+            "value" : "Tiện ích Màn hình chính"
           }
         },
         "cs" : {
@@ -53245,13 +53437,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget στην Αρχική οθόνη"
+            "value" : "Widget οθόνης Αφετηρίας"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Koti-näytön widget"
+            "value" : "Koti-valikon widget"
           }
         },
         "id" : {
@@ -53275,7 +53467,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widżet na ekranie początkowym"
+            "value" : "Widżet na ekranie głównym"
           }
         },
         "sv" : {
@@ -53287,7 +53479,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ana Ekran widget'ı"
+            "value" : "Ana Ekran araç takımı"
           }
         }
       }
@@ -53298,7 +53490,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Play your sounds right from the Home Screen without opening the app."
+            "value" : "You'll be able to play your sounds right from the Home Screen without opening the app."
           }
         },
         "ja" : {
@@ -53316,7 +53508,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Play your sounds right from the Home Screen without opening the app."
+            "value" : "You'll be able to play your sounds right from the Home Screen without opening the app."
           }
         },
         "zh-Hans" : {
@@ -53340,7 +53532,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reproduce tus sonidos desde la pantalla de inicio sin abrir la app."
+            "value" : "Podrás reproducir tus sonidos desde la pantalla de inicio sin abrir la app."
           }
         },
         "de" : {
@@ -53352,19 +53544,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lancez vos sons depuis l’écran d’accueil, sans ouvrir l’app."
+            "value" : "Vous pourrez lancer vos sons depuis l’écran d’accueil, sans ouvrir l’app."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avvia i tuoi suoni direttamente dalla schermata Home, senza aprire l’app."
+            "value" : "Potrai avviare i tuoi suoni direttamente dalla schermata Home, senza aprire l’app."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toque seus sons direto da Tela de Início, sem abrir o app."
+            "value" : "Você poderá tocar seus sons direto da Tela de Início, sem abrir o app."
           }
         },
         "th" : {
@@ -53394,13 +53586,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Παίξτε τους ήχους σας κατευθείαν από την Αρχική οθόνη χωρίς να ανοίξετε την εφαρμογή."
+            "value" : "Παίξτε τους ήχους σας κατευθείαν από την Οθόνη Αφετηρίας χωρίς να ανοίξετε την εφαρμογή."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toista omia ääniäsi suoraan Koti-näytöltä avaamatta sovellusta."
+            "value" : "Toista omia ääniäsi suoraan Koti-valikosta avaamatta sovellusta."
           }
         },
         "id" : {
@@ -53424,7 +53616,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Włączaj swoje dźwięki prosto z ekranu początkowego, bez otwierania aplikacji."
+            "value" : "Włączaj swoje dźwięki prosto z ekranu głównego, bez otwierania aplikacji."
           }
         },
         "sv" : {
@@ -53585,7 +53777,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Siri ve Kısayollar"
+            "value" : "Siri ve Kestirmeler"
           }
         }
       }
@@ -53596,7 +53788,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ask Siri or run a shortcut to start your favorite sound."
+            "value" : "You'll be able to ask Siri or run a shortcut to start your favorite sound."
           }
         },
         "ja" : {
@@ -53614,7 +53806,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ask Siri or run a shortcut to start your favourite sound."
+            "value" : "You'll be able to ask Siri or run a shortcut to start your favourite sound."
           }
         },
         "zh-Hans" : {
@@ -53638,7 +53830,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Díselo a Siri o usa un atajo para poner tu sonido favorito al instante."
+            "value" : "Podrás pedírselo a Siri o usar un atajo para poner tu sonido favorito al instante."
           }
         },
         "de" : {
@@ -53650,19 +53842,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Demandez à Siri ou lancez un raccourci pour jouer votre son préféré."
+            "value" : "Vous pourrez lancer votre son préféré en le demandant à Siri ou avec un raccourci."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chiedi a Siri o usa un comando rapido per avviare il tuo suono preferito."
+            "value" : "Potrai avviare il tuo suono preferito chiedendolo a Siri o con un comando rapido."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Peça à Siri ou use um atalho para tocar seu som favorito."
+            "value" : "Você poderá pedir à Siri ou usar um atalho para tocar seu som favorito na hora."
           }
         },
         "th" : {
@@ -53734,7 +53926,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Siri'ye söyleyin ya da bir kısayol çalıştırın, en sevdiğiniz ses başlasın."
+            "value" : "Siri'ye söyleyin ya da bir kestirme çalıştırın, en sevdiğiniz ses başlasın."
           }
         }
       }
@@ -53894,7 +54086,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Your saved sounds follow you between iPhone and iPad."
+            "value" : "Your saved sounds will follow you between iPhone and iPad."
           }
         },
         "ja" : {
@@ -53912,7 +54104,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Your saved sounds follow you between iPhone and iPad."
+            "value" : "Your saved sounds will follow you between iPhone and iPad."
           }
         },
         "zh-Hans" : {
@@ -53936,7 +54128,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tus sonidos guardados te acompañan entre el iPhone y el iPad."
+            "value" : "Podrás usar los sonidos que creaste tanto en el iPhone como en el iPad."
           }
         },
         "de" : {
@@ -53948,19 +54140,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vos sons enregistrés vous suivent entre iPhone et iPad."
+            "value" : "Vos sons enregistrés vous suivront entre iPhone et iPad."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I tuoi suoni ti seguono tra iPhone e iPad."
+            "value" : "I tuoi suoni ti seguiranno tra iPhone e iPad."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seus sons salvos acompanham você entre iPhone e iPad."
+            "value" : "Você poderá usar os sons que criou tanto no iPhone quanto no iPad."
           }
         },
         "th" : {
@@ -54192,7 +54384,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Save the sounds you made to a file and bring them back anytime."
+            "value" : "You'll be able to save the sounds you made to a file and bring them back anytime."
           }
         },
         "ja" : {
@@ -54210,7 +54402,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Save the sounds you made to a file and bring them back anytime."
+            "value" : "You'll be able to save the sounds you made to a file and bring them back anytime."
           }
         },
         "zh-Hans" : {
@@ -54228,13 +54420,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сохраняйте свои звуки в файл и возвращайте их в любой момент."
+            "value" : "Свои звуки можно будет сохранить в файл и вернуть в любой момент."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Guarda en un archivo los sonidos que creaste y recupéralos cuando quieras."
+            "value" : "Podrás guardar en un archivo los sonidos que creaste y recuperarlos cuando quieras."
           }
         },
         "de" : {
@@ -54246,19 +54438,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enregistrez vos sons dans un fichier et retrouvez-les quand vous voulez."
+            "value" : "Vous pourrez enregistrer vos sons dans un fichier et les retrouver quand vous voudrez."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salva in un file i suoni che hai creato e ripristinali quando vuoi."
+            "value" : "Potrai salvare in un file i suoni che hai creato e ripristinarli quando vuoi."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salve os sons que você criou em um arquivo e restaure quando quiser."
+            "value" : "Você poderá salvar em um arquivo os sons que criou e restaurá-los quando quiser."
           }
         },
         "th" : {
@@ -54276,7 +54468,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uložte své zvuky do souboru a kdykoli je znovu načtěte."
+            "value" : "Své zvuky si budete moci uložit do souboru a kdykoli je znovu načíst."
           }
         },
         "da" : {
@@ -54318,7 +54510,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zapisz swoje dźwięki do pliku i przywróć je w dowolnej chwili."
+            "value" : "Zapiszesz swoje dźwięki do pliku i przywrócisz je w dowolnej chwili."
           }
         },
         "sv" : {
@@ -54490,7 +54682,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "On a foldable iPhone, use the big screen as two side-by-side panes."
+            "value" : "On a foldable iPhone, the big screen will split into two side-by-side panes."
           }
         },
         "ja" : {
@@ -54508,7 +54700,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "On a foldable iPhone, use the big screen as two side-by-side panes."
+            "value" : "On a foldable iPhone, the big screen will split into two side-by-side panes."
           }
         },
         "zh-Hans" : {
@@ -54526,13 +54718,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "На складном iPhone большой экран делится на две панели."
+            "value" : "На складном iPhone большой экран разделится на две панели."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En un iPhone plegable, aprovecha la pantalla grande dividida en dos paneles."
+            "value" : "En un iPhone plegable, podrás aprovechar la pantalla grande dividida en dos paneles."
           }
         },
         "de" : {
@@ -54544,19 +54736,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sur un iPhone pliable, le grand écran se divise en deux panneaux côte à côte."
+            "value" : "Sur un iPhone pliable, le grand écran se divisera en deux panneaux côte à côte."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Su un iPhone pieghevole, il grande schermo si divide in due riquadri affiancati."
+            "value" : "Su un iPhone pieghevole, il grande schermo si dividerà in due riquadri affiancati."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Em um iPhone dobrável, use a tela grande dividida em dois painéis lado a lado."
+            "value" : "Em um iPhone dobrável, você poderá usar a tela grande dividida em dois painéis lado a lado."
           }
         },
         "th" : {
@@ -54788,7 +54980,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Delete your saved sounds and listening history in the app whenever you want."
+            "value" : "You'll be able to delete your saved sounds and listening history in the app whenever you want."
           }
         },
         "ja" : {
@@ -54806,7 +54998,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Delete your saved sounds and listening history in the app whenever you want."
+            "value" : "You'll be able to delete your saved sounds and listening history in the app whenever you want."
           }
         },
         "zh-Hans" : {
@@ -54830,7 +55022,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Borra desde la app, cuando quieras, tus sonidos guardados y tu historial de escucha."
+            "value" : "Podrás borrar desde la app, cuando quieras, los sonidos que creaste y tu historial de escucha."
           }
         },
         "de" : {
@@ -54842,19 +55034,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Supprimez vos sons enregistrés et votre historique d’écoute depuis l’app, quand vous voulez."
+            "value" : "Vous pourrez supprimer vos sons enregistrés et votre historique d’écoute depuis l’app, quand vous voudrez."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quando vuoi, puoi eliminare dall’app i suoni creati e la cronologia di ascolto."
+            "value" : "Quando vorrai, potrai eliminare dall’app i suoni creati e la cronologia di ascolto."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apague seus sons salvos e o histórico de reprodução no app sempre que quiser."
+            "value" : "Você poderá apagar no app, quando quiser, os sons que criou e o histórico de reprodução."
           }
         },
         "th" : {
@@ -54872,7 +55064,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Své uložené zvuky i historii poslechu můžete v aplikaci kdykoli smazat."
+            "value" : "Své uložené zvuky i historii poslechu budete moci v aplikaci kdykoli smazat."
           }
         },
         "da" : {
@@ -55086,7 +55278,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "If the app closes while you’re making a sound, your picks and volumes are still there."
+            "value" : "If the app closes while you’re making a sound, your picks and volumes will still be there."
           }
         },
         "ja" : {
@@ -55104,7 +55296,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "If the app closes while you’re making a sound, your picks and volumes are still there."
+            "value" : "If the app closes while you’re making a sound, your picks and volumes will still be there."
           }
         },
         "zh-Hans" : {
@@ -55128,7 +55320,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si la app se cierra mientras creas un sonido, tus elecciones y volúmenes siguen ahí."
+            "value" : "Si la app se cierra mientras creas un sonido, tus elecciones y volúmenes seguirán ahí."
           }
         },
         "de" : {
@@ -55140,19 +55332,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si l’app se ferme pendant que vous créez un son, vos choix et vos volumes sont conservés."
+            "value" : "Si l’app se ferme pendant que vous créez un son, vos choix et vos volumes seront conservés."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se l’app si chiude mentre crei un suono, le tue scelte e i volumi restano al loro posto."
+            "value" : "Se l’app si chiude mentre crei un suono, le tue scelte e i volumi resteranno al loro posto."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se o app fechar enquanto você cria um som, suas escolhas e volumes continuam lá."
+            "value" : "Se o app fechar enquanto você cria um som, suas escolhas e volumes continuarão lá."
           }
         },
         "th" : {
@@ -55206,7 +55398,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sluit de app terwijl je een geluid maakt, dan staan je keuzes en volumes er nog."
+            "value" : "Ook als de app sluit terwijl je een geluid maakt, blijven je keuzes en volumes bewaard."
           }
         },
         "pl" : {
@@ -55265,7 +55457,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "儲存的聲音也帶上定時"
+            "value" : "儲存的聲音也帶上計時器"
           }
         },
         "ru" : {
@@ -55283,7 +55475,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Timer mit deinen Klängen speichern"
+            "value" : "Timer mit deinen Sounds speichern"
           }
         },
         "fr" : {
@@ -55331,7 +55523,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χρονόμετρο μαζί με τους ήχους σου"
+            "value" : "Χρονόμετρο μαζί με τους ήχους σας"
           }
         },
         "fi" : {
@@ -55355,13 +55547,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Timer opgeslagen bij je geluiden"
+            "value" : "Timer bewaard bij je geluiden"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Minutnik zapisany z dźwiękami"
+            "value" : "Wyłącznik czasowy zapisany z dźwiękami"
           }
         },
         "sv" : {
@@ -55373,7 +55565,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seslerinle kaydedilen zamanlayıcı"
+            "value" : "Seslerinizle kaydedilen zamanlayıcı"
           }
         }
       }
@@ -55384,7 +55576,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Save a sleep timer with each sound, so playing it starts the timer too."
+            "value" : "You'll be able to save a sleep timer with each sound, so playing it starts the timer too."
           }
         },
         "ja" : {
@@ -55402,7 +55594,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Save a sleep timer with each sound, so playing it starts the timer too."
+            "value" : "You'll be able to save a sleep timer with each sound, so playing it starts the timer too."
           }
         },
         "zh-Hans" : {
@@ -55414,43 +55606,43 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "為每個聲音一起儲存睡眠定時，播放時定時也會同時開始。"
+            "value" : "為每個聲音一併儲存睡眠計時器的時間，播放時計時器也會同時開始。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сохраняйте таймер сна для каждого звука — он запустится сразу при воспроизведении."
+            "value" : "Для каждого звука можно будет сохранить таймер сна — он запустится вместе со звуком."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Guarda un temporizador de sueño con cada sonido y se pondrá en marcha al reproducirlo."
+            "value" : "Podrás guardar un temporizador de sueño con cada sonido y se pondrá en marcha al reproducirlo."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Speichere zu jedem Klang einen Schlaftimer – beim Abspielen startet er gleich mit."
+            "value" : "Speichere zu jedem Sound eine Schlaf-Timer-Zeit – beim Abspielen startet der Timer gleich mit."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enregistrez une minuterie de sommeil avec chaque son : elle démarre dès que vous le lancez."
+            "value" : "Vous pourrez enregistrer un minuteur de sommeil avec chaque son : il démarrera en même temps que lui."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salva un timer per dormire con ogni suono: parte da solo quando lo riproduci."
+            "value" : "Potrai salvare un timer del sonno con ogni suono: partirà da solo quando lo riproduci."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salve um timer de sono com cada som, e ele começa junto quando você der play."
+            "value" : "Você poderá salvar um timer de sono com cada som, e ele começará junto quando você der play."
           }
         },
         "th" : {
@@ -55468,19 +55660,19 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ke každému zvuku si uložte časovač spánku – spustí se zároveň s přehráváním."
+            "value" : "Ke každému zvuku si budete moci uložit časovač spánku – spustí se zároveň s přehráváním."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gem en sovetimer med hver lyd, så starter den med det samme, når du afspiller den."
+            "value" : "Gem en søvntimer med hver lyd, så starter den med det samme, når du afspiller den."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αποθήκευσε χρονόμετρο ύπνου με κάθε ήχο, ώστε να ξεκινά μαζί όταν τον παίζεις."
+            "value" : "Αποθηκεύστε χρονόμετρο ύπνου με κάθε ήχο, ώστε να ξεκινά μαζί όταν τον παίζετε."
           }
         },
         "fi" : {
@@ -55498,19 +55690,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lagre en sovetimer med hver lyd, så starter den samtidig når du spiller av."
+            "value" : "Lagre en søvntimer med hver lyd, så starter den samtidig når du spiller av."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sla bij elk geluid een slaaptimer op, zodat die meteen start als je het afspeelt."
+            "value" : "Bewaar bij elk geluid een slaaptimer, zodat die meteen start als je het afspeelt."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zapisz minutnik snu przy każdym dźwięku – włączy się razem z nim."
+            "value" : "Przy każdym dźwięku zapiszesz wyłącznik czasowy – uruchomi się razem z nim."
           }
         },
         "sv" : {
@@ -55522,7 +55714,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Her sesle bir uyku zamanlayıcısı kaydet; sesi açtığında zamanlayıcı da başlasın."
+            "value" : "Her sesle bir uyku zamanlayıcısı kaydedin; sesi açtığınızda zamanlayıcı da başlasın."
           }
         }
       }
@@ -56016,7 +56208,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Время фокуса"
+            "value" : "Время концентрации"
           }
         },
         "es" : {
@@ -56153,13 +56345,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "冥想铃声"
+            "value" : "冥想铃音"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "冥想鈴聲"
+            "value" : "冥想鈴音"
           }
         },
         "ru" : {
@@ -56427,7 +56619,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nature Sound"
+            "value" : "Nature Sounds"
           }
         },
         "ja" : {
@@ -56445,7 +56637,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nature Sound"
+            "value" : "Nature Sounds"
           }
         },
         "zh-Hans" : {
@@ -56576,7 +56768,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rain Feeling"
+            "value" : "Rainy Mood"
           }
         },
         "ja" : {
@@ -56594,7 +56786,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rain Feeling"
+            "value" : "Rainy Mood"
           }
         },
         "zh-Hans" : {
@@ -56660,7 +56852,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pocit deště"
+            "value" : "Deštivá nálada"
           }
         },
         "da" : {
@@ -56702,7 +56894,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klimat deszczu"
+            "value" : "Deszczowy nastrój"
           }
         },
         "sv" : {
@@ -56898,7 +57090,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "安眠好帮手"
+            "value" : "好眠小帮手"
           }
         },
         "zh-Hant" : {
@@ -57125,7 +57317,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oma ääneni"
+            "value" : "Oma yhdistelmäni"
           }
         },
         "id" : {
@@ -57161,7 +57353,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sesim"
+            "value" : "Kendi karışımım"
           }
         }
       }
@@ -57184,7 +57376,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "동일한 파일명이 존재합니다.\n다른 파일이름으로 시도해보세요."
+            "value" : "같은 이름의 소리가 이미 있어요.\n다른 이름으로 다시 해 보세요."
           }
         },
         "en-GB" : {
@@ -57703,7 +57895,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Když s telefonem nepracujete, displej se pozvolna ztlumí"
+            "value" : "Když displej chvíli nepoužíváte, pozvolna se ztlumí"
           }
         },
         "da" : {
@@ -58329,7 +58521,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Støtte"
+            "value" : "Hjelp"
           }
         },
         "nl" : {
@@ -61881,7 +62073,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diagnostik for nedbrud og hængere"
+            "value" : "Diagnostik for nedbrud og fastfrysninger"
           }
         },
         "el" : {
@@ -62328,7 +62520,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hænger"
+            "value" : "Fastfrysning"
           }
         },
         "el" : {
@@ -64146,7 +64338,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geslapen"
+            "value" : "Ingeslapen"
           }
         },
         "pl" : {
@@ -65779,7 +65971,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Det denne installasjonen sender akkurat nå. Ingen nettverk er involvert."
+            "value" : "Det denne installasjonen sender akkurat nå. Ikke noe nettverk er involvert."
           }
         },
         "nl" : {
@@ -66160,13 +66352,13 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geschenkte Stunden, Schlaf-Sitzungen, Retention"
+            "value" : "Begleitete Schlafstunden, Schlaf-Sitzungen, Retention"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Heures offertes, sessions endormies, rétention"
+            "value" : "Heures de sommeil offertes, sessions endormies, rétention"
           }
         },
         "it" : {
@@ -66828,7 +67020,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bij “Slaapsessies” tellen nachten waarin de timer helemaal afliep of de app tijdens het afspelen langer dan 30 minuten werd afgesloten. Het is een schatting, geen slaapmeting."
+            "value" : "Bij “Slaapsessies” tellen nachten waarin de timer helemaal afliep of de app werd afgesloten nadat er langer dan 30 minuten geluid had gespeeld. Het is een schatting, geen slaapmeting."
           }
         },
         "pl" : {
@@ -70910,7 +71102,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "橘色是剛好卡在免費上限（10 個）的人，也就是升級優惠能觸及的族群。"
+            "value" : "橘色是剛好卡在免費上限（10 個）的人，也就是升級提示能觸及的族群。"
           }
         },
         "ru" : {
@@ -72007,7 +72199,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld lidí"
+            "value" : "Lidé: %lld"
           }
         },
         "da" : {
@@ -73229,7 +73421,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Samler inn (ekstern flagg ikke mottatt – standard)"
+            "value" : "Samler inn (eksternt flagg ikke mottatt – standard)"
           }
         },
         "nl" : {
@@ -73956,7 +74148,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Όχι σύνολα εφ' όρου ζωής, αλλά αν χρησιμοποιείται αυτή τη στιγμή."
+            "value" : "Όχι σύνολα εφ' όρου ζωής, αλλά αν χρησιμοποιείται **αυτή τη στιγμή**."
           }
         },
         "fi" : {
@@ -73980,7 +74172,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geen totalen over de hele looptijd: het gaat erom of het nu gebruikt wordt."
+            "value" : "Geen totalen over de hele looptijd: het gaat erom of de app **nu** gebruikt wordt."
           }
         },
         "pl" : {
@@ -75136,7 +75328,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "událostí"
+            "value" : "události"
           }
         },
         "da" : {
@@ -75285,7 +75477,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "zpětné vazby"
+            "value" : "zpětnou vazbu"
           }
         },
         "da" : {
@@ -75434,7 +75626,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "snímků instalací"
+            "value" : "snímky instalací"
           }
         },
         "da" : {
@@ -75994,13 +76186,13 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geschenkte Stunden gesamt"
+            "value" : "Begleitete Schlafstunden gesamt"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Total d’heures offertes"
+            "value" : "Total d’heures de sommeil offertes"
           }
         },
         "it" : {
@@ -77645,7 +77837,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tocca un ritmo oppure\ntrascina a sinistra o a destra per regolare"
+            "value" : "Batti un ritmo oppure\ntrascina a sinistra o a destra per regolare"
           }
         },
         "pt-BR" : {
@@ -78032,7 +78224,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Where is it heard?"
+            "value" : "Where is it coming from?"
           }
         },
         "ja" : {
@@ -78050,7 +78242,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Where is it heard?"
+            "value" : "Where is it coming from?"
           }
         },
         "zh-Hans" : {
@@ -78194,7 +78386,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lebenslangen Zugang kaufen"
+            "value" : "Dauerhaften Zugang kaufen"
           }
         },
         "el" : {
@@ -78266,7 +78458,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Levenslange toegang kopen"
+            "value" : "Toegang voor altijd kopen"
           }
         },
         "pl" : {
@@ -78337,7 +78529,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "すべての音は無料で聴けます\nProなら自分の音を無制限に保存できます"
+            "value" : "すべてのサウンドは無料で聴けます\nProならマイサウンドを無制限に保存できます"
           }
         },
         "ko" : {
@@ -78379,7 +78571,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle Klänge kannst du kostenlos hören\nMit Pro speicherst du eigene Klänge ohne Limit"
+            "value" : "Alle Sounds kannst du kostenlos hören\nMit Pro speicherst du eigene Sounds ohne Limit"
           }
         },
         "fr" : {
@@ -78469,7 +78661,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tüm sesler ücretsiz dinlenebilir\nPro ile kendi seslerini sınırsız kaydet"
+            "value" : "Tüm sesler ücretsiz dinlenebilir\nPro ile kendi seslerinizi sınırsız kaydedin"
           }
         }
       }
@@ -80901,7 +81093,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Неограниченно собственных звуков"
+            "value" : "Собственные звуки без ограничений"
           }
         },
         "es" : {
@@ -81080,7 +81272,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Assine o Pro"
+            "value" : "Fazer upgrade para o Pro"
           }
         },
         "th" : {
@@ -81795,7 +81987,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "часов"
+            "value" : "ч"
           }
         },
         "es" : {
@@ -81843,7 +82035,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "hodin"
+            "value" : "h"
           }
         },
         "da" : {
@@ -83023,7 +83215,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เริ่มจับเวลา"
+            "value" : "เริ่มตัวตั้งเวลา"
           }
         },
         "vi" : {
@@ -83309,7 +83501,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scorri verso il basso fino alla libreria, apri Impostazioni (ingranaggio) in alto a destra e disattiva gli effetti per ascoltare solo la musica di sottofondo."
+            "value" : "Scorri verso il basso per aprire la libreria, tocca Impostazioni (ingranaggio) in alto a destra e disattiva gli effetti per ascoltare solo la musica di sottofondo."
           }
         },
         "pt-BR" : {
@@ -84229,13 +84421,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "4 σπειροειδείς βραχίονες · κεντρική εξοχή"
+            "value" : "4 σπειροειδείς βραχίονες · κεντρικό εξόγκωμα"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "4 spiraalivartta · keskusumpu"
+            "value" : "4 spiraalihaaraa · keskuspullistuma"
           }
         },
         "id" : {
@@ -85547,7 +85739,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Måne"
+            "value" : "Månen"
           }
         },
         "nl" : {
@@ -85617,7 +85809,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Играть"
+            "value" : "Воспроизвести"
           }
         },
         "es" : {
@@ -87275,7 +87467,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alarme das %@ excluído."
+            "value" : "Alarme excluído: %@"
           }
         },
         "th" : {
@@ -87974,7 +88166,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lege in den Einstellungen eine Uhrzeit fest und du wirst an deinen letzten Klang erinnert. Tippe auf die Mitteilung, um ihn abzuspielen."
+            "value" : "Lege in den Einstellungen eine Uhrzeit fest und du wirst an deinen letzten Sound erinnert. Tippe auf die Mitteilung, um ihn abzuspielen."
           }
         },
         "el" : {
@@ -88010,7 +88202,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pilih waktu di Pengaturan, dan suara terakhir yang Anda dengar akan disarankan. Ketuk notifikasi untuk memutarnya."
+            "value" : "Pilih waktu di Pengaturan, dan suara terakhir yang kamu dengar akan disarankan. Ketuk notifikasi untuk memutarnya."
           }
         },
         "it" : {
@@ -88022,7 +88214,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "設定で時刻を決めておくと、最後に聴いた音をお知らせします。通知をタップするとすぐに流れます。"
+            "value" : "設定で時刻を決めておくと、最後に聴いたサウンドをお知らせします。通知をタップするとすぐに流れます。"
           }
         },
         "nb" : {
@@ -88572,7 +88764,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "無法開啟郵件 App，已為你拷貝 %@ 的地址。請貼到你使用的郵件 App 中。"
+            "value" : "無法開啟郵件 App，已為你拷貝地址 %@。請貼到你使用的郵件 App 中。"
           }
         },
         "ru" : {
@@ -89158,7 +89350,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "兑换码已生效，Pro 已解锁。"
+            "value" : "优惠码已生效，Pro 已解锁。"
           }
         },
         "zh-Hant" : {
@@ -89294,7 +89486,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klang"
+            "value" : "Sound"
           }
         },
         "el" : {
@@ -89436,7 +89628,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klang abspielen"
+            "value" : "Sound abspielen"
           }
         },
         "el" : {
@@ -89578,7 +89770,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Spielt den gewählten Klang ab."
+            "value" : "Spielt den gewählten Sound ab."
           }
         },
         "el" : {
@@ -89620,7 +89812,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Memutar suara pilihan Anda."
+            "value" : "Memutar suara pilihanmu."
           }
         },
         "it" : {
@@ -89680,7 +89872,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seçtiğin sesi çalar."
+            "value" : "Seçtiğiniz sesi çalar."
           }
         },
         "vi" : {
@@ -89720,7 +89912,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Welchen Klang?"
+            "value" : "Welchen Sound?"
           }
         },
         "el" : {
@@ -89862,7 +90054,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klang stoppen"
+            "value" : "Sound stoppen"
           }
         },
         "el" : {
@@ -90004,7 +90196,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Blendet den Klang langsam aus."
+            "value" : "Blendet den Sound langsam aus."
           }
         },
         "el" : {
@@ -90146,7 +90338,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klang abspielen"
+            "value" : "Sound abspielen"
           }
         },
         "el" : {
@@ -90294,7 +90486,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klang stoppen"
+            "value" : "Sound stoppen"
           }
         },
         "el" : {
@@ -90486,7 +90678,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Siri tanpa menyebut nama app"
+            "value" : "Siri tanpa menyebut nama aplikasi"
           }
         },
         "it" : {
@@ -90564,7 +90756,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "不说 App 名也能用 Siri"
+            "value" : "不说应用名称也能用 Siri"
           }
         },
         "zh-Hant" : {
@@ -90582,7 +90774,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Řekněte Siri i bez názvu aplikace a najde a pustí zvuky, které jste si vytvořili."
+            "value" : "Siri najde a pustí zvuky, které jste si vytvořili, i když neřeknete název aplikace."
           }
         },
         "da" : {
@@ -90594,7 +90786,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sag es Siri auch ohne App-Namen – sie findet deine eigenen Klänge und spielt sie sofort ab."
+            "value" : "Sag es Siri auch ohne App-Namen – sie findet deine eigenen Sounds und spielt sie sofort ab."
           }
         },
         "el" : {
@@ -90606,19 +90798,19 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ask Siri without saying the app name, and it finds and plays the sounds you made."
+            "value" : "Ask Siri without saying the app name, and it will find and play the sounds you made."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ask Siri without saying the app name, and it finds and plays the sounds you made."
+            "value" : "Ask Siri without saying the app name, and it will find and play the sounds you made."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pídeselo a Siri sin decir el nombre de la app y encontrará y pondrá los sonidos que creaste."
+            "value" : "Podrás pedírselo a Siri sin decir el nombre de la app y encontrará y pondrá los sonidos que creaste."
           }
         },
         "fi" : {
@@ -90630,13 +90822,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Demandez à Siri sans nommer l’app : elle trouve et lance les sons que vous avez créés."
+            "value" : "Même sans nommer l’app, Siri trouvera et lancera les sons que vous avez créés."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Minta Siri tanpa menyebut nama app, lalu Siri menemukan dan memutar suara buatanmu."
+            "value" : "Minta Siri tanpa menyebut nama aplikasi, lalu Siri menemukan dan memutar suara buatanmu."
           }
         },
         "it" : {
@@ -90666,31 +90858,31 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vraag het aan Siri zonder de appnaam en ze vindt en speelt de geluiden die je zelf hebt gemaakt."
+            "value" : "Vraag het Siri zonder de appnaam, dan vindt ze je eigen geluiden en speelt ze meteen af."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Poproś Siri bez podawania nazwy aplikacji, a znajdzie i włączy dźwięki, które stworzyłeś."
+            "value" : "Siri znajdzie i włączy Twoje własne dźwięki, nawet bez podawania nazwy aplikacji."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Peça à Siri sem dizer o nome do app e ela encontra e toca os sons que você criou."
+            "value" : "Você poderá pedir à Siri sem dizer o nome do app, e ela encontrará e tocará os sons que você criou."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Попросите Siri, не называя приложение, — она найдёт и включит созданные вами звуки."
+            "value" : "Siri найдёт и включит созданные вами звуки, даже если не называть приложение."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fråga Siri utan att säga appens namn, så hittar och spelar den ljuden du har skapat."
+            "value" : "Fråga Siri utan att säga appens namn, så hittar och spelar Siri ljuden du har skapat."
           }
         },
         "th" : {
@@ -90714,7 +90906,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "不用说 App 名称，Siri 也能找到你做的声音并立即播放。"
+            "value" : "不用说应用名称，Siri 也能找到你做的声音并立即播放。"
           }
         },
         "zh-Hant" : {
@@ -90744,7 +90936,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der Klang, der abgespielt wird – einer deiner eigenen oder ein mitgelieferter."
+            "value" : "Der Sound, der abgespielt wird – einer deiner eigenen oder ein mitgelieferter."
           }
         },
         "el" : {
@@ -91227,7 +91419,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wähle einen Klang"
+            "value" : "Wähle einen Sound"
           }
         },
         "fr" : {
@@ -91275,7 +91467,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Διάλεξε έναν ήχο"
+            "value" : "Διαλέξτε έναν ήχο"
           }
         },
         "fi" : {
@@ -91317,7 +91509,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Çalmak için bir ses seç"
+            "value" : "Çalmak için bir ses seçin"
           }
         }
       }
@@ -91376,7 +91568,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mitgelieferte Klänge"
+            "value" : "Mitgelieferte Sounds"
           }
         },
         "fr" : {
@@ -91626,19 +91818,19 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "일할 때 메뉴 막대에서 좋아하는 소리를 켜고 끄고 음량을 맞춰요."
+            "value" : "일할 때 메뉴 막대에서 좋아하는 소리를 켜고 끄고 볼륨을 맞춰요."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Turn your favorite sounds on and off and set the volume right from the menu bar while you work."
+            "value" : "You'll be able to turn your favorite sounds on and off and set the volume right from the menu bar while you work."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Turn your favourite sounds on and off and set the volume right from the menu bar while you work."
+            "value" : "You'll be able to turn your favourite sounds on and off and set the volume right from the menu bar while you work."
           }
         },
         "ja" : {
@@ -91662,13 +91854,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Включайте любимые звуки и меняйте громкость прямо из строки меню, пока работаете."
+            "value" : "Во время работы вы сможете включать и выключать любимые звуки и менять громкость прямо из строки меню."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activa y desactiva tus sonidos favoritos y ajusta el volumen desde la barra de menús mientras trabajas."
+            "value" : "Podrás activar y desactivar tus sonidos favoritos y ajustar el volumen desde la barra de menús mientras trabajas."
           }
         },
         "de" : {
@@ -91680,19 +91872,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activez vos sons préférés et réglez le volume depuis la barre des menus pendant que vous travaillez."
+            "value" : "Vous pourrez activer ou couper vos sons préférés et régler le volume depuis la barre des menus pendant que vous travaillez."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Accendi e spegni i tuoi suoni preferiti e regola il volume dalla barra dei menu mentre lavori."
+            "value" : "Potrai accendere e spegnere i tuoi suoni preferiti e regolare il volume dalla barra dei menu mentre lavori."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ligue e desligue seus sons favoritos e ajuste o volume na barra de menus enquanto trabalha."
+            "value" : "Você poderá ligar e desligar seus sons favoritos e ajustar o volume na barra de menus enquanto trabalha."
           }
         },
         "th" : {
@@ -91710,7 +91902,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Při práci zapínejte oblíbené zvuky a nastavujte hlasitost přímo z řádku nabídek."
+            "value" : "Při práci budete moci zapínat a vypínat oblíbené zvuky a měnit hlasitost přímo z řádku nabídek."
           }
         },
         "da" : {
@@ -91722,7 +91914,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Άναβε και σβήνε τους αγαπημένους σου ήχους και ρύθμισε την ένταση από τη γραμμή μενού ενώ δουλεύεις."
+            "value" : "Ανάβετε και σβήνετε τους αγαπημένους σας ήχους και ρυθμίζετε την ένταση από τη γραμμή μενού ενώ δουλεύετε."
           }
         },
         "fi" : {
@@ -91752,7 +91944,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Włączaj ulubione dźwięki i reguluj głośność prosto z paska menu podczas pracy."
+            "value" : "Podczas pracy włączysz i wyłączysz ulubione dźwięki oraz ustawisz głośność prosto z paska menu."
           }
         },
         "sv" : {
@@ -91764,7 +91956,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Çalışırken sevdiğin sesleri menü çubuğundan açıp kapat, sesini ayarla."
+            "value" : "Çalışırken sevdiğiniz sesleri menü çubuğundan açıp kapatın, sesini ayarlayın."
           }
         }
       }
@@ -91787,7 +91979,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diesen Klang habe ich nicht gefunden."
+            "value" : "Diesen Sound habe ich nicht gefunden."
           }
         },
         "el" : {
@@ -91841,7 +92033,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "その音が見つかりませんでした。"
+            "value" : "そのサウンドが見つかりませんでした。"
           }
         },
         "nb" : {
@@ -91930,7 +92122,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Spielt den gewählten Klang. Mit Minutenangabe wird er danach langsam ausgeblendet."
+            "value" : "Spielt den gewählten Sound. Mit Minutenangabe wird er danach langsam ausgeblendet."
           }
         },
         "el" : {
@@ -91966,13 +92158,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Joue le son choisi. Si vous indiquez des minutes, il s'estompe ensuite en douceur."
+            "value" : "Lit le son choisi. Si vous indiquez des minutes, il s'estompe ensuite en douceur."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Memutar suara pilihan Anda. Jika menit diatur, suara memelan perlahan setelah waktunya habis."
+            "value" : "Memutar suara pilihanmu. Jika menit diatur, suara mengecil perlahan lalu berhenti setelah waktunya habis."
           }
         },
         "it" : {
@@ -91984,7 +92176,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "選んだ音を流します。分を決めると、その時間のあとにゆっくり止まります。"
+            "value" : "選んだサウンドを再生します。分数を指定すると、その時間のあとにゆっくり止まります。"
           }
         },
         "nb" : {
@@ -91996,7 +92188,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Speelt het gekozen geluid af. Geef je minuten op, dan vervaagt het daarna langzaam."
+            "value" : "Speelt het gekozen geluid af. Geef je minuten op, dan sterft het daarna langzaam weg."
           }
         },
         "pl" : {
@@ -92032,7 +92224,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seçtiğin sesi çalar. Dakika belirlersen süre dolunca yavaşça kısılarak kapanır."
+            "value" : "Seçtiğiniz sesi çalar. Dakika belirlerseniz süre dolunca yavaşça kısılarak kapanır."
           }
         },
         "vi" : {
@@ -92067,13 +92259,13 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sovetimer (min)"
+            "value" : "Søvntimer (min)"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schlaftimer (Min.)"
+            "value" : "Schlaf-Timer (Min.)"
           }
         },
         "el" : {
@@ -92109,7 +92301,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Minuterie de sommeil (min)"
+            "value" : "Minuteur de sommeil (min)"
           }
         },
         "id" : {
@@ -92121,7 +92313,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Timer sonno (min)"
+            "value" : "Timer del sonno (min)"
           }
         },
         "ja" : {
@@ -92193,7 +92385,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "睡眠定時（分鐘）"
+            "value" : "睡眠計時器（分鐘）"
           }
         }
       }
@@ -92282,7 +92474,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Na deze tijd vervaagt het geluid en stopt het. Laat leeg om door te spelen."
+            "value" : "Na deze tijd sterft het geluid langzaam weg en stopt het. Laat leeg om door te spelen."
           }
         },
         "pl" : {
@@ -92318,7 +92510,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu süre dolunca ses yavaşça kısılıp durur. Çalmaya devam etmesi için boş bırak."
+            "value" : "Bu süre dolunca ses yavaşça kısılıp durur. Çalmaya devam etmesi için boş bırakın."
           }
         },
         "vi" : {
@@ -92395,7 +92587,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jouer ${sound}"
+            "value" : "Lire ${sound}"
           }
         },
         "id" : {
@@ -92782,13 +92974,13 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sovetimer"
+            "value" : "Søvntimer"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schlaftimer"
+            "value" : "Schlaf-Timer"
           }
         },
         "el" : {
@@ -92824,7 +93016,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Minuterie de sommeil"
+            "value" : "Minuteur de sommeil"
           }
         },
         "id" : {
@@ -92836,7 +93028,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Timer sonno"
+            "value" : "Timer del sonno"
           }
         },
         "ja" : {
@@ -92908,7 +93100,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "睡眠定時"
+            "value" : "睡眠計時器"
           }
         }
       }
@@ -92931,7 +93123,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Blendet den Klang nach den gewählten Minuten aus. Läuft nichts, wird der letzte Klang gespielt."
+            "value" : "Blendet den Sound nach den gewählten Minuten langsam aus. Läuft nichts, wird der letzte Sound gespielt."
           }
         },
         "el" : {
@@ -92973,7 +93165,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Memelankan suara setelah menit yang Anda atur. Jika tidak ada yang diputar, memutar suara terakhir."
+            "value" : "Mengecilkan suara perlahan lalu berhenti setelah menit yang kamu atur. Jika tidak ada yang diputar, memutar suara terakhir."
           }
         },
         "it" : {
@@ -92985,7 +93177,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "決めた分がたつと音をゆっくり止めます。音が止まっていれば最後に聞いた音を流します。"
+            "value" : "指定した分数がたつと、サウンドをゆっくり小さくして止めます。停止中なら、最後に聴いたサウンドを再生します。"
           }
         },
         "nb" : {
@@ -93033,7 +93225,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Belirlediğin dakikadan sonra sesi yavaşça kapatır. Hiçbir şey çalmıyorsa son sesi çalar."
+            "value" : "Belirlediğiniz dakikadan sonra sesi yavaşça kapatır. Hiçbir şey çalmıyorsa son sesi çalar."
           }
         },
         "vi" : {
@@ -93360,7 +93552,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Leer lassen, um den aktuell laufenden Klang zu verwenden."
+            "value" : "Leer lassen, um den aktuell laufenden Sound zu verwenden."
           }
         },
         "el" : {
@@ -93414,7 +93606,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "空欄なら、いま流れている音にタイマーをかけます。"
+            "value" : "空欄なら、いま流れているサウンドにタイマーをかけます。"
           }
         },
         "nb" : {
@@ -93462,7 +93654,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Şu an çalan ses için boş bırak."
+            "value" : "Zamanlayıcıyı şu an çalan sese kurmak için boş bırakın."
           }
         },
         "vi" : {
@@ -93688,7 +93880,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suara akan memelan dalam %lld menit."
+            "value" : "Suara akan mengecil perlahan lalu berhenti dalam %lld menit."
           }
         },
         "it" : {
@@ -93712,7 +93904,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Over %lld min vervaagt het geluid."
+            "value" : "Over %lld min sterft het geluid langzaam weg."
           }
         },
         "pl" : {
@@ -93783,13 +93975,13 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sovetimer"
+            "value" : "Søvntimer"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schlaftimer"
+            "value" : "Schlaf-Timer"
           }
         },
         "el" : {
@@ -93825,7 +94017,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Minuterie de sommeil"
+            "value" : "Minuteur de sommeil"
           }
         },
         "id" : {
@@ -93837,7 +94029,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Timer sonno"
+            "value" : "Timer del sonno"
           }
         },
         "ja" : {
@@ -93915,7 +94107,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "睡眠定時"
+            "value" : "睡眠計時器"
           }
         }
       }
@@ -93986,7 +94178,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Promemoria della nanna"
+            "value" : "Promemoria per dormire"
           }
         },
         "ja" : {
@@ -94093,7 +94285,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ώρα να χαλαρώσετε"
+            "value" : "Ώρα για ύπνο"
           }
         },
         "en" : {
@@ -94111,13 +94303,13 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hora de desconectar"
+            "value" : "Es hora de dormir"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aika rauhoittua"
+            "value" : "Aika mennä nukkumaan"
           }
         },
         "fr" : {
@@ -94171,7 +94363,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hora de desacelerar"
+            "value" : "Hora de dormir"
           }
         },
         "ru" : {
@@ -94195,7 +94387,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gevşeme vakti"
+            "value" : "Uyku vakti"
           }
         },
         "vi" : {
@@ -94344,7 +94536,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "“%@” eşliğinde uyumak için dokun."
+            "value" : "“%@” eşliğinde uyumak için dokunun."
           }
         },
         "vi" : {
@@ -94385,7 +94577,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Such dir einen Klang für heute Nacht aus und lass dich in den Schlaf tragen."
+            "value" : "Such dir einen Sound für heute Nacht aus und lass dich in den Schlaf tragen."
           }
         },
         "el" : {
@@ -94439,7 +94631,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "今夜聴く音を選んで、そのまま眠りにつきましょう。"
+            "value" : "今夜聴くサウンドを選んで、そのまま眠りにつきましょう。"
           }
         },
         "ko" : {
@@ -94463,7 +94655,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wybierz dźwięk na dzisiejszą noc i pozwól mu ukołysać cię do snu."
+            "value" : "Wybierz dźwięk na dzisiejszą noc i pozwól mu ukołysać Cię do snu."
           }
         },
         "pt-BR" : {
@@ -94493,7 +94685,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu gece için bir ses seç, seni uykuya taşısın."
+            "value" : "Bu gece için bir ses seçin, sizi uykuya taşısın."
           }
         },
         "vi" : {
@@ -94612,7 +94804,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widżet na ekranie początkowym"
+            "value" : "Widżet na ekranie głównym"
           }
         },
         "pt-BR" : {
@@ -94648,7 +94840,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tiện ích màn hình chính"
+            "value" : "Tiện ích Màn hình chính"
           }
         },
         "zh-Hans" : {
@@ -94671,7 +94863,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klepněte na měsíc ve widgetu a hrajte"
+            "value" : "Klepněte na měsíc ve widgetu a poslouchejte"
           }
         },
         "da" : {
@@ -94773,7 +94965,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нажмите на луну в виджете для запуска"
+            "value" : "Нажмите на луну в виджете, чтобы включить звук"
           }
         },
         "sv" : {
@@ -94791,7 +94983,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Çalmak için araç takımındaki aya dokunun"
+            "value" : "Çalmak için araç takımındaki Ay’a dokunun"
           }
         },
         "vi" : {
@@ -95089,7 +95281,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit'i Ayarlar'dan arkadaşlarına öner"
+            "value" : "Dalbit'i Ayarlar'dan arkadaşlarınıza önerin"
           }
         },
         "vi" : {
@@ -95130,7 +95322,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Erinnert dich zur Schlafenszeit an deinen letzten Klang"
+            "value" : "Erinnert dich zur Schlafenszeit an deinen letzten Sound"
           }
         },
         "el" : {
@@ -95184,7 +95376,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "決めた時間に前回の音をお知らせします"
+            "value" : "決めた時間に、前回聴いたサウンドをお知らせします"
           }
         },
         "ko" : {
@@ -95238,7 +95430,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yatma saatinde son dinlediğin sesle hatırlatma"
+            "value" : "Yatma saatinde son dinlediğiniz sesle hatırlatma"
           }
         },
         "vi" : {
@@ -95250,13 +95442,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "到点用上次听的声音提醒你"
+            "value" : "到设定的时间，提醒你上次听的声音"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "到點用上次聽的聲音提醒你"
+            "value" : "到了設定的時間，提醒你上次聽的聲音"
           }
         }
       }
@@ -95393,7 +95585,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thời gian"
+            "value" : "Giờ"
           }
         },
         "zh-Hans" : {
@@ -95536,7 +95728,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bildirimler kapalı. Ayarlar’dan aç."
+            "value" : "Bildirimler kapalı. Ayarlar’dan açın."
           }
         },
         "vi" : {
@@ -95999,7 +96191,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yüklemeden denenebilen bir bağlantı gönder"
+            "value" : "Yüklemeden denenebilen bir bağlantı gönderin"
           }
         }
       }
@@ -96033,7 +96225,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这是我睡觉时听的声音，不用装 App 也能直接试听。"
+            "value" : "这是我睡觉时听的声音，不用装应用也能直接试听。"
           }
         },
         "zh-Hant" : {
@@ -96057,7 +96249,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mit diesem Klang schlafe ich ein. Du kannst ihn ohne Installation ausprobieren."
+            "value" : "Mit diesem Sound schlafe ich ein. Du kannst ihn ohne Installation ausprobieren."
           }
         },
         "fr" : {
@@ -96223,7 +96415,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mix em um toque"
+            "value" : "Mistura em um toque"
           }
         },
         "th" : {
@@ -96259,7 +96451,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Miksaus yhdellä napautuksella"
+            "value" : "Yhdistelmä yhdellä napautuksella"
           }
         },
         "id" : {
@@ -96359,7 +96551,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chaque touche donne un nouveau mix. Enregistrez celui qui vous plaît."
+            "value" : "Chaque pression donne un nouveau mix. Enregistrez celui qui vous plaît."
           }
         },
         "it" : {
@@ -96371,7 +96563,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cada toque cria um mix diferente. Salve o que você gostar."
+            "value" : "Cada toque cria uma mistura diferente. Salve a que você gostar."
           }
         },
         "th" : {
@@ -96407,7 +96599,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jokainen napautus luo uuden miksauksen. Tallenna mieleisesi."
+            "value" : "Jokainen napautus luo uuden yhdistelmän. Tallenna mieleisesi."
           }
         },
         "id" : {
@@ -96443,7 +96635,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Her dokunuş yeni bir karışım verir. Beğendiğini kaydet."
+            "value" : "Her dokunuş yeni bir karışım verir. Beğendiğinizi kaydedin."
           }
         }
       }
@@ -97437,7 +97629,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Λιγότερο κανονικά"
+            "value" : "Πιο ακανόνιστα"
           }
         },
         "fi" : {
@@ -97643,13 +97835,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Deeper"
+            "value" : "Lower Pitch"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Deeper"
+            "value" : "Lower Pitch"
           }
         },
         "ja" : {
@@ -97721,7 +97913,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hlouběji"
+            "value" : "Níž"
           }
         },
         "da" : {
@@ -97757,7 +97949,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dieper"
+            "value" : "Lager"
           }
         },
         "pl" : {
@@ -97791,13 +97983,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Brighter"
+            "value" : "Higher Pitch"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Brighter"
+            "value" : "Higher Pitch"
           }
         },
         "ja" : {
@@ -97833,7 +98025,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Heller"
+            "value" : "Höher"
           }
         },
         "fr" : {
@@ -97857,7 +98049,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ใสขึ้น"
+            "value" : "สูงขึ้น"
           }
         },
         "vi" : {
@@ -97887,7 +98079,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kirkkaammaksi"
+            "value" : "Korkeammaksi"
           }
         },
         "id" : {
@@ -97905,7 +98097,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Helderder"
+            "value" : "Hoger"
           }
         },
         "pl" : {
@@ -97981,7 +98173,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gegen ähnlichen Klang tauschen"
+            "value" : "Gegen ähnlichen Sound tauschen"
           }
         },
         "fr" : {

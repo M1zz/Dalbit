@@ -178,7 +178,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "完整 App 里有更多声音和睡眠定时器。"
+            "value" : "完整版应用里有更多声音，还有睡眠定时。"
           }
         },
         "zh-Hant" : {
@@ -202,7 +202,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In der App findest du viele weitere Klänge und einen Schlaf-Timer."
+            "value" : "In der App findest du viele weitere Sounds und einen Schlaf-Timer."
           }
         },
         "fr" : {
@@ -214,7 +214,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’app completa ha molti altri suoni e un timer per il sonno."
+            "value" : "L’app completa ha molti altri suoni e il timer del sonno."
           }
         },
         "pt-BR" : {
@@ -244,13 +244,13 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I appen finder du mange flere lyde og en sovetimer."
+            "value" : "I appen finder du mange flere lyde og en søvntimer."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Η πλήρης εφαρμογή έχει πολύ περισσότερους ήχους και χρονοδιακόπτη ύπνου."
+            "value" : "Η πλήρης εφαρμογή έχει πολύ περισσότερους ήχους και χρονόμετρο ύπνου."
           }
         },
         "fi" : {
@@ -268,7 +268,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I appen finner du mange flere lyder og en sovetimer."
+            "value" : "I appen finner du mange flere lyder og en søvntimer."
           }
         },
         "nl" : {
@@ -286,7 +286,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I appen finns många fler ljud och en sömntimer."
+            "value" : "I appen finns många fler ljud och en sovtimer."
           }
         },
         "tr" : {
@@ -350,7 +350,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tippe Klänge an und lege sie übereinander – so entsteht dein eigener Schlafklang."
+            "value" : "Tippe Sounds an und lege sie übereinander – so entsteht dein eigener Schlafsound."
           }
         },
         "fr" : {
@@ -440,7 +440,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seslere dokunup üst üste ekle, kendi uyku sesini oluştur."
+            "value" : "Seslere dokunup üst üste ekleyin, kendi uyku sesinizi oluşturun."
           }
         }
       }
@@ -498,7 +498,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ein Freund empfiehlt dir Dalbit"
+            "value" : "Dir wurde Dalbit empfohlen"
           }
         },
         "fr" : {
@@ -588,7 +588,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bir arkadaşın sana Dalbit'i öneriyor"
+            "value" : "Bir arkadaşınız size Dalbit'i öneriyor"
           }
         }
       }
@@ -1138,7 +1138,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rain maker"
+            "value" : "Ραβδί βροχής"
           }
         },
         "fi" : {
@@ -1398,7 +1398,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Campana tibetana"
+            "value" : "Ciotola tibetana"
           }
         },
         "pt-BR" : {
@@ -1724,7 +1724,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vanddråbe"
+            "value" : "Vanddråber"
           }
         },
         "el" : {
@@ -1748,7 +1748,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vanndråpe"
+            "value" : "Vanndråper"
           }
         },
         "nl" : {

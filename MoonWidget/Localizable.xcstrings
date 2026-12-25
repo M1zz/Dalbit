@@ -18,7 +18,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klang abspielen"
+            "value": "Sound abspielen"
           }
         },
         "el": {
@@ -160,7 +160,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klang stoppen"
+            "value": "Sound stoppen"
           }
         },
         "el": {
@@ -387,13 +387,13 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Παίξτε τους ήχους σας κατευθείαν από την Αρχική οθόνη χωρίς να ανοίξετε την εφαρμογή."
+            "value": "Παίξτε τους ήχους σας κατευθείαν από την Οθόνη Αφετηρίας χωρίς να ανοίξετε την εφαρμογή."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toista omia ääniäsi suoraan Koti-näytöltä avaamatta sovellusta."
+            "value": "Toista omia ääniäsi suoraan Koti-valikosta avaamatta sovellusta."
           }
         },
         "id": {
@@ -417,7 +417,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włączaj swoje dźwięki prosto z ekranu początkowego, bez otwierania aplikacji."
+            "value": "Włączaj swoje dźwięki prosto z ekranu głównego, bez otwierania aplikacji."
           }
         },
         "sv": {

@@ -202,19 +202,19 @@ struct DalbitShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(
             intent: PlaySoundIntent(),
-            phrases: ["Play \(\.$sound) on \(.applicationName)", "Play a sleep sound on \(.applicationName)"],
+            phrases: ["Play something to help me sleep on \(.applicationName)", "Play \(\.$sound) on \(.applicationName)", "Play a sleep sound on \(.applicationName)"],
             shortTitle: "Play Sound",
             systemImageName: "play.fill"
         )
         AppShortcut(
             intent: SleepTimerIntent(),
-            phrases: ["Set a sleep timer on \(.applicationName)", "Play \(\.$sound) with a sleep timer on \(.applicationName)"],
+            phrases: ["Start the sleep timer in \(.applicationName)", "Set a sleep timer on \(.applicationName)", "Play \(\.$sound) with a sleep timer on \(.applicationName)"],
             shortTitle: "Sleep Timer",
             systemImageName: "moon.zzz"
         )
         AppShortcut(
             intent: StopSoundIntent(),
-            phrases: ["Stop \(.applicationName)", "Turn off \(.applicationName)"],
+            phrases: ["Turn the sound off in \(.applicationName)", "Stop \(.applicationName)", "Turn off \(.applicationName)"],
             shortTitle: "Stop Sound",
             systemImageName: "stop.fill"
         )

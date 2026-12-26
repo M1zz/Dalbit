@@ -77926,145 +77926,145 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Space"
+            "value" : "Pitch"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "空間の広がり"
+            "value" : "音の高さ"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "공간감"
+            "value" : "음높이"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Space"
+            "value" : "Pitch"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "空间感"
+            "value" : "音高"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "空間感"
+            "value" : "音高"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Пространство"
+            "value" : "Высота звука"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Espacialidad"
+            "value" : "Tono"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Raum"
+            "value" : "Tonhöhe"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Espace"
+            "value" : "Hauteur du son"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Spazialità"
+            "value" : "Altezza del suono"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Espaço"
+            "value" : "Tom"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "มิติเสียง"
+            "value" : "ความสูงต่ำของเสียง"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Không gian"
+            "value" : "Cao độ"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prostor"
+            "value" : "Výška tónu"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rum"
+            "value" : "Tonehøjde"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χώρος"
+            "value" : "Τονικό ύψος"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tilantuntu"
+            "value" : "Sävelkorkeus"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ruang"
+            "value" : "Tinggi nada"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Romfølelse"
+            "value" : "Tonehøyde"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ruimte"
+            "value" : "Toonhoogte"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przestrzeń"
+            "value" : "Wysokość dźwięku"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rymd"
+            "value" : "Tonhöjd"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mekân hissi"
+            "value" : "Ses perdesi"
           }
         }
       }

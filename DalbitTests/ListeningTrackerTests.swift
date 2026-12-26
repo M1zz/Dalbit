@@ -186,10 +186,12 @@ final class ListeningTrackerTests: XCTestCase {
     /// 세션이 끝나면 그날 칸에 시간과 횟수가 함께 쌓여야 한다.
     func testDailyLedger_accumulatesSecondsAndSessions() {
         let tracker = makeTracker()
-        let today = ListeningTracker.dayKey(for: Date())
+        // 시간은 시작한 날 칸에 쌓인다 — 0시 직후에 돌리면 10분 전은 어제다
+        let start = Date().addingTimeInterval(-10 * 60)
+        let today = ListeningTracker.dayKey(for: start)
 
         for _ in 0..<2 {
-            seedOpenSession(start: Date().addingTimeInterval(-10 * 60), heartbeat: Date())
+            seedOpenSession(start: start, heartbeat: Date())
             tracker.end(reason: .userStopped)
         }
 

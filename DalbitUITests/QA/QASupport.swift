@@ -119,6 +119,10 @@ enum QA {
         let field = alert.textFields.firstMatch
         guard field.waitForExistence(timeout: 5) else { return false }
         field.tap()
+        // 이름 칸은 고른 소리로 미리 채워져 있다(2026.52.1). 비우고 쓴다.
+        if let v = field.value as? String, !v.isEmpty, v != field.placeholderValue {
+            field.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: v.count))
+        }
         field.typeText(name)
         alert.buttons["저장"].tap()
         sleep(2)

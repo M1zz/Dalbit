@@ -309,7 +309,7 @@ final class QACoreTests: XCTestCase {
 
     // MARK: - 9. 무료는 내 소리 3개까지 — 4번째에서 요금제 안내
 
-    func test09_FreeLimitOfThreeSounds() throws {
+    func test09_FreeLimitOfTenSounds() throws {
         // 시험 표식(-uiTesting)이 한도를 바꾸지 않도록, 실제 사용자처럼 표식 없이 다시 켠다.
         app.terminate()
         app = QA.launch(lang: "ko", uiTestingFlag: false)
@@ -328,22 +328,22 @@ final class QACoreTests: XCTestCase {
             QA.shot(self, "요금제-상태")
         }
         _ = QA.backToLibrary(app)
-        for i in 1...3 {
+        for i in 1...10 {
             let n = uniqueName("QA한도\(i)-")
             XCTAssertTrue(QA.createSound(app, name: n), "\(i)번째 소리는 무료로 저장돼야 한다")
             names.append(n)
             XCTAssertTrue(findInLibrary(n), "\(i)번째 소리가 보관함에 있어야 한다")
         }
-        // 4번째: 새 소리 만들기를 누르면 요금제 화면이 나와야 한다(스토어: 직접 만든 소리는 3개까지).
-        let n4 = uniqueName("QA한도4-")
+        // 11번째: 새 소리 만들기를 누르면 요금제 화면이 나와야 한다(스토어: 직접 만든 소리는 10개까지).
+        let n11 = uniqueName("QA한도11-")
         XCTAssertTrue(QA.backToLibrary(app))
         app.buttons["library.add"].tap()
         let paywallClose = app.buttons["xmark.circle.fill"]
         let paywallShown = paywallClose.waitForExistence(timeout: 6)
         sleep(2)
-        QA.shot(self, "네번째-새소리")
-        QA.dump(app, "FOURTH")
-        var fourthSaved = false
+        QA.shot(self, "열한번째-새소리")
+        QA.dump(app, "ELEVENTH")
+        var eleventhSaved = false
         if paywallShown {
             let texts = QA.labels(app).joined(separator: " | ")
             print("QA-PAYWALL-TEXTS \(texts)")
@@ -352,12 +352,12 @@ final class QACoreTests: XCTestCase {
         } else if app.buttons["studio.bg.rain"].exists {
             // 스튜디오가 열렸다면 저장까지 시도 — 저장되면 안 된다.
             _ = QA.backToLibrary(app)
-            fourthSaved = QA.createSound(app, name: n4) && findInLibrary(n4)
-            if fourthSaved { names.append(n4); QA.shot(self, "네번째-저장됨-보관함") }
+            eleventhSaved = QA.createSound(app, name: n11) && findInLibrary(n11)
+            if eleventhSaved { names.append(n11); QA.shot(self, "열한번째-저장됨-보관함") }
             if paywallClose.exists && paywallClose.isHittable { paywallClose.tap(); sleep(2) }
         }
-        XCTAssertFalse(fourthSaved, "무료 사용자가 4번째 소리를 저장할 수 있으면 안 된다(스토어: 3개까지)")
-        XCTAssertTrue(paywallShown, "4번째 '새 소리 만들기' 에서 요금제 화면이 떠야 한다")
+        XCTAssertFalse(eleventhSaved, "무료 사용자가 11번째 소리를 저장할 수 있으면 안 된다(스토어: 10개까지)")
+        XCTAssertTrue(paywallShown, "11번째 '새 소리 만들기' 에서 요금제 화면이 떠야 한다")
         // 막힌 뒤에도 앞의 3개는 그대로 있어야 한다.
         for n in names { XCTAssertTrue(findInLibrary(n), "한도에 막힌 뒤에도 '\(n)' 은 보관함에 있어야 한다") }
     }

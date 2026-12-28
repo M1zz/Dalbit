@@ -212,13 +212,12 @@ class SubscriptionManager: ObservableObject {
     var yearlyProduct: Product? { product(Self.yearlyProductId) }
     var lifetimeProduct: Product? { product(Self.lifetimeProductId) }
 
-    var trialText: String? {
-        guard let offer = monthlyProduct?.subscription?.introductoryOffer else { return nil }
+    /// 그 상품에 1주 무료 체험이 걸려 있으면 그 문구. 체험은 스토어에서 상품마다 따로 건다(지금은 연 구독).
+    func trialText(for product: Product?) -> String? {
+        guard let offer = product?.subscription?.introductoryOffer, offer.paymentMode == .freeTrial else { return nil }
         let period = offer.period
-        if period.unit == .week && period.value == 1 {
-            return L.Subscription.freeTrialWeek.localized
-        }
-        return nil
+        let oneWeek = (period.unit == .week && period.value == 1) || (period.unit == .day && period.value == 7)
+        return oneWeek ? L.Subscription.freeTrialWeek.localized : nil
     }
 
     func isCategoryLocked(_ category: SoundCategory) -> Bool {

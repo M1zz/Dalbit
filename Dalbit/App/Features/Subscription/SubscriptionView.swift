@@ -11,6 +11,9 @@ import LeeoKit
 
 struct SubscriptionView: View {
 
+    /// 어디서 열었는가. 한도에서 왔으면 그 까닭과 돈을 내지 않고 계속 쓰는 길을 먼저 말한다.
+    var entry: PaywallEntry = .settings
+
     @EnvironmentObject var subscriptionManager: SubscriptionManager
     @Environment(\.dismiss) var dismiss
     @Environment(\.openURL) var openURL
@@ -118,6 +121,10 @@ struct SubscriptionView: View {
         .trackScreen("Subscription")
         .onAppear {
             AnalyticsManager.shared.log(.subscriptionView)
+            // 같은 화면이 어느 문턱에서 열렸는지. 이미 Pro 인 사람이 다시 연 것은 사려는 것이 아니다.
+            if !subscriptionManager.isPremium {
+                UsageReportingService.record(event: entry.eventName, countsAsEngagement: false)
+            }
         }
     }
 
@@ -145,8 +152,34 @@ struct SubscriptionView: View {
                 .font(DS.Font.callout())
                 .foregroundColor(DS.Colors.textSecondary)
                 .multilineTextAlignment(.center)
+
+            if entry == .soundLimit, !subscriptionManager.isPremium {
+                limitNotice()
+            }
         }
         .padding(.top, DS.Spacing.md)
+    }
+
+    /// 한도에 닿아 온 사람에게: 왜 열렸는지와, 돈을 내지 않고 계속 쓰는 길.
+    /// 소리를 지우면 직접 만든 소리 수가 줄어 다시 만들 수 있다 (→ SubscriptionManager.canCreateMoreSounds).
+    @ViewBuilder
+    private func limitNotice() -> some View {
+        VStack(alignment: .leading, spacing: DS.Spacing.xs) {
+            Text(String(format: L.Subscription.limitReached.localized, SubscriptionManager.freeMaxCustomSounds))
+                .font(.body.weight(.semibold))
+                .foregroundColor(DS.Colors.textPrimary)
+            Text(L.Subscription.limitFreeWay.localized)
+                .font(.body)
+                .foregroundColor(DS.Colors.textSecondary)
+        }
+        .fixedSize(horizontal: false, vertical: true)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(DS.Spacing.md)
+        .background(
+            RoundedRectangle(cornerRadius: DS.Radius.lg, style: .continuous)
+                .fill(DS.Colors.accentSoft)
+        )
+        .padding(.horizontal, DS.Spacing.md)
     }
 
     // MARK: - Feature Comparison

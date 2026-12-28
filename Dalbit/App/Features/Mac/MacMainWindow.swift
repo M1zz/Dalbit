@@ -18,7 +18,7 @@ struct MacMainWindow: View {
     @ObservedObject private var audio = AudioEngineManager.shared
 
     private enum Sheet: String, Identifiable {
-        case studio, subscription, roadmap, feedback
+        case studio, subscription, soundLimit, roadmap, feedback
         var id: String { rawValue }
     }
     @State private var sheet: Sheet?
@@ -161,14 +161,14 @@ struct MacMainWindow: View {
     private func createTapped() {
         let userCount = viewModel.customSounds.filter { !$0.isPreset }.count
         studioSource = nil
-        sheet = subscriptionManager.canCreateMoreSounds(currentCount: userCount) ? .studio : .subscription
+        sheet = subscriptionManager.canCreateMoreSounds(currentCount: userCount) ? .studio : .soundLimit
     }
 
     /// 내가 만든 소리는 그 소리를 고치고, 기본 소리는 그것에서 출발해 새 소리로 저장한다(무료 한도를 따른다).
     private func editTapped(_ sound: CustomSound) {
         let userCount = viewModel.customSounds.filter { !$0.isPreset }.count
         if sound.isPreset && !subscriptionManager.canCreateMoreSounds(currentCount: userCount) {
-            sheet = .subscription
+            sheet = .soundLimit
             return
         }
         studioSource = sound
@@ -183,7 +183,11 @@ struct MacMainWindow: View {
                 .environmentObject(viewModel)
                 .onDisappear { viewModel.loadSound() }
         case .subscription:
-            SubscriptionView()
+            SubscriptionView(entry: .menu)
+                .environmentObject(subscriptionManager)
+        case .soundLimit:
+            // 무료 한도에 닿아 열린 구독 화면. 까닭과 무료로 계속 쓰는 길을 먼저 말한다.
+            SubscriptionView(entry: .soundLimit)
                 .environmentObject(subscriptionManager)
         case .roadmap:
             RoadmapScreen()

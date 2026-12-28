@@ -465,6 +465,8 @@ enum L {
         static let offerCodeRedeemed = "subscription.offer_code_redeemed"
         static let title = "subscription.title"
         static let description = "subscription.description"
+        static let limitReached = "subscription.limit_reached"   // %d = 무료로 만들 수 있는 소리 수
+        static let limitFreeWay = "subscription.limit_free_way"
         static let subscribe = "subscription.subscribe"
         static let monthlyTitle = "subscription.monthly_title"
         static let buyLifetime = "subscription.buy_lifetime"
@@ -847,6 +849,8 @@ enum L {
         static let shortcutsDetail = "roadmap.shortcuts.detail"
         static let siriAITitle = "roadmap.siri_ai.title"
         static let siriAIDetail = "roadmap.siri_ai.detail"
+        static let nightlyProTitle = "roadmap.nightly_pro.title"
+        static let nightlyProDetail = "roadmap.nightly_pro.detail"
         static let syncTitle = "roadmap.sync.title"
         static let syncDetail = "roadmap.sync.detail"
         static let backupTitle = "roadmap.backup.title"

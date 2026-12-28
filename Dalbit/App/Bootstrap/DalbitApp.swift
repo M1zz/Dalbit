@@ -101,7 +101,7 @@ struct DalbitApp: App {
                 .environmentObject(subscriptionManager)
                 .leeoSatisfactionCheck(DalbitSpec.self)
                 .leeoFeedbackReplyNotice(DalbitSpec.self)
-                .leeoPaywallLink { SubscriptionView().environmentObject(subscriptionManager) }
+                .leeoPaywallLink { SubscriptionView(entry: .link).environmentObject(subscriptionManager) }
                 .leeoCelebrations(appName: Bundle.main.localizedInfoDictionary?["CFBundleDisplayName"] as? String
                                   ?? DalbitSpec.appName)
         }
@@ -146,7 +146,7 @@ struct DalbitApp: App {
                 // 개발자가 보낸 의견에 답장하면, 앱이 앞으로 올 때 답장을 시트로 보여 준다 (LeeoKit).
                 .leeoFeedbackReplyNotice(DalbitSpec.self)
                 // App Store 이벤트 링크(<번들 ID>://paywall)로 열리면 요금제를 띄운다 (LeeoKit).
-                .leeoPaywallLink { SubscriptionView().environmentObject(subscriptionManager) }
+                .leeoPaywallLink { SubscriptionView(entry: .link).environmentObject(subscriptionManager) }
                 // 다른 앱(걱정주차장 · 불타는내인생)이 잠들기 직전에 넘기면 소리를 튼다.
                 .onOpenURL { viewModel.handoff($0) }
                 // 친구가 보낸 링크 — 앱이 깔려 있으면 앱 클립 대신 여기로 온다 (→ ClipInvite.swift).

@@ -98415,6 +98415,602 @@
           }
         }
       }
+    },
+    "subscription.limit_reached" : {
+      "comment" : "Paywall, opened at the free limit. %d = number of custom sounds free users can keep (10)",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Všech %d bezplatných míst pro vlastní zvuky je obsazeno"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle dine %d gratis egne lyde er brugt"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle %d eigenen Sounds sind belegt"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Γέμισαν και οι %d δωρεάν θέσεις για δικούς σας ήχους"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You've filled all %d of your free sounds"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You've filled all %d of your free sounds"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ya ocupaste tus %d sonidos gratis"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaikki %d ilmaista omaa ääntä on käytetty"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vos %d sons gratuits sont tous utilisés"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Semua %d slot suara gratismu sudah terisi"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hai usato tutti i tuoi %d suoni gratuiti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マイサウンド%d個がいっぱいになりました"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "내 소리 %d개를 모두 채웠어요"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle de %d gratis egne lydene dine er brukt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je %d gratis eigen geluiden zijn allemaal gebruikt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wszystkie %d darmowe miejsca na własne dźwięki są zajęte"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Você já usou seus %d sons gratuitos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все %d бесплатных мест для своих звуков заняты"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alla dina %d kostnadsfria egna ljud är använda"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสียงของฉันแบบฟรีทั้ง %d รายการเต็มแล้ว"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d ücretsiz ses hakkınızın tamamı doldu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bạn đã dùng hết %d âm thanh miễn phí của mình"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d 个“我的声音”已经存满"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d 個「我的聲音」已經存滿"
+          }
+        }
+      }
+    },
+    "subscription.limit_free_way" : {
+      "comment" : "Paywall, opened at the free limit: deleting a saved sound frees a slot so the user can keep going without paying",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smažte zvuk, který už nepoužíváte, a nový vytvoříte zdarma."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slet en lyd, du ikke længere bruger, så kan du lave en ny gratis."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lösche einen Sound, den du nicht mehr nutzt, und du kannst kostenlos einen neuen erstellen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διαγράψτε έναν ήχο που δεν χρησιμοποιείτε πια και φτιάξτε έναν νέο δωρεάν."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete a sound you no longer use and you can make a new one for free."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete a sound you no longer use and you can make a new one for free."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elimina un sonido que ya no uses y podrás crear otro gratis."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista ääni, jota et enää käytä, niin voit luoda uuden maksutta."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimez un son que vous n’utilisez plus pour en créer un nouveau gratuitement."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hapus suara yang tidak lagi kamu pakai, lalu buat yang baru secara gratis."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elimina un suono che non usi più e potrai crearne uno nuovo gratis."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使わないサウンドを削除すれば、無料のまま新しく作れます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "쓰지 않는 소리를 지우면 무료로 새 소리를 만들 수 있어요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slett en lyd du ikke bruker lenger, så kan du lage en ny gratis."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijder een geluid dat je niet meer gebruikt en je kunt gratis een nieuw maken."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usuń dźwięk, którego już nie używasz, a nowy utworzysz za darmo."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apague um som que você não usa mais e crie outro de graça."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалите звук, которым больше не пользуетесь, и новый можно будет создать бесплатно."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radera ett ljud du inte längre använder, så kan du skapa ett nytt utan kostnad."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบเสียงที่ไม่ได้ใช้แล้ว ก็สร้างเสียงใหม่ได้ฟรี"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Artık kullanmadığınız bir sesi silerseniz yenisini ücretsiz oluşturabilirsiniz."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xóa một âm thanh bạn không còn dùng để tạo âm thanh mới miễn phí."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除不再使用的声音，就能继续免费创建新的。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "刪除不再使用的聲音，就能繼續免費製作新的。"
+          }
+        }
+      }
+    },
+    "roadmap.nightly_pro.title" : {
+      "comment" : "Roadmap item title: a planned Pro feature for people who listen every night",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro pro ty, kdo poslouchají každou noc"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro til dig, der lytter hver nat"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro für alle, die jede Nacht hören"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro για όσους ακούν κάθε βράδυ"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro for nightly listeners"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro for nightly listeners"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro para quienes escuchan cada noche"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro joka yö kuunteleville"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro pour celles et ceux qui écoutent chaque nuit"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro untuk yang mendengarkan tiap malam"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro per chi ascolta ogni notte"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "毎晩聴く方のためのPro"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "매일 밤 듣는 분을 위한 Pro"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro for deg som lytter hver natt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro voor wie elke nacht luistert"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro dla słuchających co noc"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro para quem ouve toda noite"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro для тех, кто слушает каждую ночь"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro för dig som lyssnar varje natt"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro สำหรับคนที่ฟังทุกคืน"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Her gece dinleyenler için Pro"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro cho người nghe mỗi đêm"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "为每晚都听的你准备的 Pro"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "為每晚都聽的你準備的 Pro"
+          }
+        }
+      }
+    },
+    "roadmap.nightly_pro.detail" : {
+      "comment" : "Roadmap item detail: we are preparing a Pro feature that helps people who play a sound every night",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Připravujeme funkci Pro, která přinese víc těm, kdo každou noc usínají se zvukem."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vi arbejder på en Pro-funktion, der giver mere til dig, der falder i søvn til en lyd hver nat."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wir arbeiten an einer Pro-Funktion, die allen mehr bringt, die jede Nacht mit einem Sound einschlafen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ετοιμάζουμε μια λειτουργία Pro που προσφέρει περισσότερα σε όσους αποκοιμιούνται κάθε βράδυ με έναν ήχο."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "We're working on a Pro feature that does more for people who fall asleep to a sound every night."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "We're working on a Pro feature that does more for people who fall asleep to a sound every night."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estamos preparando una función Pro más útil para quienes se duermen cada noche con un sonido."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valmistelemme Pro-ominaisuutta, josta on enemmän hyötyä joka yö äänen kanssa nukahtaville."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nous préparons une fonction Pro plus utile à celles et ceux qui s’endorment chaque nuit avec un son."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kami sedang menyiapkan fitur Pro yang lebih membantu bagi yang tertidur ditemani suara tiap malam."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stiamo preparando una funzione Pro più utile per chi si addormenta ogni notte con un suono."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "毎晩サウンドを流して眠る方に、もっと役立つPro機能を準備しています。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "매일 소리를 틀어 두고 잠드는 분께 더 도움이 되는 Pro 기능을 준비하고 있어요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vi jobber med en Pro-funksjon som gir mer til deg som sovner til en lyd hver natt."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "We werken aan een Pro-functie die meer biedt aan wie elke nacht met een geluid in slaap valt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przygotowujemy funkcję Pro, która da więcej osobom zasypiającym co noc przy dźwięku."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estamos preparando um recurso Pro mais útil para quem adormece toda noite com um som."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готовим функцию Pro, которая даст больше тем, кто каждую ночь засыпает под звук."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vi arbetar på en Pro-funktion som ger mer till dig som somnar till ett ljud varje natt."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เรากำลังเตรียมฟีเจอร์ Pro ที่ช่วยคนที่เปิดเสียงนอนทุกคืนได้มากขึ้น"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Her gece bir sesle uykuya dalanlara daha çok yarayacak bir Pro özelliği hazırlıyoruz."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chúng tôi đang chuẩn bị một tính năng Pro hữu ích hơn cho người ngủ cùng âm thanh mỗi đêm."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "我们正在为每晚伴着声音入睡的你，准备更有帮助的 Pro 功能。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "我們正在為每晚伴著聲音入睡的你，準備更有幫助的 Pro 功能。"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"

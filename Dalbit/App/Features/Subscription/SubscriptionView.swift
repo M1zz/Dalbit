@@ -21,6 +21,8 @@ struct SubscriptionView: View {
     /// 고른 줄의 상품 ID — 처음엔 연 구독.
     @State private var pickedID = SubscriptionManager.yearlyProductId
     @State private var isPurchasing = false
+    /// 무료 체험을 이미 쓴 사람에게는 체험 문구를 보이지 않는다.
+    @State private var trialEligible = true
     @State private var showError = false
     @State private var errorMessage = ""
 
@@ -251,11 +253,12 @@ struct SubscriptionView: View {
             if let monthly = subscriptionManager.monthlyProduct {
                 VStack(spacing: DS.Spacing.xs) {
                     LeeoOptionRow(title: L.Subscription.monthlyTitle.localized,
-                                  detail: subscriptionManager.trialText,
+                                  detail: trialEligible ? subscriptionManager.trialText(for: monthly) : nil,
                                   price: L.Subscription.priceFormat.localized.replacingOccurrences(of: "{price}", with: monthly.displayPrice),
                                   selected: pickedProduct?.id == monthly.id) { pickedID = monthly.id }
                     if let yearly = subscriptionManager.yearlyProduct {
                         LeeoOptionRow(title: LeeoLadderText.yearly,
+                                      detail: trialEligible ? subscriptionManager.trialText(for: yearly) : nil,
                                       price: String(format: LeeoLadderText.perYearFormat, yearly.displayPrice),
                                       selected: pickedProduct?.id == yearly.id) { pickedID = yearly.id }
                     }
@@ -305,6 +308,11 @@ struct SubscriptionView: View {
                     }
                 }
                 .padding()
+            }
+        }
+        .task(id: subscriptionManager.yearlyProduct?.id) {
+            if let sub = (subscriptionManager.yearlyProduct ?? subscriptionManager.monthlyProduct)?.subscription {
+                trialEligible = await sub.isEligibleForIntroOffer
             }
         }
     }

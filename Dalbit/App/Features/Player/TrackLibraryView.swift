@@ -15,7 +15,8 @@ struct TrackLibraryView: View {
     @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
     @State private var searchText = ""
     @State private var showCreateView = false
-    @State private var showSubscription = false
+    /// 구독 화면을 연 자리. nil 이면 닫혀 있다 (→ PaywallEntry).
+    @State private var paywallEntry: PaywallEntry?
     @State private var editingSound: CustomSound? = nil
     @State private var showEditView = false
     @State private var showSettings = false
@@ -34,8 +35,8 @@ struct TrackLibraryView: View {
             }
         }
         .safeAreaInset(edge: .top, spacing: 0) { topBar() }
-        .sheet(isPresented: $showSubscription) {
-            SubscriptionView()
+        .sheet(item: $paywallEntry) { entry in
+            SubscriptionView(entry: entry)
                 .environmentObject(subscriptionManager)
                 .presentationDetents([.large])
                 .presentationDragIndicator(.visible)
@@ -281,7 +282,7 @@ struct TrackLibraryView: View {
         if subscriptionManager.canCreateMoreSounds(currentCount: userCount) {
             showCreateView = true
         } else {
-            showSubscription = true
+            paywallEntry = .soundLimit
         }
     }
 
@@ -296,7 +297,7 @@ struct TrackLibraryView: View {
     private func startEdit(_ sound: CustomSound) {
         let userCount = viewModel.customSounds.filter { !$0.isPreset }.count
         if sound.isPreset && !subscriptionManager.canCreateMoreSounds(currentCount: userCount) {
-            showSubscription = true
+            paywallEntry = .soundLimit
             return
         }
         if viewModel.isPlaying { viewModel.stopSound() }

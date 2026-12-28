@@ -95,7 +95,7 @@ enum UsageReportingService {
         timerStartEvent, timerCompleteEvent, timerCancelEvent,
         mixCreateEvent, favoriteAddEvent,
         paywallViewEvent, paywallPurchaseEvent
-    ]
+    ] + PaywallEntry.allCases.map(\.eventName)
 
     // MARK: - 전송
 
@@ -471,4 +471,24 @@ enum UsageReportingService {
     static func fetchFeedback(limit: Int = 100) async throws -> [LeeoFeedbackService.FeedbackRecord] {
         try await LeeoFeedbackService(spec: DalbitSpec.self).fetchAll(limit: limit)
     }
+}
+
+// MARK: - 구독 화면을 연 자리
+
+/// 구독 화면을 연 자리. 통계에 이 이름이 붙어 어느 문턱에서 사려고 하는지 갈린다.
+enum PaywallEntry: String, Identifiable, CaseIterable {
+    /// 무료 한도(직접 만든 소리 10개)에 닿아 열렸다.
+    case soundLimit = "sound_limit"
+    /// 보관함 위의 Pro 배지를 눌렀다.
+    case badge
+    /// 설정 · 회원 카드에서 열었다.
+    case settings
+    /// 맥 메뉴에서 열었다.
+    case menu
+    /// 스토어 이벤트 링크 · 할인 배너로 열렸다.
+    case link
+
+    var id: String { rawValue }
+    /// 허브로 올리는 고정 이름 (→ UsageReportingService.allEventNames).
+    var eventName: String { UsageReportingService.paywallViewEvent + "." + rawValue }
 }

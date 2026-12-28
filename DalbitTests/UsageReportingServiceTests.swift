@@ -145,7 +145,7 @@ final class UsageReportingServiceTests: XCTestCase {
             UsageReportingService.favoriteAddEvent,
             UsageReportingService.paywallViewEvent,
             UsageReportingService.paywallPurchaseEvent
-        ]
+        ] + PaywallEntry.allCases.map(\.eventName)   // 구독 화면을 연 자리마다 한 이름
 
         XCTAssertEqual(Set(UsageReportingService.allEventNames), Set(declared))
         // 이름이 겹치면 쓰로틀 키가 충돌해 한쪽이 조용히 사라진다

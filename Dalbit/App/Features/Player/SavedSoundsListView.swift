@@ -17,7 +17,8 @@ struct SavedSoundsListView: View {
     @State private var searchText = ""
     @FocusState private var isSearchFocused: Bool
     @State private var showCreateView = false
-    @State private var showSubscription = false
+    /// 구독 화면을 연 자리. nil 이면 닫혀 있다 (→ PaywallEntry).
+    @State private var paywallEntry: PaywallEntry?
     @State private var editingSound: CustomSound? = nil
     @State private var showEditView = false
     @State private var showSettings = false
@@ -64,8 +65,8 @@ struct SavedSoundsListView: View {
                 }
             }
         }
-        .sheet(isPresented: $showSubscription) {
-            SubscriptionView()
+        .sheet(item: $paywallEntry) { entry in
+            SubscriptionView(entry: entry)
                 .environmentObject(subscriptionManager)
                 // 끝까지 펼친 시트 — 손잡이를 보여 줘서 아래로 밀면 닫힌다는 걸 알린다.
                 .presentationDetents([.large])
@@ -100,7 +101,7 @@ struct SavedSoundsListView: View {
     // MARK: - Premium Badge (페이월 진입)
     @ViewBuilder
     private func premiumBadge() -> some View {
-        Button { showSubscription = true } label: {
+        Button { paywallEntry = .badge } label: {
             HStack(spacing: DS.Spacing.sm) {
                 Image(systemName: "crown.fill")
                     .font(.system(size: 15, weight: .semibold))
@@ -133,7 +134,7 @@ struct SavedSoundsListView: View {
         if subscriptionManager.canCreateMoreSounds(currentCount: userCount) {
             showCreateView = true
         } else {
-            showSubscription = true
+            paywallEntry = .soundLimit
         }
     }
 
@@ -468,7 +469,7 @@ struct SavedSoundsListView: View {
     private func startEdit(_ sound: CustomSound) {
         let userCount = viewModel.customSounds.filter { !$0.isPreset }.count
         if sound.isPreset && !subscriptionManager.canCreateMoreSounds(currentCount: userCount) {
-            showSubscription = true
+            paywallEntry = .soundLimit
             return
         }
         if viewModel.isPlaying { viewModel.stopSound() }

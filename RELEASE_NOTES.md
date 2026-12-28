@@ -3,6 +3,104 @@
 이전 버전의 상세 노트는 RELEASE_NOTES_4.0.x.md 에 있다.
 DeployBar 는 이 파일의 `## <버전>` ▸ `### 앱스토어 (...)` 절을 스토어에 올린다.
 
+## 2026.53.1
+
+### 앱스토어 (한국어, ko)
+
+무료 한도에 닿으면 계속 쓰는 길을 알려 줘요
+
+### App Store (English, en)
+
+At the free limit? See how to keep going
+
+### App Store (Japanese, ja)
+
+無料の上限に達したとき、続け方を案内します
+
+### App Store (en-GB)
+
+At the free limit? See how to keep going
+
+### App Store (Chinese Simplified, zh-Hans)
+
+达到免费上限时，会告诉你如何继续使用
+
+### App Store (Chinese Traditional, zh-Hant)
+
+達到免費上限時，會告訴你如何繼續使用
+
+### App Store (Russian, ru)
+
+У бесплатного лимита подскажем путь
+
+### App Store (Spanish, es)
+
+En el límite gratis verás cómo seguir
+
+### App Store (German, de)
+
+Am Gratis-Limit: so geht es weiter
+
+### App Store (French, fr)
+
+À la limite gratuite, voyez la suite
+
+### App Store (Italian, it)
+
+Al limite gratuito vedi come continuare
+
+### App Store (Portuguese Brazil, pt-BR)
+
+No limite gratuito, veja como continuar
+
+### App Store (Thai, th)
+
+ถึงขีดจำกัดฟรีแล้วจะบอกวิธีใช้ต่อ
+
+### App Store (Vietnamese, vi)
+
+Hết mức miễn phí? Xem cách dùng tiếp
+
+### App Store (Czech, cs)
+
+U bezplatného limitu poradíme, jak dál
+
+### App Store (Danish, da)
+
+Ved gratisgrænsen ser du vejen videre
+
+### App Store (Greek, el)
+
+Στο δωρεάν όριο βλέπεις πώς συνεχίζεις
+
+### App Store (Finnish, fi)
+
+Ilmaisrajalla näet, miten jatkaa
+
+### App Store (Indonesian, id)
+
+Di batas gratis, lihat cara melanjutkan
+
+### App Store (Norwegian, nb)
+
+Ved gratisgrensen ser du veien videre
+
+### App Store (Dutch, nl)
+
+Bij de gratis limiet: zo ga je verder
+
+### App Store (Polish, pl)
+
+Przy darmowym limicie widać, co dalej
+
+### App Store (Swedish, sv)
+
+Vid gratisgränsen: så fortsätter du
+
+### App Store (Turkish, tr)
+
+Ücretsiz sınırda nasıl devam edilir?
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어, ko)

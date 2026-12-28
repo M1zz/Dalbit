@@ -124,8 +124,8 @@
     "_lastSynchronizedDate" : 791211041.412307,
     "_locale" : "en_US",
     "_renewalBillingIssuesEnabled" : false,
-    "_storefront" : "USA",
     "_storeKitErrors" : [],
+    "_storefront" : "USA",
     "_timeRate" : 0
   },
   "subscriptionGroups" : [
@@ -141,12 +141,6 @@
           "familyShareable" : true,
           "groupNumber" : 1,
           "internalID" : "6758327574",
-          "introductoryOffer" : {
-            "internalID" : "90AC5E23",
-            "numberOfPeriods" : 1,
-            "paymentMode" : "free",
-            "subscriptionPeriod" : "P1M"
-          },
           "localizations" : [
             {
               "description" : "monthly subscription ",
@@ -168,6 +162,12 @@
           "familyShareable" : true,
           "groupNumber" : 1,
           "internalID" : "D4LB1T0Y1",
+          "introductoryOffer" : {
+            "internalID" : "90AC5E24",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1W"
+          },
           "localizations" : [
             {
               "description" : "Every sound and category, billed once a year",

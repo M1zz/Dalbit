@@ -95,7 +95,7 @@ struct ListeningRecapView: View {
     private func totalCard() -> some View {
         VStack(alignment: .leading, spacing: 4) {
             Text(L.Recap.total.localized)
-                .font(DS.Font.caption())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.textTertiary)
             Text(duration(tracker.totalSeconds))
                 .font(DS.Font.largeTitle())
@@ -127,7 +127,7 @@ struct ListeningRecapView: View {
     private func stat(_ label: String, _ value: String) -> some View {
         VStack(alignment: .leading, spacing: 2) {
             Text(label)
-                .font(DS.Font.caption())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.textTertiary)
             Text(value)
                 .font(DS.Font.headline())
@@ -144,7 +144,7 @@ struct ListeningRecapView: View {
             Text(L.Recap.estimateNote.localized)
             Text(L.Recap.localNote.localized)
         }
-        .font(DS.Font.caption())
+        .font(DS.Font.body())
         .foregroundColor(DS.Colors.textTertiary)
         .fixedSize(horizontal: false, vertical: true)
     }
@@ -156,7 +156,7 @@ struct ListeningRecapView: View {
                 .font(.system(size: 34, weight: .light))
                 .foregroundColor(DS.Colors.textTertiary)
             Text(L.Recap.empty.localized)
-                .font(DS.Font.subhead())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.textSecondary)
                 .multilineTextAlignment(.center)
         }
@@ -175,10 +175,10 @@ struct ListeningRecapView: View {
                     .foregroundColor(DS.Colors.accent)
                 VStack(alignment: .leading, spacing: 2) {
                     Text(L.Recap.feedbackTitle.localized)
-                        .font(DS.Font.subhead().weight(.semibold))
+                        .font(DS.Font.body().weight(.semibold))
                         .foregroundColor(DS.Colors.textPrimary)
                     Text(L.Recap.feedbackBody.localized)
-                        .font(DS.Font.caption())
+                        .font(DS.Font.body())
                         .foregroundColor(DS.Colors.textSecondary)
                         .multilineTextAlignment(.leading)
                 }

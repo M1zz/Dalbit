@@ -96,7 +96,7 @@ struct OnboardingView: View {
             if !isLast {
                 Button(action: onFinish) {
                     Text(L.Onboarding.skip.localized)
-                        .font(DS.Font.callout())
+                        .font(DS.Font.body())
                         .foregroundColor(DS.Colors.textSecondary)
                 }
                 .buttonStyle(.plain)
@@ -130,7 +130,7 @@ struct OnboardingView: View {
                     .fixedSize(horizontal: false, vertical: true)
 
                 Text(item.bodyKey.localized)
-                    .font(DS.Font.callout())
+                    .font(DS.Font.body())
                     .foregroundColor(DS.Colors.textSecondary)
                     .multilineTextAlignment(.center)
                     .lineSpacing(4)

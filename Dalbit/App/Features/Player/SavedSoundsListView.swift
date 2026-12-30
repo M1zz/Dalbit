@@ -107,7 +107,7 @@ struct SavedSoundsListView: View {
                     .font(.system(size: 15, weight: .semibold))
                     .foregroundColor(DS.Colors.warm)
                 Text(L.Subscription.upgradeBadge.localized)
-                    .font(DS.Font.subhead().weight(.semibold))
+                    .font(DS.Font.body().weight(.semibold))
                     .foregroundColor(DS.Colors.textPrimary)
                 Spacer()
                 Image(systemName: "chevron.right")
@@ -314,7 +314,7 @@ struct SavedSoundsListView: View {
     private func soundRow(_ sound: CustomSound) -> some View {
         HStack(spacing: DS.Spacing.sm) {
             Text(sound.title)
-                .font(DS.Font.callout())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.textPrimary)
                 .lineLimit(2)
                 // 사람이 지은 이름이라 얼마나 길지 모른다 — 두 줄을 넘으면 끝을 줄이고, 그 전에 자간부터 좁힌다.
@@ -433,7 +433,7 @@ struct SavedSoundsListView: View {
                     isSearchFocused = false
                 } label: {
                     Text(L.Common.cancel.localized)
-                        .font(DS.Font.callout())
+                        .font(DS.Font.body())
                         .foregroundColor(DS.Colors.accent)
                 }
                 .buttonStyle(.plain)
@@ -532,7 +532,7 @@ struct RecommendationCard: View {
             // 사운드 정보
             VStack(alignment: .leading, spacing: DS.Spacing.xxs) {
                 Text(sound.title)
-                    .font(DS.Font.subhead().weight(.semibold))
+                    .font(DS.Font.body().weight(.semibold))
                     .foregroundColor(DS.Colors.textPrimary)
                     .lineLimit(2)
                     .fixedSize(horizontal: false, vertical: true)
@@ -541,7 +541,7 @@ struct RecommendationCard: View {
                     Image(systemName: "waveform")
                         .font(.system(size: 9))
                     Text(sound.category.displayName)
-                        .font(DS.Font.caption())
+                        .font(DS.Font.body())
                 }
                 .foregroundColor(DS.Colors.textSecondary)
             }

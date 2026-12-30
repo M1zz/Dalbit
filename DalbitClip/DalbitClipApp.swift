@@ -57,7 +57,7 @@ struct ClipView: View {
                     ForEach(ClipInvite.kit, id: \.self) { name in chip(name) }
                 }
 
-                Text("clip.note").font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
+                Text("clip.note").font(.body).foregroundStyle(.secondary).multilineTextAlignment(.center)
             }
             .frame(maxWidth: 520)
             .padding(24)
@@ -83,7 +83,7 @@ struct ClipView: View {
         return Button { player.toggle(name) } label: {
             VStack(spacing: 10) {
                 Image(systemName: Self.symbols[name] ?? "waveform").font(.title2)
-                Text(LocalizedStringKey("sound." + name)).font(.subheadline.weight(.medium))
+                Text(LocalizedStringKey("sound." + name)).font(.body.weight(.medium))
             }
             .frame(maxWidth: .infinity, minHeight: 92)
             .foregroundStyle(isOn ? Color.white : Color.white.opacity(0.75))

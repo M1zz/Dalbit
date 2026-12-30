@@ -339,7 +339,7 @@ struct SettingsView: View {
             VStack(alignment: .leading, spacing: 2) {
                 Text(title).foregroundColor(DS.Colors.textPrimary)
                 Text(hint)
-                    .font(DS.Font.caption())
+                    .font(DS.Font.body())
                     .foregroundColor(DS.Colors.textSecondary)
             }
         }
@@ -515,7 +515,7 @@ struct SettingsView: View {
                     .accessibilityLabel(L.Reminder.toggle.localized)
                     .accessibilityValue(isOn.wrappedValue ? L.Common.on.localized : L.Common.off.localized)
                 }
-                .font(DS.Font.subhead())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.textPrimary)
                 .tint(DS.Colors.accent)
             }
@@ -708,7 +708,7 @@ struct SettingsView: View {
         parts.path = DalbitSpec.developerEmail
         parts.queryItems = [
             URLQueryItem(name: "subject", value: String(format: L.Support.mailSubject.localized, appVersion)),
-            URLQueryItem(name: "body", value: "\n\n—\n\(L.App.name.localized) \(appVersion) · iOS \(UIDevice.current.systemVersion)")
+            URLQueryItem(name: "body", value: "\n\n\n\(L.App.name.localized) \(appVersion) · iOS \(UIDevice.current.systemVersion)")
         ]
         guard let url = parts.url else { return }
         openURL(url) { accepted in
@@ -784,7 +784,7 @@ struct SettingsView: View {
                                title: L.Settings.version.localized,
                                subtitle: nil) {
                         Text(appVersion)
-                            .font(DS.Font.subhead())
+                            .font(DS.Font.body())
                             .foregroundColor(DS.Colors.textSecondary)
                     }
                 }
@@ -907,7 +907,7 @@ struct SettingsView: View {
     @ViewBuilder
     private func sectionTitle(_ text: String) -> some View {
         Text(text)
-            .font(DS.Font.caption().weight(.semibold))
+            .font(DS.Font.body().weight(.semibold))
             .foregroundColor(DS.Colors.textTertiary)
             .padding(.leading, DS.Spacing.xs)
     }
@@ -933,12 +933,12 @@ struct SettingsView: View {
 
                 VStack(alignment: .leading, spacing: 2) {
                     Text(title)
-                        .font(DS.Font.subhead().weight(.semibold))
+                        .font(DS.Font.body().weight(.semibold))
                         .foregroundColor(DS.Colors.textPrimary)
                         .fixedSize(horizontal: false, vertical: true)
                     if let subtitle {
                         Text(subtitle)
-                            .font(DS.Font.caption())
+                            .font(DS.Font.body())
                             .foregroundColor(DS.Colors.textTertiary)
                             .fixedSize(horizontal: false, vertical: true)
                     }

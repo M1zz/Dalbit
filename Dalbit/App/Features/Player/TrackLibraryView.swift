@@ -197,12 +197,12 @@ struct TrackLibraryView: View {
                             .monospacedDigit()
                     }
                 }
-                .font(DS.Font.caption())
+                .font(DS.Font.body())
                 .foregroundColor(isCurrent ? DS.Colors.accent : DS.Colors.textSecondary)
                 .frame(minWidth: 26, alignment: .leading)
 
                 Text(sound.title)
-                    .font(DS.Font.callout().weight(isCurrent ? .semibold : .regular))
+                    .font(DS.Font.body().weight(isCurrent ? .semibold : .regular))
                     .foregroundColor(isCurrent ? DS.Colors.accent : DS.Colors.textPrimary)
                     .lineLimit(2)
                     .allowsTightening(true)

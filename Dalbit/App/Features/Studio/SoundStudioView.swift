@@ -311,7 +311,7 @@ struct SoundStudioView: View {
                     ForEach(StudioMood.all) { mood in
                         Button { apply(mood) } label: {
                             Label(mood.titleKey.localized, systemImage: mood.icon)
-                                .font(DS.Font.subhead().weight(.semibold))
+                                .font(DS.Font.body().weight(.semibold))
                                 .foregroundColor(DS.Colors.textPrimary)
                                 .padding(.horizontal, DS.Spacing.md)
                                 .padding(.vertical, DS.Spacing.sm)
@@ -325,7 +325,7 @@ struct SoundStudioView: View {
             }
 
             Text(L.Studio.quickHint.localized)
-                .font(DS.Font.caption())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.textSecondary)
                 .padding(.horizontal, DS.Spacing.screen)
         }
@@ -396,7 +396,7 @@ struct SoundStudioView: View {
             restartPreview()
         } label: {
             Label(titleKey.localized, systemImage: icon)
-                .font(DS.Font.subhead().weight(.semibold))
+                .font(DS.Font.body().weight(.semibold))
                 .foregroundColor(DS.Colors.textPrimary)
                 .padding(.horizontal, DS.Spacing.md)
                 .padding(.vertical, DS.Spacing.sm)
@@ -525,7 +525,7 @@ struct SoundStudioView: View {
                 if let filters = viewModel.filterDictionary[cat], !filters.isEmpty {
                     VStack(alignment: .leading, spacing: DS.Spacing.xs) {
                         Text(cat.displayName)
-                            .font(DS.Font.subhead().weight(.semibold))
+                            .font(DS.Font.body().weight(.semibold))
                             .foregroundColor(DS.Colors.textSecondary)
                             .padding(.horizontal, DS.Spacing.screen)
 
@@ -563,7 +563,7 @@ struct SoundStudioView: View {
                     .foregroundColor(on ? DS.Colors.onAccent : DS.Colors.accent)
                     .frame(width: 20)
                 Text(filter.displayName)
-                    .font(DS.Font.subhead())
+                    .font(DS.Font.body())
                     .foregroundColor(on ? DS.Colors.onAccent : DS.Colors.textPrimary)
                     .lineLimit(1)
                     .minimumScaleFactor(0.7)
@@ -647,11 +647,11 @@ struct SoundStudioView: View {
                     .foregroundColor(DS.Colors.accent)
                     .frame(width: 18)
                 Text(title)
-                    .font(DS.Font.caption())
+                    .font(DS.Font.body())
                     .foregroundColor(DS.Colors.textSecondary)
                 Spacer()
                 Text(display)
-                    .font(DS.Font.caption().weight(.bold))
+                    .font(DS.Font.body().weight(.bold))
                     .foregroundColor(DS.Colors.accent)
                     .monospacedDigit()
                     .contentTransition(.numericText())
@@ -688,11 +688,11 @@ struct SoundStudioView: View {
                     .foregroundColor(DS.Colors.accent)
                     .frame(width: 18)
                 Text(L.Studio.interval.localized)
-                    .font(DS.Font.caption())
+                    .font(DS.Font.body())
                     .foregroundColor(DS.Colors.textSecondary)
                 Spacer()
                 Text(String(format: "%.1f%@", selectedLayers[idx].variation.interval, L.Customize.seconds.localized))
-                    .font(DS.Font.caption().weight(.bold))
+                    .font(DS.Font.body().weight(.bold))
                     .foregroundColor(DS.Colors.accent)
             }
 
@@ -712,7 +712,7 @@ struct SoundStudioView: View {
                         .frame(height: 46)
                         .padding(.horizontal, DS.Spacing.md)
                     Text(L.Studio.intervalHint.localized)
-                        .font(DS.Font.caption())
+                        .font(DS.Font.body())
                         .foregroundColor(DS.Colors.textTertiary)
                         .multilineTextAlignment(.center)
                         .padding(.horizontal, DS.Spacing.sm)
@@ -832,12 +832,12 @@ struct SoundStudioView: View {
         Button(action: toggle) {
             HStack(spacing: DS.Spacing.xs) {
                 Text(name)
-                    .font(DS.Font.callout().weight(.semibold))
+                    .font(DS.Font.body().weight(.semibold))
                     .foregroundColor(DS.Colors.textPrimary)
                     .lineLimit(1)
                 Spacer(minLength: DS.Spacing.xs)
                 Text(Double(volume).formatted(.percent.precision(.fractionLength(0))))
-                    .font(DS.Font.caption())
+                    .font(DS.Font.body())
                     .monospacedDigit()
                     .foregroundColor(DS.Colors.textSecondary)
                     .contentTransition(.numericText())
@@ -858,7 +858,7 @@ struct SoundStudioView: View {
     private func removeButton(_ action: @escaping () -> Void) -> some View {
         Button(L.Studio.remove.localized, action: action)
             .buttonStyle(.borderless)
-            .font(DS.Font.subhead())
+            .font(DS.Font.body())
             .foregroundColor(DS.Colors.warm)
             .frame(maxWidth: .infinity, alignment: .trailing)
     }
@@ -925,7 +925,7 @@ struct SoundStudioView: View {
             Spacer()
             Text(value).monospacedDigit()
         }
-        .font(DS.Font.caption())
+        .font(DS.Font.body())
         .foregroundColor(DS.Colors.textSecondary)
         .padding(.top, DS.Spacing.xxs)
     }
@@ -950,11 +950,11 @@ struct SoundStudioView: View {
         } label: {
             HStack(spacing: DS.Spacing.xs) {
                 Text(title)
-                    .font(DS.Font.callout())
+                    .font(DS.Font.body())
                     .foregroundColor(DS.Colors.textPrimary)
                 Spacer(minLength: DS.Spacing.xs)
                 Text("\(count)")
-                    .font(DS.Font.caption())
+                    .font(DS.Font.body())
                     .monospacedDigit()
                     .foregroundColor(DS.Colors.textSecondary)
                 Image(systemName: "chevron.right")
@@ -980,7 +980,7 @@ struct SoundStudioView: View {
         Button(action: action) {
             HStack(spacing: DS.Spacing.xs) {
                 Text(name)
-                    .font(DS.Font.subhead())
+                    .font(DS.Font.body())
                     .foregroundColor(on ? DS.Colors.accent : DS.Colors.textSecondary)
                     .lineLimit(1)
                 Spacer(minLength: DS.Spacing.xs)

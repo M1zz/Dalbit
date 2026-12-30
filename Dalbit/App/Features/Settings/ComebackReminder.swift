@@ -95,7 +95,7 @@ struct ComebackReminderRows<Row: View>: View {
             Button(L.Reminder.denied.localized) {
                 if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
             }
-            .font(.footnote)
+            .font(.body)
             .padding(inset)
         }
     }

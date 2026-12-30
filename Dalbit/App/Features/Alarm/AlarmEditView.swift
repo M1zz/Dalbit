@@ -89,7 +89,7 @@ struct AlarmEditView: View {
                         toggleDay(day)
                     } label: {
                         Text(day.shortLabel)
-                            .font(DS.Font.subhead().weight(.semibold))
+                            .font(DS.Font.body().weight(.semibold))
                             // 원 크기는 고정이라 큰 글씨에서는 원 안에 맞춰 줄인다(읽는 이름은 VoiceOver 라벨이 따로 말한다).
                             .lineLimit(1)
                             .minimumScaleFactor(0.5)
@@ -112,7 +112,7 @@ struct AlarmEditView: View {
             }
             if selectedDays.isEmpty {
                 Text(L.Alarm.summaryOnce.localized)
-                    .font(DS.Font.caption())
+                    .font(DS.Font.body())
                     .foregroundColor(DS.Colors.textTertiary)
             }
         }

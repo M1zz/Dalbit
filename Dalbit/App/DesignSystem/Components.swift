@@ -230,7 +230,7 @@ struct SectionHeader: View {
 
             if let accessory {
                 Text(accessory)
-                    .font(DS.Font.caption().weight(.semibold))
+                    .font(DS.Font.body().weight(.semibold))
                     .foregroundColor(DS.Colors.accent)
                     .padding(.horizontal, DS.Spacing.xs)
                     .padding(.vertical, 2)
@@ -316,7 +316,7 @@ struct GlassSegmentedControl<Value: Hashable>: View {
                     }
                 } label: {
                     Text(item.title)
-                        .font(DS.Font.subhead().weight(isSelected ? .semibold : .regular))
+                        .font(DS.Font.body().weight(isSelected ? .semibold : .regular))
                         .foregroundColor(isSelected ? DS.Colors.textPrimary : DS.Colors.textSecondary)
                         .frame(maxWidth: .infinity)
                         .padding(.vertical, 7)

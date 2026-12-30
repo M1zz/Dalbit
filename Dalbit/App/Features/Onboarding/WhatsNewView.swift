@@ -85,7 +85,7 @@ struct WhatsNewView: View {
                                 .accessibilityAddTraits(.isHeader)
 
                             Text(String(format: L.WhatsNew.subtitle.localized, WhatsNewContent.version))
-                                .font(DS.Font.callout())
+                                .font(DS.Font.body())
                                 .foregroundColor(DS.Colors.textSecondary)
                                 .multilineTextAlignment(.center)
                         }
@@ -132,7 +132,7 @@ struct WhatsNewView: View {
                     .foregroundColor(DS.Colors.textPrimary)
                     .fixedSize(horizontal: false, vertical: true)
                 Text(item.detailKey.localized)
-                    .font(DS.Font.subhead())
+                    .font(DS.Font.body())
                     .foregroundColor(DS.Colors.textSecondary)
                     .fixedSize(horizontal: false, vertical: true)
             }

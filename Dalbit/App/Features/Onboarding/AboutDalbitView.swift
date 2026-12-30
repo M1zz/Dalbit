@@ -67,7 +67,7 @@ struct AboutDalbitView: View {
                 .font(DS.Font.headline())
                 .foregroundColor(DS.Colors.textPrimary)
             Text(markdown(body))
-                .font(DS.Font.callout())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.textSecondary)
                 .lineSpacing(5)
                 .fixedSize(horizontal: false, vertical: true)
@@ -98,10 +98,10 @@ struct AboutDalbitView: View {
     private func craftNote(_ titleKey: String, _ bodyKey: String) -> some View {
         VStack(alignment: .leading, spacing: DS.Spacing.xs) {
             Text(titleKey.localized)
-                .font(DS.Font.subhead().weight(.semibold))
+                .font(DS.Font.body().weight(.semibold))
                 .foregroundColor(DS.Colors.textPrimary)
             Text(markdown(bodyKey.localized))
-                .font(DS.Font.caption())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.textSecondary)
                 .lineSpacing(4)
                 .fixedSize(horizontal: false, vertical: true)
@@ -153,11 +153,11 @@ struct AboutDalbitView: View {
                 .frame(width: 22)
             VStack(alignment: .leading, spacing: 2) {
                 Text(title)
-                    .font(DS.Font.subhead())
+                    .font(DS.Font.body())
                     .foregroundColor(DS.Colors.textPrimary)
                 if let note {
                     Text(note)
-                        .font(DS.Font.caption())
+                        .font(DS.Font.body())
                         .foregroundColor(DS.Colors.textTertiary)
                         .fixedSize(horizontal: false, vertical: true)
                 }

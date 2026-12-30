@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 struct SavedSoundsListView: View {
     @EnvironmentObject var viewModel: CustomSoundViewModel
@@ -15,6 +16,8 @@ struct SavedSoundsListView: View {
     @Environment(\.accessibilityDifferentiateWithoutColor) private var differentiateWithoutColor
     @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
     @State private var searchText = ""
+    /// 즐겨찾기에 담을 때마다 하나씩 오른다 — 목록 위에서 별이 터진다(빼는 때는 오르지 않는다).
+    @State private var favoriteBursts = 0
     @FocusState private var isSearchFocused: Bool
     @State private var showCreateView = false
     /// 구독 화면을 연 자리. nil 이면 닫혀 있다 (→ PaywallEntry).
@@ -276,6 +279,7 @@ struct SavedSoundsListView: View {
                             // 몇 개가 걸렸는지 — 없을 때만이 아니라 있을 때도 알려 준다.
                             if !filteredSounds.isEmpty {
                                 Text(String(format: L.Listen.searchResultCount.localized, filteredSounds.count))
+                                    .leeoRolling(filteredSounds.count)
                                     .foregroundColor(DS.Colors.textTertiary)
                             }
                         }
@@ -286,7 +290,14 @@ struct SavedSoundsListView: View {
             .scrollContentBackground(.hidden)
             // 목록을 밀면 키보드가 내려간다 — 검색 결과를 보려는 동작과 자연스럽게 이어진다.
             .scrollDismissesKeyboard(.immediately)
+            .leeoBurst(trigger: favoriteBursts, symbol: "star.fill", color: DS.Colors.warm)
         }
+    }
+
+    /// 즐겨찾기 토글 — 담는 쪽일 때만 별을 터뜨린다.
+    private func toggleFavorite(_ sound: CustomSound) {
+        if !sound.isFavorite { favoriteBursts += 1 }
+        viewModel.toggleFavorite(sound)
     }
 
     /// 무료 사용자에게만 보이는 "내 사운드 N / 3". 한도에 닿으면 색으로 알린다.
@@ -306,6 +317,8 @@ struct SavedSoundsListView: View {
                     .animation(.default, value: userCount)
             }
             .foregroundColor(reached ? DS.Colors.warm : DS.Colors.textTertiary)
+            // 한도에 닿는 순간 살짝 흔들어 알린다.
+            .leeoShake(trigger: userCount, when: reached)
         }
     }
 
@@ -338,7 +351,7 @@ struct SavedSoundsListView: View {
         .accessibilityHint(L.A11y.playSoundHint.localized)
         // 밀어서 하는 일(즐겨찾기·편집·삭제)을 VoiceOver 동작으로도. 기본 소리는 지우거나 고칠 수 없다.
         .accessibilityActions {
-            Button(L.A11y.favorite.localized) { viewModel.toggleFavorite(sound) }
+            Button(L.A11y.favorite.localized) { toggleFavorite(sound) }
             Button(L.Common.edit.localized) { startEdit(sound) }
             if !sound.isPreset {
                 Button(L.Common.delete.localized) { deleteSound(sound) }
@@ -346,7 +359,7 @@ struct SavedSoundsListView: View {
         }
         // 왼쪽으로 밀기 → 즐겨찾기
         .swipeActions(edge: .leading, allowsFullSwipe: true) {
-            Button { viewModel.toggleFavorite(sound) } label: {
+            Button { toggleFavorite(sound) } label: {
                 Label(L.A11y.favorite.localized, systemImage: sound.isFavorite ? "star.slash.fill" : "star.fill")
             }
             .tint(DS.Colors.warm)

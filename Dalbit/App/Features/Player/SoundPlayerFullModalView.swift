@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 /**
  풀 모달 화면으로 보여지는 음원 플레이어 VIew
@@ -179,6 +180,7 @@ struct SoundPlayerFullModalView: View {
                                         Spacer()
                                         Text("\(String(format: "%.1f", position.distance))m")
                                             .font(DS.Font.body())
+                                            .leeoRolling(position.distance)
                                     }
                                     .foregroundColor(DS.Colors.textSecondary)
 
@@ -204,6 +206,7 @@ struct SoundPlayerFullModalView: View {
                                         Spacer()
                                         Text("\(Int(position.angle))°")
                                             .font(DS.Font.body())
+                                            .leeoRolling(position.angle)
                                     }
                                     .foregroundColor(DS.Colors.textSecondary)
 
@@ -229,6 +232,7 @@ struct SoundPlayerFullModalView: View {
                                         Spacer()
                                         Text("\(String(format: "%.1f", position.height))m")
                                             .font(DS.Font.body())
+                                            .leeoRolling(position.height)
                                     }
                                     .foregroundColor(DS.Colors.textSecondary)
 

@@ -6,13 +6,14 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 struct GestureCoachmark: View {
     let onDismiss: () -> Void
 
     var body: some View {
         ZStack {
-            Color.black.opacity(0.6).ignoresSafeArea()
+            LeeoScrim(dim: 0.6)
                 .contentShape(Rectangle())
                 .onTapGesture { onDismiss() }
 

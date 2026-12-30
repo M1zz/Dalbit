@@ -11,6 +11,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 /// 제목 + 부연 + 내용 한 덩어리. 이 대시보드의 기본 단위다.
 struct InsightCard<Content: View>: View {
@@ -89,13 +90,10 @@ struct InsightEmptyRow: View {
 
 struct InsightLoadingRow: View {
     var body: some View {
-        HStack(spacing: DS.Spacing.sm) {
-            ProgressView()
-            Text(L.Common.loading.localized)
-                .font(DS.Font.subhead())
-                .foregroundColor(DS.Colors.textSecondary)
-        }
-        .padding(.top, DS.Spacing.xxl)
+        // 무엇이 올지 모르는 동안은 뼈대 줄을 세운다. "불러오는 중" 은 VoiceOver 가 읽는다.
+        LeeoSkeletonRows()
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(L.Common.loading.localized)
     }
 }
 

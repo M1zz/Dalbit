@@ -8,12 +8,15 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 struct TrackLibraryView: View {
     @EnvironmentObject var viewModel: CustomSoundViewModel
     @EnvironmentObject var subscriptionManager: SubscriptionManager
     @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
     @State private var searchText = ""
+    /// 즐겨찾기에 담을 때마다 하나씩 오른다 — 목록 위에서 별이 터진다(빼는 때는 오르지 않는다).
+    @State private var favoriteBursts = 0
     @State private var showCreateView = false
     /// 구독 화면을 연 자리. nil 이면 닫혀 있다 (→ PaywallEntry).
     @State private var paywallEntry: PaywallEntry?
@@ -180,6 +183,13 @@ struct TrackLibraryView: View {
         .listStyle(.plain)
         .scrollContentBackground(.hidden)
         .scrollDismissesKeyboard(.immediately)
+        .leeoBurst(trigger: favoriteBursts, symbol: "star.fill", color: DS.Colors.warm)
+    }
+
+    /// 즐겨찾기 토글 — 담는 쪽일 때만 별을 터뜨린다.
+    private func toggleFavorite(_ sound: CustomSound) {
+        if !sound.isFavorite { favoriteBursts += 1 }
+        viewModel.toggleFavorite(sound)
     }
 
     /// 한 줄 = 번호 + 곡 이름. 즐겨찾기 · 편집 · 지우기는 밀어서 한다.
@@ -227,14 +237,14 @@ struct TrackLibraryView: View {
         .accessibilityAddTraits(isCurrent ? [.isButton, .isSelected] : .isButton)
         .accessibilityHint(L.A11y.playSoundHint.localized)
         .accessibilityActions {
-            Button(L.A11y.favorite.localized) { viewModel.toggleFavorite(sound) }
+            Button(L.A11y.favorite.localized) { toggleFavorite(sound) }
             Button(L.Common.edit.localized) { startEdit(sound) }
             if !sound.isPreset {
                 Button(L.Common.delete.localized) { deleteSound(sound) }
             }
         }
         .swipeActions(edge: .leading, allowsFullSwipe: true) {
-            Button { viewModel.toggleFavorite(sound) } label: {
+            Button { toggleFavorite(sound) } label: {
                 Label(L.A11y.favorite.localized, systemImage: sound.isFavorite ? "star.slash.fill" : "star.fill")
             }
             .tint(DS.Colors.accentFillBottom)

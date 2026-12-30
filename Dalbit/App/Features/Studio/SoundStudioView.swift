@@ -693,6 +693,7 @@ struct SoundStudioView: View {
                 Spacer()
                 Text(String(format: "%.1f%@", selectedLayers[idx].variation.interval, L.Customize.seconds.localized))
                     .font(DS.Font.body().weight(.bold))
+                    .leeoRolling(selectedLayers[idx].variation.interval)
                     .foregroundColor(DS.Colors.accent)
             }
 

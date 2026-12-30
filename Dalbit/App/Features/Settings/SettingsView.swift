@@ -190,7 +190,7 @@ struct SettingsView: View {
                     HStack {
                         Text(L.Subscription.restore.localized).foregroundColor(DS.Colors.textPrimary)
                         Spacer()
-                        if isRestoring { ProgressView() }
+                        LeeoPhaseIcon(isRestoring ? .loading : .idle)
                     }
                     .contentShape(Rectangle())
                 }
@@ -411,7 +411,7 @@ struct SettingsView: View {
                                iconColor: DS.Colors.accent,
                                title: L.Subscription.restore.localized,
                                subtitle: nil) {
-                        if isRestoring { ProgressView() }
+                        LeeoPhaseIcon(isRestoring ? .loading : .idle)
                     }
                 }
                 .buttonStyle(.plain)

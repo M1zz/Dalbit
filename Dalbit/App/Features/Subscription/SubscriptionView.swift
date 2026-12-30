@@ -294,7 +294,7 @@ struct SubscriptionView: View {
                         .tint(DS.Colors.accent)
 
                     Text(L.Subscription.loadingProducts.localized)
-                        .font(DS.Font.caption())
+                        .font(DS.Font.body())
                         .foregroundColor(DS.Colors.textTertiary)
 
                     Button(action: {

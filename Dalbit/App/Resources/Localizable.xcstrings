@@ -78976,13 +78976,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "カスタムサウンド10個まで"
+            "value" : "マイサウンド10個まで"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "커스텀 사운드 최대 10개"
+            "value" : "내 소리 최대 10개"
           }
         },
         "en-GB" : {
@@ -78994,13 +78994,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "最多 10 个自制声音"
+            "value" : "最多 10 个“我的声音”"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "最多 10 個自訂聲音"
+            "value" : "最多 10 個「我的聲音」"
           }
         },
         "ru" : {
@@ -81063,13 +81063,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "カスタムサウンド無制限"
+            "value" : "マイサウンド無制限"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "커스텀 사운드 무제한"
+            "value" : "내 소리 무제한"
           }
         },
         "en-GB" : {
@@ -81081,13 +81081,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "自制声音不限数量"
+            "value" : "“我的声音”不限数量"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "無限自訂聲音"
+            "value" : "「我的聲音」不限數量"
           }
         },
         "ru" : {

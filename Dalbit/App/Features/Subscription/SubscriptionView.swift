@@ -73,7 +73,7 @@ struct SubscriptionView: View {
                             }
                         }) {
                             Text(L.Subscription.restore.localized)
-                                .font(DS.Font.subhead())
+                                .font(DS.Font.body())
                                 .foregroundColor(DS.Colors.textSecondary)
                                 .underline()
                         }
@@ -84,7 +84,7 @@ struct SubscriptionView: View {
                         //    없앴다(2026-12-09) — 다시 만들지 말 것.
                         Button(action: { showOfferCodeSheet = true }) {
                             Label(L.Subscription.offerCode.localized, systemImage: "giftcard")
-                                .font(DS.Font.subhead())
+                                .font(DS.Font.body())
                                 .foregroundColor(DS.Colors.textSecondary)
                         }
                         .accessibilityIdentifier("subscription.offerCode")
@@ -151,7 +151,7 @@ struct SubscriptionView: View {
                 .multilineTextAlignment(.center)
 
             Text(L.Subscription.description.localized)
-                .font(DS.Font.callout())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.textSecondary)
                 .multilineTextAlignment(.center)
 
@@ -224,7 +224,7 @@ struct SubscriptionView: View {
                         .font(.system(size: 16))
                         .foregroundColor(feature.1 ? DS.Colors.success : DS.Colors.textTertiary)
                     Text(feature.0)
-                        .font(DS.Font.subhead())
+                        .font(DS.Font.body())
                         .foregroundColor(feature.1 ? DS.Colors.textPrimary : DS.Colors.textTertiary)
                 }
             }
@@ -303,7 +303,7 @@ struct SubscriptionView: View {
                         }
                     }) {
                         Text(L.Subscription.retry.localized)
-                            .font(DS.Font.subhead().weight(.medium))
+                            .font(DS.Font.body().weight(.medium))
                             .foregroundColor(DS.Colors.accent)
                     }
                 }
@@ -356,7 +356,7 @@ struct SubscriptionView: View {
         VStack(spacing: DS.Spacing.sm) {
             // 자동 갱신 안내 문구
             Text(L.Subscription.legalNotice.localized)
-                .font(DS.Font.caption())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.textTertiary)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
@@ -365,18 +365,18 @@ struct SubscriptionView: View {
             HStack(spacing: DS.Spacing.md) {
                 Button(action: { openURL(termsOfUseURL) }) {
                     Text(L.Subscription.termsOfUse.localized)
-                        .font(DS.Font.caption().weight(.medium))
+                        .font(DS.Font.body().weight(.medium))
                         .foregroundColor(DS.Colors.textSecondary)
                         .underline()
                 }
 
                 Text("·")
-                    .font(DS.Font.caption())
+                    .font(DS.Font.body())
                     .foregroundColor(DS.Colors.textTertiary)
 
                 Button(action: { openURL(privacyPolicyURL) }) {
                     Text(L.Subscription.privacyPolicy.localized)
-                        .font(DS.Font.caption().weight(.medium))
+                        .font(DS.Font.body().weight(.medium))
                         .foregroundColor(DS.Colors.textSecondary)
                         .underline()
                 }

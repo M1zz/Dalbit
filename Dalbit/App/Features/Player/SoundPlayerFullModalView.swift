@@ -134,7 +134,7 @@ struct SoundPlayerFullModalView: View {
                     } label: {
                         HStack {
                             Text(L.Player.positionAdjust.localized)
-                                .font(DS.Font.subhead())
+                                .font(DS.Font.body())
                             Image(systemName: showSpatialControls ? "chevron.up" : "chevron.down")
                                 .font(.system(size: 12))
                         }
@@ -154,7 +154,7 @@ struct SoundPlayerFullModalView: View {
                             VStack(alignment: .leading, spacing: DS.Spacing.xs) {
                                 HStack {
                                     Text(String(format: L.Player.layerFormat.localized, position.layerIndex + 1, position.layerName))
-                                        .font(DS.Font.subhead())
+                                        .font(DS.Font.body())
                                         .foregroundColor(DS.Colors.textPrimary)
 
                                     Spacer()
@@ -175,10 +175,10 @@ struct SoundPlayerFullModalView: View {
                                 VStack(alignment: .leading, spacing: DS.Spacing.xxs) {
                                     HStack {
                                         Text(L.Player.distance.localized)
-                                            .font(DS.Font.caption())
+                                            .font(DS.Font.body())
                                         Spacer()
                                         Text("\(String(format: "%.1f", position.distance))m")
-                                            .font(DS.Font.caption())
+                                            .font(DS.Font.body())
                                     }
                                     .foregroundColor(DS.Colors.textSecondary)
 
@@ -200,10 +200,10 @@ struct SoundPlayerFullModalView: View {
                                 VStack(alignment: .leading, spacing: DS.Spacing.xxs) {
                                     HStack {
                                         Text(L.Player.angle.localized)
-                                            .font(DS.Font.caption())
+                                            .font(DS.Font.body())
                                         Spacer()
                                         Text("\(Int(position.angle))°")
-                                            .font(DS.Font.caption())
+                                            .font(DS.Font.body())
                                     }
                                     .foregroundColor(DS.Colors.textSecondary)
 
@@ -225,10 +225,10 @@ struct SoundPlayerFullModalView: View {
                                 VStack(alignment: .leading, spacing: DS.Spacing.xxs) {
                                     HStack {
                                         Text(L.Player.height.localized)
-                                            .font(DS.Font.caption())
+                                            .font(DS.Font.body())
                                         Spacer()
                                         Text("\(String(format: "%.1f", position.height))m")
-                                            .font(DS.Font.caption())
+                                            .font(DS.Font.body())
                                     }
                                     .foregroundColor(DS.Colors.textSecondary)
 
@@ -317,7 +317,7 @@ struct SoundPlayerFullModalView: View {
         let positions = audioManager.getLayerPositions()
 
         layerPositions = layers.enumerated().map { index, layer in
-            let layerName = "\(layer.category.displayName) - \(layer.filter.displayName)"
+            let layerName = "\(layer.category.displayName) · \(layer.filter.displayName)"
 
             // 현재 위치 가져오기 (없으면 기본값 사용)
             var distance: Float = 2.0

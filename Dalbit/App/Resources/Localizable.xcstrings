@@ -5774,7 +5774,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The moon swells and settles on a ten-second cycle — six breaths a minute. That follows research showing heart-rate variability peaks and the parasympathetic system engages at five to seven breaths per minute. The movement is kept almost invisible on purpose: the point isn't to make you follow along, but to let your breathing slow **without you noticing**."
+            "value" : "The moon swells and settles on a ten-second cycle, six breaths a minute. That follows research showing heart-rate variability peaks and the parasympathetic system engages at five to seven breaths per minute. The movement is kept almost invisible on purpose: the point isn't to make you follow along, but to let your breathing slow **without you noticing**."
           }
         },
         "ja" : {
@@ -5792,7 +5792,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The moon swells and settles on a ten-second cycle — six breaths a minute. That follows research showing heart-rate variability peaks and the parasympathetic system engages at five to seven breaths per minute. The movement is kept almost invisible on purpose: the point isn't to make you follow along, but to let your breathing slow **without you noticing**."
+            "value" : "The moon swells and settles on a ten-second cycle, six breaths a minute. That follows research showing heart-rate variability peaks and the parasympathetic system engages at five to seven breaths per minute. The movement is kept almost invisible on purpose: the point isn't to make you follow along, but to let your breathing slow **without you noticing**."
           }
         },
         "zh-Hans" : {
@@ -5810,7 +5810,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Луна едва заметно растёт и уменьшается с периодом в десять секунд — шесть вдохов в минуту. Мы опирались на исследования: при пяти–семи вдохах в минуту вариабельность сердечного ритма максимальна, а парасимпатическая система активируется. Движение намеренно почти не видно: мы не просим вас дышать в такт, а хотим, чтобы дыхание замедлилось **само собой**."
+            "value" : "Луна едва заметно растёт и уменьшается с периодом в десять секунд, шесть вдохов в минуту. Мы опирались на исследования: при пяти–семи вдохах в минуту вариабельность сердечного ритма максимальна, а парасимпатическая система активируется. Движение намеренно почти не видно: мы не просим вас дышать в такт, а хотим, чтобы дыхание замедлилось **само собой**."
           }
         },
         "es" : {
@@ -5864,7 +5864,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Månen svulmer og falder til ro i en cyklus på ti sekunder – seks åndedrag i minuttet. Det bygger på forskning, der viser, at pulsvariationen er størst, og det parasympatiske nervesystem er mest aktivt ved fem til syv åndedrag i minuttet. Bevægelsen er med vilje næsten usynlig: Meningen er ikke, at du skal ånde med, men at din vejrtrækning **bliver langsommere, uden at du lægger mærke til det**."
+            "value" : "Månen svulmer og falder til ro i en cyklus på ti sekunder, seks åndedrag i minuttet. Det bygger på forskning, der viser, at pulsvariationen er størst, og det parasympatiske nervesystem er mest aktivt ved fem til syv åndedrag i minuttet. Bevægelsen er med vilje næsten usynlig: Meningen er ikke, at du skal ånde med, men at din vejrtrækning **bliver langsommere, uden at du lægger mærke til det**."
           }
         },
         "el" : {
@@ -5882,13 +5882,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bulan mengembang dan mengempis dalam siklus sepuluh detik — enam napas per menit. Ritme ini mengikuti penelitian yang menunjukkan variabilitas denyut jantung mencapai puncaknya dan sistem parasimpatis aktif pada lima sampai tujuh napas per menit. Gerakannya sengaja dibuat nyaris tak terlihat: tujuannya bukan membuatmu mengikutinya, tetapi membiarkan napasmu melambat **tanpa kamu sadari**."
+            "value" : "Bulan mengembang dan mengempis dalam siklus sepuluh detik, enam napas per menit. Ritme ini mengikuti penelitian yang menunjukkan variabilitas denyut jantung mencapai puncaknya dan sistem parasimpatis aktif pada lima sampai tujuh napas per menit. Gerakannya sengaja dibuat nyaris tak terlihat: tujuannya bukan membuatmu mengikutinya, tetapi membiarkan napasmu melambat **tanpa kamu sadari**."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Månen vokser og krymper ørlite, i en syklus på ti sekunder – seks pust i minuttet. Det bygger på forskning som viser at hjertefrekvensvariasjonen er størst og det parasympatiske nervesystemet mest aktivt ved fem til sju pust i minuttet. Bevegelsen er så diskret at du knapt merker den, med vilje: du skal ikke følge den bevisst, men la pusten din bli roligere **uten å legge merke til det**."
+            "value" : "Månen vokser og krymper ørlite, i en syklus på ti sekunder, seks pust i minuttet. Det bygger på forskning som viser at hjertefrekvensvariasjonen er størst og det parasympatiske nervesystemet mest aktivt ved fem til sju pust i minuttet. Bevegelsen er så diskret at du knapt merker den, med vilje: du skal ikke følge den bevisst, men la pusten din bli roligere **uten å legge merke til det**."
           }
         },
         "nl" : {
@@ -5906,7 +5906,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Månen växer och krymper nästan omärkligt, en gång på tio sekunder – sex andetag i minuten. Det följer forskning som visar att hjärtfrekvensvariabiliteten är som störst och det parasympatiska nervsystemet blir aktivt vid fem till sju andetag i minuten. Rörelsen är medvetet knappt synlig: tanken är inte att du ska andas med, utan att din andning ska **sakta ner utan att du märker det**."
+            "value" : "Månen växer och krymper nästan omärkligt, en gång på tio sekunder, sex andetag i minuten. Det följer forskning som visar att hjärtfrekvensvariabiliteten är som störst och det parasympatiska nervsystemet blir aktivt vid fem till sju andetag i minuten. Rörelsen är medvetet knappt synlig: tanken är inte att du ska andas med, utan att din andning ska **sakta ner utan att du märker det**."
           }
         },
         "tr" : {
@@ -6072,7 +6072,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cutting the sound at the end of a timer creates a silence sharp enough to wake you. So it fades out before the timer ends — and the same applies when you move between sounds."
+            "value" : "Cutting the sound at the end of a timer creates a silence sharp enough to wake you. So it fades out before the timer ends, and the same applies when you move between sounds."
           }
         },
         "ja" : {
@@ -6090,7 +6090,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cutting the sound at the end of a timer creates a silence sharp enough to wake you. So it fades out before the timer ends — and the same applies when you move between sounds."
+            "value" : "Cutting the sound at the end of a timer creates a silence sharp enough to wake you. So it fades out before the timer ends, and the same applies when you move between sounds."
           }
         },
         "zh-Hans" : {
@@ -6162,7 +6162,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvis lyden bare stopper, når timeren løber ud, er stilheden skarp nok til at vække dig. Derfor toner den ud, allerede inden timeren er slut – og det samme gælder, når du skifter fra en lyd til en anden."
+            "value" : "Hvis lyden bare stopper, når timeren løber ud, er stilheden skarp nok til at vække dig. Derfor toner den ud, allerede inden timeren er slut, og det samme gælder, når du skifter fra en lyd til en anden."
           }
         },
         "el" : {
@@ -6180,7 +6180,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suara yang tiba-tiba terputus di akhir timer menciptakan keheningan yang cukup tajam untuk membangunkanmu. Karena itu suara dibuat memudar sebelum timer berakhir — begitu juga saat kamu berpindah antarsuara."
+            "value" : "Suara yang tiba-tiba terputus di akhir timer menciptakan keheningan yang cukup tajam untuk membangunkanmu. Karena itu suara dibuat memudar sebelum timer berakhir, begitu juga saat kamu berpindah antarsuara."
           }
         },
         "nb" : {
@@ -6204,7 +6204,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Om ljudet bara tystnar när timern går ut blir tystnaden så skarp att den kan väcka dig. Därför tonar det ut långsamt redan innan tiden är slut – och likadant när du byter ljud."
+            "value" : "Om ljudet bara tystnar när timern går ut blir tystnaden så skarp att den kan väcka dig. Därför tonar det ut långsamt redan innan tiden är slut, och likadant när du byter ljud."
           }
         },
         "tr" : {
@@ -6370,7 +6370,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "While a sound plays, a shadow slowly creeps across the moon. It isn't a gauge of time remaining — it's a way to feel time passing without a number. Numbers are the enemy of falling asleep."
+            "value" : "While a sound plays, a shadow slowly creeps across the moon. It isn't a gauge of time remaining. It's a way to feel time passing without a number. Numbers are the enemy of falling asleep."
           }
         },
         "ja" : {
@@ -6388,7 +6388,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "While a sound plays, a shadow slowly creeps across the moon. It isn't a gauge of time remaining — it's a way to feel time passing without a number. Numbers are the enemy of falling asleep."
+            "value" : "While a sound plays, a shadow slowly creeps across the moon. It isn't a gauge of time remaining. It's a way to feel time passing without a number. Numbers are the enemy of falling asleep."
           }
         },
         "zh-Hans" : {
@@ -6418,7 +6418,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Während ein Sound läuft, schiebt sich langsam ein Schatten über den Mond. Das ist keine Anzeige der Restzeit, sondern soll dich spüren lassen, dass Zeit vergeht – ohne eine Zahl. Zahlen halten wach."
+            "value" : "Während ein Sound läuft, schiebt sich langsam ein Schatten über den Mond. Das ist keine Anzeige der Restzeit, sondern soll dich spüren lassen, dass Zeit vergeht , ohne eine Zahl. Zahlen halten wach."
           }
         },
         "fr" : {
@@ -6460,7 +6460,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mens en lyd spiller, kryber en skygge langsomt ind over månen. Det er ikke et ur, der viser, hvor lang tid der er tilbage – det er en måde at mærke tiden gå uden et tal. Tal er søvnens værste fjende."
+            "value" : "Mens en lyd spiller, kryber en skygge langsomt ind over månen. Det er ikke et ur, der viser, hvor lang tid der er tilbage. Det er en måde at mærke tiden gå uden et tal. Tal er søvnens værste fjende."
           }
         },
         "el" : {
@@ -6478,7 +6478,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Selama suara diputar, bayangan perlahan merayap di atas bulan. Itu bukan penunjuk sisa waktu — melainkan cara merasakan waktu berlalu tanpa angka. Angka adalah musuh bagi tidur."
+            "value" : "Selama suara diputar, bayangan perlahan merayap di atas bulan. Itu bukan penunjuk sisa waktu, melainkan cara merasakan waktu berlalu tanpa angka. Angka adalah musuh bagi tidur."
           }
         },
         "nb" : {
@@ -6704,7 +6704,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Фон — тёмный космос, а светятся только луна и одна нужная кнопка. Карточки и кнопки сделаны из стекла, а не из непрозрачных панелей, поэтому звёзды продолжают плыть позади них. Идея проста: не слепить ярким светом глаза, которые вот-вот закроются."
+            "value" : "Фон: тёмный космос, а светятся только луна и одна нужная кнопка. Карточки и кнопки сделаны из стекла, а не из непрозрачных панелей, поэтому звёзды продолжают плыть позади них. Идея проста: не слепить ярким светом глаза, которые вот-вот закроются."
           }
         },
         "es" : {
@@ -6966,7 +6966,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A little anonymous data is collected to improve the app — numbers like how long sounds played. But **the names you give your sounds never leave your device.** People name them after their children, or someone they love. That isn't a statistic; it's their story."
+            "value" : "A little anonymous data is collected to improve the app: numbers like how long sounds played. But **the names you give your sounds never leave your device.** People name them after their children, or someone they love. That isn't a statistic; it's their story."
           }
         },
         "ja" : {
@@ -6984,7 +6984,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A little anonymous data is collected to improve the app — numbers like how long sounds played. But **the names you give your sounds never leave your device.** People name them after their children, or someone they love. That isn't a statistic; it's their story."
+            "value" : "A little anonymous data is collected to improve the app: numbers like how long sounds played. But **the names you give your sounds never leave your device.** People name them after their children, or someone they love. That isn't a statistic; it's their story."
           }
         },
         "zh-Hans" : {
@@ -7002,7 +7002,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Чтобы улучшать приложение, мы собираем немного анонимной статистики — например, сколько времени играл звук. Но **названия ваших звуков никогда не отправляются.** Многие называют их именами детей или любимых людей. Это не статистика, а их история."
+            "value" : "Чтобы улучшать приложение, мы собираем немного анонимной статистики: например, сколько времени играл звук. Но **названия ваших звуков никогда не отправляются.** Многие называют их именами детей или любимых людей. Это не статистика, а их история."
           }
         },
         "es" : {
@@ -7056,7 +7056,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der indsamles en smule anonyme data for at gøre appen bedre – tal som, hvor længe lydene har spillet. Men **navnene på dine lyde forlader aldrig din enhed.** Folk opkalder dem efter deres børn eller en, de elsker. Det er ikke statistik, det er deres historie."
+            "value" : "Der indsamles en smule anonyme data for at gøre appen bedre: tal som, hvor længe lydene har spillet. Men **navnene på dine lyde forlader aldrig din enhed.** Folk opkalder dem efter deres børn eller en, de elsker. Det er ikke statistik, det er deres historie."
           }
         },
         "el" : {
@@ -7074,13 +7074,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sedikit data anonim dikumpulkan untuk meningkatkan aplikasi — berupa angka seperti berapa lama suara diputar. Tetapi **nama yang kamu berikan pada suaramu tidak pernah meninggalkan perangkatmu.** Orang menamainya dengan nama anak mereka, atau seseorang yang mereka sayangi. Itu bukan statistik; itu cerita mereka."
+            "value" : "Sedikit data anonim dikumpulkan untuk meningkatkan aplikasi: berupa angka seperti berapa lama suara diputar. Tetapi **nama yang kamu berikan pada suaramu tidak pernah meninggalkan perangkatmu.** Orang menamainya dengan nama anak mereka, atau seseorang yang mereka sayangi. Itu bukan statistik; itu cerita mereka."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Litt anonym statistikk samles inn for å gjøre appen bedre – tall som hvor lenge lydene har spilt. Men **navnene du gir lydene dine forlater aldri enheten.** Mange oppkaller dem etter barna sine eller noen de er glad i. Det er ikke statistikk, det er historien deres."
+            "value" : "Litt anonym statistikk samles inn for å gjøre appen bedre: tall som hvor lenge lydene har spilt. Men **navnene du gir lydene dine forlater aldri enheten.** Mange oppkaller dem etter barna sine eller noen de er glad i. Det er ikke statistikk, det er historien deres."
           }
         },
         "nl" : {
@@ -7098,7 +7098,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lite anonym statistik samlas in för att förbättra appen – siffror som hur länge ljuden spelats. Men **namnen du ger dina ljud lämnar aldrig din enhet.** Många döper dem efter sina barn eller någon de älskar. Det är ingen statistik, utan deras berättelse."
+            "value" : "Lite anonym statistik samlas in för att förbättra appen: siffror som hur länge ljuden spelats. Men **namnen du ger dina ljud lämnar aldrig din enhet.** Många döper dem efter sina barn eller någon de älskar. Det är ingen statistik, utan deras berättelse."
           }
         },
         "tr" : {
@@ -7264,7 +7264,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In this app, the screen going dark and the app being ended mid-playback isn't an edge case — it's **the normal path**. Everything is built on that assumption. The sound continues with the screen off, and when you come back the app only counts the time you actually heard."
+            "value" : "In this app, the screen going dark and the app being ended mid-playback isn't an edge case. It's **the normal path**. Everything is built on that assumption. The sound continues with the screen off, and when you come back the app only counts the time you actually heard."
           }
         },
         "ja" : {
@@ -7282,7 +7282,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In this app, the screen going dark and the app being ended mid-playback isn't an edge case — it's **the normal path**. Everything is built on that assumption. The sound continues with the screen off, and when you come back the app only counts the time you actually heard."
+            "value" : "In this app, the screen going dark and the app being ended mid-playback isn't an edge case. It's **the normal path**. Everything is built on that assumption. The sound continues with the screen off, and when you come back the app only counts the time you actually heard."
           }
         },
         "zh-Hans" : {
@@ -7300,7 +7300,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В этом приложении погасший экран и закрытое приложение во время воспроизведения — не исключение, а **обычное дело**. Мы строили всё именно так. Звук продолжается при выключенном экране, а когда вы вернётесь, приложение засчитает только то время, которое вы действительно слушали."
+            "value" : "В этом приложении погасший экран и закрытое приложение во время воспроизведения это не исключение, а **обычное дело**. Мы строили всё именно так. Звук продолжается при выключенном экране, а когда вы вернётесь, приложение засчитает только то время, которое вы действительно слушали."
           }
         },
         "es" : {
@@ -7354,7 +7354,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I denne app er det ikke en undtagelse, at skærmen går i sort, og appen bliver lukket midt i afspilningen – det er **det helt normale**. Alt er bygget ud fra den antagelse. Lyden fortsætter med slukket skærm, og når du vender tilbage, tæller appen kun den tid, du faktisk har lyttet."
+            "value" : "I denne app er det ikke en undtagelse, at skærmen går i sort, og appen bliver lukket midt i afspilningen. Det er **det helt normale**. Alt er bygget ud fra den antagelse. Lyden fortsætter med slukket skærm, og når du vender tilbage, tæller appen kun den tid, du faktisk har lyttet."
           }
         },
         "el" : {
@@ -7372,7 +7372,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Di aplikasi ini, layar yang gelap dan aplikasi yang tertutup di tengah pemutaran bukan kasus langka — itu **jalur yang biasa**. Semuanya dibangun dengan anggapan itu. Suara terus berlanjut saat layar mati, dan saat kamu kembali, aplikasi hanya menghitung waktu yang benar-benar kamu dengar."
+            "value" : "Di aplikasi ini, layar yang gelap dan aplikasi yang tertutup di tengah pemutaran bukan kasus langka. Itu **jalur yang biasa**. Semuanya dibangun dengan anggapan itu. Suara terus berlanjut saat layar mati, dan saat kamu kembali, aplikasi hanya menghitung waktu yang benar-benar kamu dengar."
           }
         },
         "nb" : {
@@ -7396,7 +7396,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I den här appen är det inte ett undantag att skärmen släcks och appen avslutas under uppspelning – det är **det vanliga**. Allt är byggt med det i åtanke. Ljudet fortsätter med skärmen av, och när du kommer tillbaka räknar appen bara den tid du faktiskt hörde."
+            "value" : "I den här appen är det inte ett undantag att skärmen släcks och appen avslutas under uppspelning. Det är **det vanliga**. Allt är byggt med det i åtanke. Ljudet fortsätter med skärmen av, och när du kommer tillbaka räknar appen bara den tid du faktiskt hörde."
           }
         },
         "tr" : {
@@ -8754,7 +8754,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "· Save a mix you like, and the next night it's one tap.\n· Sounds layer — rain plus water drops plus piano.\n· Beyond volume, you can shape how often drops fall and how high they sit.\n· The sleep timer takes the sound away for you."
+            "value" : "· Save a mix you like, and the next night it's one tap.\n· Sounds layer: rain plus water drops plus piano.\n· Beyond volume, you can shape how often drops fall and how high they sit.\n· The sleep timer takes the sound away for you."
           }
         },
         "ja" : {
@@ -8772,7 +8772,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "· Save a mix you like, and the next night it's one tap.\n· Sounds layer — rain plus water drops plus piano.\n· Beyond volume, you can shape how often drops fall and how high they sit.\n· The sleep timer takes the sound away for you."
+            "value" : "· Save a mix you like, and the next night it's one tap.\n· Sounds layer: rain plus water drops plus piano.\n· Beyond volume, you can shape how often drops fall and how high they sit.\n· The sleep timer takes the sound away for you."
           }
         },
         "zh-Hans" : {
@@ -8790,7 +8790,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "· Сохраните понравившееся сочетание — и следующей ночью хватит одного касания.\n· Звуки можно накладывать друг на друга: дождь, капли воды и пианино.\n· Кроме громкости, можно менять частоту падения капель и высоту звука.\n· Таймер сна сам уберёт звук, когда нужно."
+            "value" : "· Сохраните понравившееся сочетание, и следующей ночью хватит одного касания.\n· Звуки можно накладывать друг на друга: дождь, капли воды и пианино.\n· Кроме громкости, можно менять частоту падения капель и высоту звука.\n· Таймер сна сам уберёт звук, когда нужно."
           }
         },
         "es" : {
@@ -8844,7 +8844,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "· Gem et mix, du kan lide, og næste aften klarer du den med ét tryk.\n· Lyde kan lægges oven på hinanden – regn plus vanddråber plus klaver.\n· Du kan ændre mere end lydstyrken: Hvor ofte dråberne falder, og hvor højt de ligger.\n· Søvntimeren fjerner lyden for dig."
+            "value" : "· Gem et mix, du kan lide, og næste aften klarer du den med ét tryk.\n· Lyde kan lægges oven på hinanden: regn plus vanddråber plus klaver.\n· Du kan ændre mere end lydstyrken: Hvor ofte dråberne falder, og hvor højt de ligger.\n· Søvntimeren fjerner lyden for dig."
           }
         },
         "el" : {
@@ -8862,13 +8862,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "· Simpan campuran favoritmu, dan malam berikutnya cukup satu ketukan.\n· Suara bisa ditumpuk — hujan, tetesan air, dan piano.\n· Selain volume, kamu bisa mengatur seberapa sering tetesan jatuh dan setinggi apa nadanya.\n· Timer tidur yang menyingkirkan suara untukmu."
+            "value" : "· Simpan campuran favoritmu, dan malam berikutnya cukup satu ketukan.\n· Suara bisa ditumpuk: hujan, tetesan air, dan piano.\n· Selain volume, kamu bisa mengatur seberapa sering tetesan jatuh dan setinggi apa nadanya.\n· Timer tidur yang menyingkirkan suara untukmu."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "· Lagre en miks du liker, så er det ett trykk neste kveld.\n· Lydene kan legges i lag – regn, vanndråper og piano.\n· Ved siden av volum kan du justere hvor ofte dråpene faller og hvor høyt lydene ligger.\n· Søvntimeren tar bort lyden for deg."
+            "value" : "· Lagre en miks du liker, så er det ett trykk neste kveld.\n· Lydene kan legges i lag: regn, vanndråper og piano.\n· Ved siden av volum kan du justere hvor ofte dråpene faller og hvor høyt lydene ligger.\n· Søvntimeren tar bort lyden for deg."
           }
         },
         "nl" : {
@@ -8886,7 +8886,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "· Spara en mix du gillar, så räcker det med ett tryck nästa kväll.\n· Ljud kan läggas i lager – regn, vattendroppar och piano.\n· Förutom volymen kan du ställa in hur ofta dropparna faller och hur högt de ligger.\n· Sovtimern tar bort ljudet åt dig."
+            "value" : "· Spara en mix du gillar, så räcker det med ett tryck nästa kväll.\n· Ljud kan läggas i lager: regn, vattendroppar och piano.\n· Förutom volymen kan du ställa in hur ofta dropparna faller och hur högt de ligger.\n· Sovtimern tar bort ljudet åt dig."
           }
         },
         "tr" : {
@@ -9052,7 +9052,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "There is no shortage of white noise. The problem was never how many exist — it was **the time it takes to find the one that fits you**. You scroll a list, sample a few dozen, finally land on something good, and the next night you start over.\n\nDalbit exists to end that loop. You build instead of search, and what you build stays."
+            "value" : "There is no shortage of white noise. The problem was never how many exist. It was **the time it takes to find the one that fits you**. You scroll a list, sample a few dozen, finally land on something good, and the next night you start over.\n\nDalbit exists to end that loop. You build instead of search, and what you build stays."
           }
         },
         "ja" : {
@@ -9070,7 +9070,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "There is no shortage of white noise. The problem was never how many exist — it was **the time it takes to find the one that fits you**. You scroll a list, sample a few dozen, finally land on something good, and the next night you start over.\n\nDalbit exists to end that loop. You build instead of search, and what you build stays."
+            "value" : "There is no shortage of white noise. The problem was never how many exist. It was **the time it takes to find the one that fits you**. You scroll a list, sample a few dozen, finally land on something good, and the next night you start over.\n\nDalbit exists to end that loop. You build instead of search, and what you build stays."
           }
         },
         "zh-Hans" : {
@@ -9088,7 +9088,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Белого шума и так хватает. Дело не в количестве, а в том, **сколько времени уходит на поиск того самого звука**. Вы листаете список, пробуете десятки вариантов, наконец находите подходящий — а на следующую ночь всё начинается заново.\n\nDalbit создан, чтобы разорвать этот круг. Вы не ищете, а создаёте, и созданное остаётся с вами."
+            "value" : "Белого шума и так хватает. Дело не в количестве, а в том, **сколько времени уходит на поиск того самого звука**. Вы листаете список, пробуете десятки вариантов, наконец находите подходящий. А на следующую ночь всё начинается заново.\n\nDalbit создан, чтобы разорвать этот круг. Вы не ищете, а создаёте, и созданное остаётся с вами."
           }
         },
         "es" : {
@@ -9142,7 +9142,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der er hvid støj nok i verden. Problemet var aldrig, hvor mange der findes – det var **den tid, det tager at finde den ene, der passer til dig**. Du ruller gennem en liste, prøver flere dusin, lander endelig på noget godt, og næste aften starter du forfra.\n\nDalbit findes for at bryde den cirkel. Du bygger i stedet for at lede, og det, du bygger, bliver."
+            "value" : "Der er hvid støj nok i verden. Problemet var aldrig, hvor mange der findes. Det var **den tid, det tager at finde den ene, der passer til dig**. Du ruller gennem en liste, prøver flere dusin, lander endelig på noget godt, og næste aften starter du forfra.\n\nDalbit findes for at bryde den cirkel. Du bygger i stedet for at lede, og det, du bygger, bliver."
           }
         },
         "el" : {
@@ -9154,19 +9154,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Valkoista kohinaa on jo yllin kyllin. Ongelma ei ollut määrä vaan **aika, joka menee juuri sinulle sopivan äänen etsimiseen**. Selaat listaa, kokeilet kymmeniä, löydät vihdoin hyvän – ja seuraavana yönä aloitat alusta.\n\nDalbit on tehty katkaisemaan se kierre. Etsimisen sijaan rakennat, ja rakentamasi säilyy."
+            "value" : "Valkoista kohinaa on jo yllin kyllin. Ongelma ei ollut määrä vaan **aika, joka menee juuri sinulle sopivan äänen etsimiseen**. Selaat listaa, kokeilet kymmeniä, löydät vihdoin hyvän. Ja seuraavana yönä aloitat alusta.\n\nDalbit on tehty katkaisemaan se kierre. Etsimisen sijaan rakennat, ja rakentamasi säilyy."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "White noise tidak pernah kekurangan. Masalahnya bukan berapa banyak yang ada — melainkan **waktu yang dibutuhkan untuk menemukan yang cocok denganmu**. Kamu menggulir daftar, mencoba puluhan, akhirnya menemukan yang bagus, lalu malam berikutnya mengulang dari awal.\n\nDalbit ada untuk mengakhiri siklus itu. Kamu meracik, bukan mencari, dan hasil racikanmu tetap tersimpan."
+            "value" : "White noise tidak pernah kekurangan. Masalahnya bukan berapa banyak yang ada, melainkan **waktu yang dibutuhkan untuk menemukan yang cocok denganmu**. Kamu menggulir daftar, mencoba puluhan, akhirnya menemukan yang bagus, lalu malam berikutnya mengulang dari awal.\n\nDalbit ada untuk mengakhiri siklus itu. Kamu meracik, bukan mencari, dan hasil racikanmu tetap tersimpan."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Det finnes allerede mer enn nok hvit støy. Problemet var aldri hvor mange det finnes, men **tiden det tar å finne den som passer deg**. Du blar i en liste, prøver noen titalls og lander til slutt på noe bra – og neste kveld begynner du på nytt.\n\nDalbit er laget for å gjøre slutt på det. Du bygger i stedet for å lete, og det du bygger, blir."
+            "value" : "Det finnes allerede mer enn nok hvit støy. Problemet var aldri hvor mange det finnes, men **tiden det tar å finne den som passer deg**. Du blar i en liste, prøver noen titalls og lander til slutt på noe bra. Og neste kveld begynner du på nytt.\n\nDalbit er laget for å gjøre slutt på det. Du bygger i stedet for å lete, og det du bygger, blir."
           }
         },
         "nl" : {
@@ -9184,7 +9184,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Det finns redan gott om vitt brus. Problemet var aldrig hur många det finns, utan **tiden det tar att hitta det som passar just dig**. Du scrollar i en lista, provar några dussin, hittar till slut något bra – och nästa kväll börjar du om.\n\nDalbit finns för att få slut på det. Du skapar i stället för att leta, och det du skapar finns kvar."
+            "value" : "Det finns redan gott om vitt brus. Problemet var aldrig hur många det finns, utan **tiden det tar att hitta det som passar just dig**. Du scrollar i en lista, provar några dussin, hittar till slut något bra. Och nästa kväll börjar du om.\n\nDalbit finns för att få slut på det. Du skapar i stället för att leta, och det du skapar finns kvar."
           }
         },
         "tr" : {
@@ -22015,7 +22015,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bugs, ideas, questions — we're listening"
+            "value" : "Bugs, ideas, questions: we're listening"
           }
         },
         "ja" : {
@@ -22033,7 +22033,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bugs, ideas, questions — we're listening"
+            "value" : "Bugs, ideas, questions: we're listening"
           }
         },
         "zh-Hans" : {
@@ -22051,7 +22051,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ошибки, идеи, вопросы — мы читаем всё"
+            "value" : "Ошибки, идеи, вопросы: мы читаем всё"
           }
         },
         "es" : {
@@ -22063,7 +22063,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fehler, Ideen, Fragen – wir hören zu"
+            "value" : "Fehler, Ideen, Fragen: wir hören zu"
           }
         },
         "fr" : {
@@ -22099,13 +22099,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chyby, nápady, otázky – ozvěte se nám"
+            "value" : "Chyby, nápady, otázky: ozvěte se nám"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fejl, idéer, spørgsmål – vi lytter"
+            "value" : "Fejl, idéer, spørgsmål: vi lytter"
           }
         },
         "el" : {
@@ -22117,19 +22117,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viat, ideat ja kysymykset – kerro meille"
+            "value" : "Viat, ideat ja kysymykset: kerro meille"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bug, ide, pertanyaan — kami mendengarkan"
+            "value" : "Bug, ide, pertanyaan: kami mendengarkan"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Feil, ideer, spørsmål – vi vil gjerne høre fra deg"
+            "value" : "Feil, ideer, spørsmål: vi vil gjerne høre fra deg"
           }
         },
         "nl" : {
@@ -22147,7 +22147,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buggar, idéer, frågor – vi lyssnar"
+            "value" : "Buggar, idéer, frågor: vi lyssnar"
           }
         },
         "tr" : {
@@ -28869,7 +28869,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No favorites yet — press and hold the moon to add one"
+            "value" : "No favorites yet. Press and hold the moon to add one"
           }
         },
         "ja" : {
@@ -28881,13 +28881,13 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "아직 즐겨찾기가 없어요 — 달을 지그시 눌러 담아보세요"
+            "value" : "아직 즐겨찾기가 없어요. 달을 지그시 눌러 담아보세요"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No favourites yet — press and hold the moon to add one"
+            "value" : "No favourites yet. Press and hold the moon to add one"
           }
         },
         "zh-Hans" : {
@@ -28905,7 +28905,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В избранном пока пусто — нажмите и удерживайте луну, чтобы добавить звук"
+            "value" : "В избранном пока пусто. Нажмите и удерживайте луну, чтобы добавить звук"
           }
         },
         "es" : {
@@ -28917,7 +28917,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Noch keine Favoriten – halte den Mond gedrückt, um einen hinzuzufügen"
+            "value" : "Noch keine Favoriten. Halte den Mond gedrückt, um einen hinzuzufügen"
           }
         },
         "fr" : {
@@ -28953,13 +28953,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zatím žádné oblíbené – dlouze stiskněte měsíc a přidejte je"
+            "value" : "Zatím žádné oblíbené. Dlouze stiskněte měsíc a přidejte je"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ingen favoritter endnu – tryk og hold på månen for at tilføje en"
+            "value" : "Ingen favoritter endnu. Tryk og hold på månen for at tilføje en"
           }
         },
         "el" : {
@@ -28971,19 +28971,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ei vielä suosikkeja – paina kuuta pitkään lisätäksesi"
+            "value" : "Ei vielä suosikkeja. Paina kuuta pitkään lisätäksesi"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Belum ada favorit — tekan lama bulan untuk menambahkan"
+            "value" : "Belum ada favorit. Tekan lama bulan untuk menambahkan"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ingen favoritter ennå – trykk og hold på månen for å legge til en"
+            "value" : "Ingen favoritter ennå. Trykk og hold på månen for å legge til en"
           }
         },
         "nl" : {
@@ -29001,7 +29001,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Inga favoriter än – håll nere månen för att lägga till en"
+            "value" : "Inga favoriter än. Håll nere månen för att lägga till en"
           }
         },
         "tr" : {
@@ -29501,7 +29501,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Смахните вниз — библиотека"
+            "value" : "Смахните вниз: библиотека"
           }
         },
         "es" : {
@@ -29650,7 +29650,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Смахните в сторону — другой звук"
+            "value" : "Смахните в сторону: другой звук"
           }
         },
         "es" : {
@@ -29799,7 +29799,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Смахните вверх — таймер сна"
+            "value" : "Смахните вверх: таймер сна"
           }
         },
         "es" : {
@@ -29948,7 +29948,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Коснитесь — воспроизведение / пауза"
+            "value" : "Коснитесь: воспроизведение / пауза"
           }
         },
         "es" : {
@@ -30842,7 +30842,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сильный дождь и раскаты грома — полное погружение"
+            "value" : "Сильный дождь и раскаты грома: полное погружение"
           }
         },
         "es" : {
@@ -34375,7 +34375,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "You try rain, switch to waves, go looking for something else — and the hour you meant to sleep is gone. Dalbit exists to take that search away."
+            "value" : "You try rain, switch to waves, go looking for something else, and the hour you meant to sleep is gone. Dalbit exists to take that search away."
           }
         },
         "ja" : {
@@ -34393,7 +34393,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "You try rain, switch to waves, go looking for something else — and the hour you meant to sleep is gone. Dalbit exists to take that search away."
+            "value" : "You try rain, switch to waves, go looking for something else, and the hour you meant to sleep is gone. Dalbit exists to take that search away."
           }
         },
         "zh-Hans" : {
@@ -34411,7 +34411,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Включили дождь, потом волны, потом ещё что-то — и время для сна незаметно ушло. Dalbit создан, чтобы вам больше не приходилось искать."
+            "value" : "Включили дождь, потом волны, потом ещё что-то, и время для сна незаметно ушло. Dalbit создан, чтобы вам больше не приходилось искать."
           }
         },
         "es" : {
@@ -34423,7 +34423,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Erst Regen, dann Wellen, dann wieder etwas anderes – und schon ist die Zeit zum Einschlafen vorbei. Dalbit gibt es, damit du nicht mehr suchen musst."
+            "value" : "Erst Regen, dann Wellen, dann wieder etwas anderes, und schon ist die Zeit zum Einschlafen vorbei. Dalbit gibt es, damit du nicht mehr suchen musst."
           }
         },
         "fr" : {
@@ -34465,7 +34465,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du prøver regn, skifter til bølger, leder efter noget helt tredje – og den time, du ville bruge på at sove, er væk. Dalbit findes for at tage den leden fra dig."
+            "value" : "Du prøver regn, skifter til bølger, leder efter noget helt tredje, og den time, du ville bruge på at sove, er væk. Dalbit findes for at tage den leden fra dig."
           }
         },
         "el" : {
@@ -34477,19 +34477,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kokeilet sadetta, vaihdat aaltoihin, etsit taas jotain muuta – ja nukkumaanmenoaika meni jo. Dalbit on tehty poistamaan tuo etsiminen."
+            "value" : "Kokeilet sadetta, vaihdat aaltoihin, etsit taas jotain muuta, ja nukkumaanmenoaika meni jo. Dalbit on tehty poistamaan tuo etsiminen."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kamu mencoba hujan, ganti ke ombak, lalu mencari yang lain — dan jam tidurmu pun lewat. Dalbit hadir untuk menghapus pencarian itu."
+            "value" : "Kamu mencoba hujan, ganti ke ombak, lalu mencari yang lain, dan jam tidurmu pun lewat. Dalbit hadir untuk menghapus pencarian itu."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du prøver regn, bytter til bølger, leter videre – og timen du skulle sove i, er borte. Dalbit er laget for at du slipper å lete."
+            "value" : "Du prøver regn, bytter til bølger, leter videre, og timen du skulle sove i, er borte. Dalbit er laget for at du slipper å lete."
           }
         },
         "nl" : {
@@ -34507,7 +34507,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du provar regn, byter till vågor, letar efter något annat – och timmen då du skulle sova är borta. Dalbit finns för att ta bort det letandet."
+            "value" : "Du provar regn, byter till vågor, letar efter något annat, och timmen då du skulle sova är borta. Dalbit finns för att ta bort det letandet."
           }
         },
         "tr" : {
@@ -34673,7 +34673,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Water drops over rain, piano over that. Set each volume and how often the drops fall, save it once — and from the next night on it's a single tap."
+            "value" : "Water drops over rain, piano over that. Set each volume and how often the drops fall, save it once, and from the next night on it's a single tap."
           }
         },
         "ja" : {
@@ -34691,7 +34691,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Water drops over rain, piano over that. Set each volume and how often the drops fall, save it once — and from the next night on it's a single tap."
+            "value" : "Water drops over rain, piano over that. Set each volume and how often the drops fall, save it once, and from the next night on it's a single tap."
           }
         },
         "zh-Hans" : {
@@ -34709,7 +34709,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Капли воды поверх дождя, поверх них — пианино. Настройте громкость каждого слоя и частоту капель, сохраните один раз — и со следующей ночи хватит одного касания."
+            "value" : "Капли воды поверх дождя, поверх них пианино. Настройте громкость каждого слоя и частоту капель, сохраните один раз, и со следующей ночи хватит одного касания."
           }
         },
         "es" : {
@@ -34721,7 +34721,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wassertropfen über Regen, Klavier darüber. Stell Lautstärke und Tropfenabstand ein, speichere den Mix einmal – und ab der nächsten Nacht genügt ein Tipp."
+            "value" : "Wassertropfen über Regen, Klavier darüber. Stell Lautstärke und Tropfenabstand ein, speichere den Mix einmal, und ab der nächsten Nacht genügt ein Tipp."
           }
         },
         "fr" : {
@@ -34763,7 +34763,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vanddråber over regn, klaver over det hele. Indstil lydstyrke og hvor ofte dråberne falder, gem det én gang – og fra næste aften er det ét enkelt tryk."
+            "value" : "Vanddråber over regn, klaver over det hele. Indstil lydstyrke og hvor ofte dråberne falder, gem det én gang, og fra næste aften er det ét enkelt tryk."
           }
         },
         "el" : {
@@ -34775,19 +34775,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pisaroita sateen päälle, pianoa niiden päälle. Säädä kunkin voimakkuus ja pisaroiden tahti, tallenna kerran – ja ensi yöstä alkaen riittää yksi napautus."
+            "value" : "Pisaroita sateen päälle, pianoa niiden päälle. Säädä kunkin voimakkuus ja pisaroiden tahti, tallenna kerran, ja ensi yöstä alkaen riittää yksi napautus."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tetesan air di atas hujan, lalu piano di atasnya. Atur volume dan seberapa sering tetesan jatuh, simpan sekali — dan mulai malam berikutnya cukup satu ketukan."
+            "value" : "Tetesan air di atas hujan, lalu piano di atasnya. Atur volume dan seberapa sering tetesan jatuh, simpan sekali, dan mulai malam berikutnya cukup satu ketukan."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vanndråper over regnet, piano over det igjen. Still inn volumet og hvor ofte dråpene faller, lagre én gang – så er det ett trykk fra neste kveld."
+            "value" : "Vanndråper over regnet, piano over det igjen. Still inn volumet og hvor ofte dråpene faller, lagre én gang, så er det ett trykk fra neste kveld."
           }
         },
         "nl" : {
@@ -34805,7 +34805,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vattendroppar över regnet, piano över det. Ställ in varje volym och hur ofta dropparna faller, spara en gång – och från nästa kväll räcker ett tryck."
+            "value" : "Vattendroppar över regnet, piano över det. Ställ in varje volym och hur ofta dropparna faller, spara en gång, och från nästa kväll räcker ett tryck."
           }
         },
         "tr" : {
@@ -34971,7 +34971,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The sleep timer doesn't cut out — it fades away. And because nobody closes an app after falling asleep, the sound keeps going even when the screen is off."
+            "value" : "The sleep timer doesn't cut out. It fades away. And because nobody closes an app after falling asleep, the sound keeps going even when the screen is off."
           }
         },
         "ja" : {
@@ -34989,7 +34989,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The sleep timer doesn't cut out — it fades away. And because nobody closes an app after falling asleep, the sound keeps going even when the screen is off."
+            "value" : "The sleep timer doesn't cut out. It fades away. And because nobody closes an app after falling asleep, the sound keeps going even when the screen is off."
           }
         },
         "zh-Hans" : {
@@ -35061,7 +35061,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Søvntimeren afbryder ikke brat – lyden toner ud. Og fordi ingen lukker en app, efter de er faldet i søvn, spiller lyden videre, også når skærmen er slukket."
+            "value" : "Søvntimeren afbryder ikke brat. Lyden toner ud. Og fordi ingen lukker en app, efter de er faldet i søvn, spiller lyden videre, også når skærmen er slukket."
           }
         },
         "el" : {
@@ -35079,7 +35079,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Timer tidur tidak memutus suara — ia memudar perlahan. Dan karena tak ada yang menutup aplikasi setelah tertidur, suara tetap berjalan meski layar mati."
+            "value" : "Timer tidur tidak memutus suara. Ia memudar perlahan. Dan karena tak ada yang menutup aplikasi setelah tertidur, suara tetap berjalan meski layar mati."
           }
         },
         "nb" : {
@@ -35103,7 +35103,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sovtimern klipper inte av ljudet – det tonar ut. Och eftersom ingen stänger en app när man har somnat fortsätter ljudet även med skärmen av."
+            "value" : "Sovtimern klipper inte av ljudet. Det tonar ut. Och eftersom ingen stänger en app när man har somnat fortsätter ljudet även med skärmen av."
           }
         },
         "tr" : {
@@ -41563,7 +41563,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Звук из раковины, похожий на дождь, и эхо — для спокойного отдыха"
+            "value" : "Звук из раковины, похожий на дождь, и эхо для спокойного отдыха"
           }
         },
         "es" : {
@@ -41861,7 +41861,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Тихий дождь за окном — и на душе спокойно"
+            "value" : "Тихий дождь за окном, и на душе спокойно"
           }
         },
         "es" : {
@@ -48972,7 +48972,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "«Ночи, когда вы, вероятно, уснули» — это ночи, когда таймер сна дошёл до конца или звук играл дольше 30 минут. Это оценка, а не измерение сна."
+            "value" : "«Ночи, когда вы, вероятно, уснули» это ночи, когда таймер сна дошёл до конца или звук играл дольше 30 минут. Это оценка, а не измерение сна."
           }
         },
         "es" : {
@@ -49085,7 +49085,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "One line is enough — what works, or what doesn't."
+            "value" : "One line is enough: what works, or what doesn't."
           }
         },
         "ja" : {
@@ -49103,7 +49103,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "One line is enough — what works, or what doesn't."
+            "value" : "One line is enough: what works, or what doesn't."
           }
         },
         "zh-Hans" : {
@@ -49169,13 +49169,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stačí jedna věta – co funguje, nebo co ne."
+            "value" : "Stačí jedna věta: co funguje, nebo co ne."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Én linje er nok – både hvad der virker, og hvad der ikke gør."
+            "value" : "Én linje er nok: både hvad der virker, og hvad der ikke gør."
           }
         },
         "el" : {
@@ -49193,13 +49193,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Satu kalimat saja cukup — apa yang berhasil, atau yang belum."
+            "value" : "Satu kalimat saja cukup: apa yang berhasil, atau yang belum."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Én linje holder – hva som fungerer, eller hva som ikke gjør det."
+            "value" : "Én linje holder: hva som fungerer, eller hva som ikke gjør det."
           }
         },
         "nl" : {
@@ -49217,7 +49217,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En rad räcker – vad som fungerar, eller vad som inte gör det."
+            "value" : "En rad räcker: vad som fungerar, eller vad som inte gör det."
           }
         },
         "tr" : {
@@ -51142,7 +51142,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VoiceOver озвучит все звуки и кнопки — полностью и в удобном порядке."
+            "value" : "VoiceOver озвучит все звуки и кнопки, полностью и в удобном порядке."
           }
         },
         "es" : {
@@ -52632,7 +52632,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit говорит и на других языках — не только на корейском и английском."
+            "value" : "Dalbit говорит и на других языках, не только на корейском и английском."
           }
         },
         "es" : {
@@ -55612,7 +55612,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Для каждого звука можно будет сохранить таймер сна — он запустится вместе со звуком."
+            "value" : "Для каждого звука можно будет сохранить таймер сна, он запустится вместе со звуком."
           }
         },
         "es" : {
@@ -55624,7 +55624,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Speichere zu jedem Sound eine Schlaf-Timer-Zeit – beim Abspielen startet der Timer gleich mit."
+            "value" : "Speichere zu jedem Sound eine Schlaf-Timer-Zeit, beim Abspielen startet der Timer gleich mit."
           }
         },
         "fr" : {
@@ -55660,7 +55660,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ke každému zvuku si budete moci uložit časovač spánku – spustí se zároveň s přehráváním."
+            "value" : "Ke každému zvuku si budete moci uložit časovač spánku, spustí se zároveň s přehráváním."
           }
         },
         "da" : {
@@ -55702,7 +55702,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przy każdym dźwięku zapiszesz wyłącznik czasowy – uruchomi się razem z nim."
+            "value" : "Przy każdym dźwięku zapiszesz wyłącznik czasowy, uruchomi się razem z nim."
           }
         },
         "sv" : {
@@ -59039,7 +59039,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Стало ли это привычкой. Значение около 1 — попользовались день и бросили."
+            "value" : "Стало ли это привычкой. Значение около 1: попользовались день и бросили."
           }
         },
         "es" : {
@@ -59337,7 +59337,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Доля тех, кто дошёл до главной ценности. Низкая — экран создания слишком сложен."
+            "value" : "Доля тех, кто дошёл до главной ценности. Низкая: экран создания слишком сложен."
           }
         },
         "es" : {
@@ -60231,7 +60231,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Созданы, но ни разу не включались. Высокая доля — ценность не доходит."
+            "value" : "Созданы, но ни разу не включались. Высокая доля: ценность не доходит."
           }
         },
         "es" : {
@@ -60493,7 +60493,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Share who tried the sleep timer — evidence it's used for sleeping."
+            "value" : "Share who tried the sleep timer, evidence it's used for sleeping."
           }
         },
         "ja" : {
@@ -60511,7 +60511,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Share who tried the sleep timer — evidence it's used for sleeping."
+            "value" : "Share who tried the sleep timer, evidence it's used for sleeping."
           }
         },
         "zh-Hans" : {
@@ -60529,7 +60529,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Доля тех, кто пробовал таймер сна, — признак того, что приложением засыпают."
+            "value" : "Доля тех, кто пробовал таймер сна, это признак того, что приложением засыпают."
           }
         },
         "es" : {
@@ -60541,7 +60541,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Anteil, der den Schlaf-Timer ausprobiert hat – ein Beleg dafür, dass er zum Einschlafen dient."
+            "value" : "Anteil, der den Schlaf-Timer ausprobiert hat, ein Beleg dafür, dass er zum Einschlafen dient."
           }
         },
         "fr" : {
@@ -60577,13 +60577,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Podíl těch, kdo vyzkoušeli časovač spánku – důkaz, že se používá k usínání."
+            "value" : "Podíl těch, kdo vyzkoušeli časovač spánku, důkaz, že se používá k usínání."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Andel, der har prøvet søvntimeren – tegn på, at den bruges til at sove."
+            "value" : "Andel, der har prøvet søvntimeren, tegn på, at den bruges til at sove."
           }
         },
         "el" : {
@@ -60595,19 +60595,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kuinka moni kokeili uniajastinta – osoitus nukkumiskäytöstä."
+            "value" : "Kuinka moni kokeili uniajastinta, osoitus nukkumiskäytöstä."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Porsi yang mencoba timer tidur — bukti dipakai untuk tidur."
+            "value" : "Porsi yang mencoba timer tidur, bukti dipakai untuk tidur."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Andelen som har prøvd søvntimeren – et tegn på at den brukes til å sove."
+            "value" : "Andelen som har prøvd søvntimeren, et tegn på at den brukes til å sove."
           }
         },
         "nl" : {
@@ -60625,7 +60625,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Andel som prövat sovtimern – ett tecken på att den används för att sova."
+            "value" : "Andel som prövat sovtimern, ett tecken på att den används för att sova."
           }
         },
         "tr" : {
@@ -66602,7 +66602,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Each name is throttled to once per 6 hours — read ratios, not absolute counts."
+            "value" : "Each name is throttled to once per 6 hours. Read ratios, not absolute counts."
           }
         },
         "ja" : {
@@ -66620,7 +66620,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Each name is throttled to once per 6 hours — read ratios, not absolute counts."
+            "value" : "Each name is throttled to once per 6 hours. Read ratios, not absolute counts."
           }
         },
         "zh-Hans" : {
@@ -66650,7 +66650,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeder Name wird auf einmal alle 6 Stunden gedrosselt – lies Verhältnisse, nicht absolute Zahlen."
+            "value" : "Jeder Name wird auf einmal alle 6 Stunden gedrosselt. Lies Verhältnisse, nicht absolute Zahlen."
           }
         },
         "fr" : {
@@ -66686,13 +66686,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Každý název je omezen na jednou za 6 hodin – čtěte poměry, ne absolutní počty."
+            "value" : "Každý název je omezen na jednou za 6 hodin. Čtěte poměry, ne absolutní počty."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvert navn begrænses til én gang pr. 6 timer – læs forholdstal, ikke absolutte antal."
+            "value" : "Hvert navn begrænses til én gang pr. 6 timer. Læs forholdstal, ikke absolutte antal."
           }
         },
         "el" : {
@@ -66710,13 +66710,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Setiap nama dibatasi sekali per 6 jam — baca rasionya, bukan jumlah mutlaknya."
+            "value" : "Setiap nama dibatasi sekali per 6 jam. Baca rasionya, bukan jumlah mutlaknya."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvert navn begrenses til én gang per 6 timer – les forhold, ikke absolutte tall."
+            "value" : "Hvert navn begrenses til én gang per 6 timer. Les forhold, ikke absolutte tall."
           }
         },
         "nl" : {
@@ -66734,7 +66734,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Varje namn begränsas till en gång per 6 timmar – läs andelar, inte absoluta tal."
+            "value" : "Varje namn begränsas till en gång per 6 timmar. Läs andelar, inte absoluta tal."
           }
         },
         "tr" : {
@@ -66936,7 +66936,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "«Сеансы со сном» — это когда таймер дошёл до конца или приложение закрылось после 30+ минут воспроизведения. Это оценка, а не измерение сна."
+            "value" : "«Сеансы со сном» это когда таймер дошёл до конца или приложение закрылось после 30+ минут воспроизведения. Это оценка, а не измерение сна."
           }
         },
         "es" : {
@@ -67943,7 +67943,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hour the session started, in 4-hour blocks — bedtime versus waking at night."
+            "value" : "Hour the session started, in 4-hour blocks: bedtime versus waking at night."
           }
         },
         "ja" : {
@@ -67961,7 +67961,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hour the session started, in 4-hour blocks — bedtime versus waking at night."
+            "value" : "Hour the session started, in 4-hour blocks: bedtime versus waking at night."
           }
         },
         "zh-Hans" : {
@@ -67991,7 +67991,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Startzeit der Sitzung in 4-Stunden-Blöcken – vor dem Schlafen oder nachts aufgewacht."
+            "value" : "Startzeit der Sitzung in 4-Stunden-Blöcken: vor dem Schlafen oder nachts aufgewacht."
           }
         },
         "fr" : {
@@ -68027,13 +68027,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hodina zahájení relace ve čtyřhodinových blocích – před spaním, nebo probuzení v noci."
+            "value" : "Hodina zahájení relace ve čtyřhodinových blocích: před spaním, nebo probuzení v noci."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tidspunktet, sessionen startede, i blokke på 4 timer – sengetid mod at vågne om natten."
+            "value" : "Tidspunktet, sessionen startede, i blokke på 4 timer: sengetid mod at vågne om natten."
           }
         },
         "el" : {
@@ -68045,19 +68045,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Istunnon aloitusaika 4 tunnin jaksoissa – nukkumaanmeno vai yöllä herääminen."
+            "value" : "Istunnon aloitusaika 4 tunnin jaksoissa: nukkumaanmeno vai yöllä herääminen."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jam sesi dimulai, dalam blok 4 jam — menjelang tidur atau terbangun di malam hari."
+            "value" : "Jam sesi dimulai, dalam blok 4 jam: menjelang tidur atau terbangun di malam hari."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tidspunktet økten startet, i blokker på 4 timer – leggetid eller våkenatt."
+            "value" : "Tidspunktet økten startet, i blokker på 4 timer: leggetid eller våkenatt."
           }
         },
         "nl" : {
@@ -68075,7 +68075,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tiden då sessionen startade, i block om 4 timmar – läggdags eller uppvaknande på natten."
+            "value" : "Tiden då sessionen startade, i block om 4 timmar: läggdags eller uppvaknande på natten."
           }
         },
         "tr" : {
@@ -70512,7 +70512,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Исходные значения — в списке ниже"
+            "value" : "Исходные значения в списке ниже"
           }
         },
         "es" : {
@@ -71072,7 +71072,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orange is people sitting exactly at the free limit of 10 — the group an upgrade offer can reach."
+            "value" : "Orange is people sitting exactly at the free limit of 10, the group an upgrade offer can reach."
           }
         },
         "ja" : {
@@ -71084,13 +71084,13 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "주황은 무료 한도(10개)에 딱 걸린 사람이에요 — 결제 제안이 닿을 수 있는 무리입니다."
+            "value" : "주황은 무료 한도(10개)에 딱 걸린 사람이에요. 결제 제안이 닿을 수 있는 무리입니다."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orange is people sitting exactly at the free limit of 10 — the group an upgrade offer can reach."
+            "value" : "Orange is people sitting exactly at the free limit of 10, the group an upgrade offer can reach."
           }
         },
         "zh-Hans" : {
@@ -71108,7 +71108,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Оранжевым выделены те, кто упёрся в бесплатный лимит (10) — именно до них может дойти предложение подписки."
+            "value" : "Оранжевым выделены те, кто упёрся в бесплатный лимит (10), именно до них может дойти предложение подписки."
           }
         },
         "es" : {
@@ -71120,7 +71120,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orange sind Leute genau am kostenlosen Limit von 10 – die Gruppe, die ein Upgrade-Angebot erreichen kann."
+            "value" : "Orange sind Leute genau am kostenlosen Limit von 10, die Gruppe, die ein Upgrade-Angebot erreichen kann."
           }
         },
         "fr" : {
@@ -71156,13 +71156,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oranžová jsou lidé přesně na bezplatném limitu 10 – skupina, kterou může oslovit nabídka upgradu."
+            "value" : "Oranžová jsou lidé přesně na bezplatném limitu 10, skupina, kterou může oslovit nabídka upgradu."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orange er folk, der netop er på den gratis grænse på 10 – gruppen, et opgraderingstilbud kan nå."
+            "value" : "Orange er folk, der netop er på den gratis grænse på 10, gruppen, et opgraderingstilbud kan nå."
           }
         },
         "el" : {
@@ -71174,19 +71174,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oranssi tarkoittaa täsmälleen ilmaisessa 10 yhdistelmän rajassa olevia – ryhmää, jonka päivitystarjous voi tavoittaa."
+            "value" : "Oranssi tarkoittaa täsmälleen ilmaisessa 10 yhdistelmän rajassa olevia, ryhmää, jonka päivitystarjous voi tavoittaa."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oranye adalah orang yang tepat di batas gratis 10 — kelompok yang bisa dijangkau tawaran upgrade."
+            "value" : "Oranye adalah orang yang tepat di batas gratis 10, kelompok yang bisa dijangkau tawaran upgrade."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oransje er folk som ligger nøyaktig på gratisgrensen på 10 – gruppen et oppgraderingstilbud kan nå."
+            "value" : "Oransje er folk som ligger nøyaktig på gratisgrensen på 10, gruppen et oppgraderingstilbud kan nå."
           }
         },
         "nl" : {
@@ -71198,13 +71198,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pomarańczowy to osoby dokładnie na limicie darmowym (10) — grupa, do której może trafić oferta zakupu."
+            "value" : "Pomarańczowy to osoby dokładnie na limicie darmowym (10), grupa, do której może trafić oferta zakupu."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orange är de som ligger exakt på gratisgränsen på 10 – gruppen som ett uppgraderingserbjudande kan nå."
+            "value" : "Orange är de som ligger exakt på gratisgränsen på 10, gruppen som ett uppgraderingserbjudande kan nå."
           }
         },
         "tr" : {
@@ -73307,7 +73307,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Collecting (remote flag not received — default)"
+            "value" : "Collecting (remote flag not received, default)"
           }
         },
         "ja" : {
@@ -73325,7 +73325,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Collecting (remote flag not received — default)"
+            "value" : "Collecting (remote flag not received, default)"
           }
         },
         "zh-Hans" : {
@@ -73343,7 +73343,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сбор включён (удалённый флаг не получен — по умолчанию)"
+            "value" : "Сбор включён (удалённый флаг не получен, по умолчанию)"
           }
         },
         "es" : {
@@ -73391,19 +73391,19 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sběr zapnut (vzdálený příznak nepřijat – výchozí)"
+            "value" : "Sběr zapnut (vzdálený příznak nepřijat, výchozí)"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Indsamler (fjernflag ikke modtaget – standard)"
+            "value" : "Indsamler (fjernflag ikke modtaget, standard)"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Γίνεται συλλογή (δεν ελήφθη απομακρυσμένη σημαία — προεπιλογή)"
+            "value" : "Γίνεται συλλογή (δεν ελήφθη απομακρυσμένη σημαία, προεπιλογή)"
           }
         },
         "fi" : {
@@ -73415,13 +73415,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mengumpulkan (flag jarak jauh belum diterima — bawaan)"
+            "value" : "Mengumpulkan (flag jarak jauh belum diterima, bawaan)"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Samler inn (eksternt flagg ikke mottatt – standard)"
+            "value" : "Samler inn (eksternt flagg ikke mottatt, standard)"
           }
         },
         "nl" : {
@@ -73439,7 +73439,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Samlar in (ingen fjärrflagga mottagen – standard)"
+            "value" : "Samlar in (ingen fjärrflagga mottagen, standard)"
           }
         },
         "tr" : {
@@ -73903,7 +73903,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "“Active” counts listening, not merely opening the app — so these numbers differ from the retention card, which counts launches."
+            "value" : "“Active” counts listening, not merely opening the app, so these numbers differ from the retention card, which counts launches."
           }
         },
         "ja" : {
@@ -73921,7 +73921,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "“Active” counts listening, not merely opening the app — so these numbers differ from the retention card, which counts launches."
+            "value" : "“Active” counts listening, not merely opening the app, so these numbers differ from the retention card, which counts launches."
           }
         },
         "zh-Hans" : {
@@ -73939,7 +73939,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "«Активные» считаются по прослушиванию, а не по запуску приложения, поэтому числа отличаются от карточки удержания (по запускам) — это нормально."
+            "value" : "«Активные» считаются по прослушиванию, а не по запуску приложения, поэтому числа отличаются от карточки удержания (по запускам), это нормально."
           }
         },
         "es" : {
@@ -73951,7 +73951,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "„Aktiv“ zählt das Hören, nicht das bloße Öffnen der App – deshalb weichen die Zahlen von der Retention-Karte ab, die Starts zählt."
+            "value" : "„Aktiv“ zählt das Hören, nicht das bloße Öffnen der App, deshalb weichen die Zahlen von der Retention-Karte ab, die Starts zählt."
           }
         },
         "fr" : {
@@ -73993,7 +73993,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "”Aktiv” tæller lytning, ikke blot at åbne appen – så tallene afviger fra fastholdelseskortet, som tæller opstarter."
+            "value" : "”Aktiv” tæller lytning, ikke blot at åbne appen, så tallene afviger fra fastholdelseskortet, som tæller opstarter."
           }
         },
         "el" : {
@@ -74011,13 +74011,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "“Aktif” menghitung mendengarkan, bukan sekadar membuka aplikasi — jadi angkanya berbeda dari kartu retensi, yang menghitung peluncuran."
+            "value" : "“Aktif” menghitung mendengarkan, bukan sekadar membuka aplikasi, jadi angkanya berbeda dari kartu retensi, yang menghitung peluncuran."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "«Aktiv» teller at man **har lyttet**, ikke bare at appen åpnes – så tallene avviker fra retensjonskortet, som teller oppstarter."
+            "value" : "«Aktiv» teller at man **har lyttet**, ikke bare at appen åpnes, så tallene avviker fra retensjonskortet, som teller oppstarter."
           }
         },
         "nl" : {
@@ -74035,7 +74035,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "”Aktiv” räknar lyssning, inte bara att appen öppnats – så siffrorna skiljer sig från retentionskortet, som räknar starter."
+            "value" : "”Aktiv” räknar lyssning, inte bara att appen öppnats, så siffrorna skiljer sig från retentionskortet, som räknar starter."
           }
         },
         "tr" : {
@@ -74052,7 +74052,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Not lifetime totals — whether it's being used right now."
+            "value" : "Not lifetime totals, but whether it's being used right now."
           }
         },
         "ja" : {
@@ -74070,7 +74070,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Not lifetime totals — whether it's being used right now."
+            "value" : "Not lifetime totals, but whether it's being used right now."
           }
         },
         "zh-Hans" : {
@@ -74142,7 +74142,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ikke samlede tal – om den bruges lige nu."
+            "value" : "Ikke samlede tal, men om den bruges lige nu."
           }
         },
         "el" : {
@@ -74160,7 +74160,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bukan total seumur hidup — melainkan apakah sedang dipakai sekarang."
+            "value" : "Bukan total seumur hidup, melainkan apakah sedang dipakai sekarang."
           }
         },
         "nb" : {
@@ -74184,7 +74184,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Inte totalsummor – utan om appen används **just nu**."
+            "value" : "Inte totalsummor, utan om appen används **just nu**."
           }
         },
         "tr" : {
@@ -83477,7 +83477,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Смахните вниз, откройте «Настройки» (шестерёнка) в правом верхнем углу библиотеки и отключите эффекты — останется только фоновая музыка."
+            "value" : "Смахните вниз, откройте «Настройки» (шестерёнка) в правом верхнем углу библиотеки и отключите эффекты, останется только фоновая музыка."
           }
         },
         "es" : {
@@ -83525,7 +83525,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přejeďte dolů do knihovny, vpravo nahoře otevřete Nastavení (ozubené kolo) a vypněte efekty – uslyšíte jen hudbu na pozadí."
+            "value" : "Přejeďte dolů do knihovny, vpravo nahoře otevřete Nastavení (ozubené kolo) a vypněte efekty, uslyšíte jen hudbu na pozadí."
           }
         },
         "da" : {
@@ -83775,7 +83775,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Удерживайте около секунды — текущий звук добавится в избранное."
+            "value" : "Удерживайте около секунды, и текущий звук добавится в избранное."
           }
         },
         "es" : {
@@ -85225,7 +85225,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Пунктир — путь за последние 5 минут"
+            "value" : "Пунктир: путь за последние 5 минут"
           }
         },
         "es" : {
@@ -88522,7 +88522,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalbit – zpětná vazba (%@)"
+            "value" : "Dalbit, zpětná vazba (%@)"
           }
         },
         "da" : {
@@ -89132,7 +89132,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jos Dalbit auttaa nukkumaan, jätä pari sanaa – se merkitsee paljon"
+            "value" : "Jos Dalbit auttaa nukkumaan, jätä pari sanaa, se merkitsee paljon"
           }
         },
         "id" : {
@@ -90786,7 +90786,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sag es Siri auch ohne App-Namen – sie findet deine eigenen Sounds und spielt sie sofort ab."
+            "value" : "Sag es Siri auch ohne App-Namen, sie findet deine eigenen Sounds und spielt sie sofort ab."
           }
         },
         "el" : {
@@ -90924,19 +90924,19 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zvuk k přehrání – z vašich vlastních nebo z vestavěných."
+            "value" : "Zvuk k přehrání, z vašich vlastních nebo z vestavěných."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lyden, der skal afspilles – en af dine egne eller en af de indbyggede."
+            "value" : "Lyden, der skal afspilles, en af dine egne eller en af de indbyggede."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der Sound, der abgespielt wird – einer deiner eigenen oder ein mitgelieferter."
+            "value" : "Der Sound, der abgespielt wird, einer deiner eigenen oder ein mitgelieferter."
           }
         },
         "el" : {
@@ -91002,7 +91002,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lyden som skal spilles – en du har laget eller en innebygd."
+            "value" : "Lyden som skal spilles, en du har laget eller en innebygd."
           }
         },
         "nl" : {
@@ -91014,7 +91014,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dźwięk do włączenia – jeden z Twoich albo z wbudowanych."
+            "value" : "Dźwięk do włączenia, jeden z Twoich albo z wbudowanych."
           }
         },
         "pt-BR" : {
@@ -91032,7 +91032,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ljudet som ska spelas – ett du har skapat eller ett inbyggt."
+            "value" : "Ljudet som ska spelas, ett du har skapat eller ett inbyggt."
           }
         },
         "th" : {
@@ -96089,7 +96089,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отправьте ссылку — послушать можно без установки"
+            "value" : "Отправьте ссылку: послушать можно без установки"
           }
         },
         "es" : {
@@ -96533,7 +96533,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Каждое касание даёт новое сочетание. Понравилось — сохраните."
+            "value" : "Каждое касание даёт новое сочетание. Понравилось? Сохраните."
           }
         },
         "es" : {

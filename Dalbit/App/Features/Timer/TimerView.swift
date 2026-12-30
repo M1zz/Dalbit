@@ -109,7 +109,7 @@ struct TimerView: View {
                         .foregroundColor(DS.Colors.textPrimary)
 
                     Text(L.Timer.remainingTime.localized)
-                        .font(DS.Font.callout())
+                        .font(DS.Font.body())
                         .foregroundColor(DS.Colors.textSecondary)
                 }
                 // 남은 시간을 하나의 요소로 묶고, 값이 바뀔 때마다 VoiceOver가 갱신
@@ -142,7 +142,7 @@ struct TimerView: View {
                         }
 
                         Text(L.Timer.stop.localized)
-                            .font(DS.Font.caption())
+                            .font(DS.Font.body())
                             .foregroundColor(DS.Colors.textSecondary)
                     }
                 }
@@ -175,7 +175,7 @@ struct TimerView: View {
                         }
 
                         Text(timerManager.textTimer?.isValid == true ? L.Timer.pause.localized : L.Timer.resume.localized)
-                            .font(DS.Font.caption())
+                            .font(DS.Font.body())
                             .foregroundColor(DS.Colors.textSecondary)
                     }
                 }

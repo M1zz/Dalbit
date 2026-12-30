@@ -24,7 +24,7 @@ struct MacMenuBarView: View {
                 VStack(alignment: .leading, spacing: 2) {
                     ForEach(viewModel.macSections, id: \.title) { section in
                         Text(section.title)
-                            .font(.caption.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .foregroundStyle(.secondary)
                             .padding(.top, 6)
                             .padding(.horizontal, 6)
@@ -124,7 +124,7 @@ struct MacVolumeSlider: View {
                 .accessibilityLabel(L.Customize.volume.localized)
             Image(systemName: "speaker.wave.3.fill").foregroundStyle(.secondary)
         }
-        .font(.caption)
+        .font(.body)
     }
 }
 

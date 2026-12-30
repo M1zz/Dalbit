@@ -430,7 +430,7 @@ struct ListenListView: View {
                 }
 
                 Text(nameLabelText)
-                    .font(DS.Font.callout())
+                    .font(DS.Font.body())
                     .foregroundColor(DS.Colors.textSecondary)
                     .lineLimit(1)
                     .opacity(showNameLabel ? 1 : 0)
@@ -686,7 +686,7 @@ struct ListenListView: View {
                         .foregroundColor(Color(.TitleText))
 
                     Text(L.Listen.createFirstSound.localized)
-                        .font(.system(size: 15))
+                        .font(.body)
                         .foregroundColor(Color(.Text).opacity(0.6))
                 }
 
@@ -697,7 +697,7 @@ struct ListenListView: View {
                         Image(systemName: "plus.circle.fill")
                             .font(.system(size: 16))
                         Text(L.Listen.newSoundCreate.localized)
-                            .font(.system(size: 16, weight: .semibold))
+                            .font(.system(.body, weight: .semibold))
                     }
                     .foregroundColor(.white)
                     .padding(.horizontal, 24)
@@ -1015,20 +1015,20 @@ struct ListenListView: View {
 
                         HStack(spacing: DS.Spacing.xs) {
                             Text(sound.category.displayName)
-                                .font(DS.Font.caption())
+                                .font(DS.Font.body())
                                 .foregroundColor(DS.Colors.textSecondary)
 
                             // 타이머 활성화 시 남은 시간 표시
                             if timerManager.textTimer != nil && timerManager.remainingSeconds > 0 {
                                 Text("•")
-                                    .font(DS.Font.caption())
+                                    .font(DS.Font.body())
                                     .foregroundColor(DS.Colors.textTertiary)
 
                                 HStack(spacing: 3) {
                                     Image(systemName: "timer")
                                         .font(.system(size: 10))
                                     Text(formatRemainingTime(timerManager.remainingSeconds))
-                                        .font(DS.Font.caption().weight(.medium))
+                                        .font(DS.Font.body().weight(.medium))
                                         .monospacedDigit()
                                         .contentTransition(.numericText(countsDown: true))
                                         .animation(.default, value: timerManager.remainingSeconds / 60)
@@ -1105,7 +1105,7 @@ struct ListenListView: View {
                     .accessibilityHidden(true)
 
                 Text(L.Listen.selectSoundToPlay.localized)
-                    .font(DS.Font.callout())
+                    .font(DS.Font.body())
                     .foregroundColor(DS.Colors.textSecondary)
 
                 Spacer(minLength: 0)

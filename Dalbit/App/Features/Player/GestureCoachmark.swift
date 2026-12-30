@@ -57,7 +57,7 @@ struct GestureCoachmark: View {
                 .background(Circle().fill(Color.white.opacity(0.12)))
                 .accessibilityHidden(true)
             Text(text)
-                .font(DS.Font.callout())
+                .font(DS.Font.body())
                 .foregroundColor(.white)
             Spacer(minLength: 0)
         }

@@ -139,14 +139,14 @@ private struct AlarmRow: View {
                         if !alarm.label.isEmpty {
                             // 사람이 붙인 이름이라 길이를 알 수 없다 — 한 줄로 두고 끝을 줄인다.
                             Text(alarm.label)
-                                .font(DS.Font.subhead())
+                                .font(DS.Font.body())
                                 .foregroundColor(DS.Colors.textSecondary)
                                 .lineLimit(1)
                                 .truncationMode(.tail)
                                 .allowsTightening(true)
                         }
                         Text(repeatText)
-                            .font(DS.Font.caption())
+                            .font(DS.Font.body())
                             .foregroundColor(DS.Colors.textTertiary)
                     }
                 }

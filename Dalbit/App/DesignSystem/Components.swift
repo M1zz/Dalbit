@@ -217,7 +217,7 @@ struct SectionHeader: View {
         HStack(spacing: DS.Spacing.xs) {
             if let systemIcon {
                 Image(systemName: systemIcon)
-                    .font(DS.Font.subhead())
+                    .font(DS.Font.body())
                     .foregroundColor(DS.Colors.accent)
                     .accessibilityHidden(true)
             }

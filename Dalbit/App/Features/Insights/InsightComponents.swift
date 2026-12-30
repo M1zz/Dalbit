@@ -29,11 +29,11 @@ struct InsightCard<Content: View>: View {
         VStack(alignment: .leading, spacing: DS.Spacing.sm) {
             VStack(alignment: .leading, spacing: 3) {
                 Text(title)
-                    .font(DS.Font.caption().weight(.semibold))
+                    .font(DS.Font.body().weight(.semibold))
                     .foregroundColor(DS.Colors.textTertiary)
                 if let note {
                     Text(note)
-                        .font(DS.Font.caption())
+                        .font(DS.Font.body())
                         .foregroundColor(DS.Colors.textTertiary)
                         .opacity(0.8)
                         .fixedSize(horizontal: false, vertical: true)
@@ -69,7 +69,7 @@ struct InsightFootnote: View {
 
     var body: some View {
         Text(text)
-            .font(DS.Font.caption())
+            .font(DS.Font.body())
             .foregroundColor(DS.Colors.textTertiary)
             .opacity(0.8)
             .fixedSize(horizontal: false, vertical: true)
@@ -83,7 +83,7 @@ struct InsightEmptyRow: View {
 
     var body: some View {
         Text(text)
-            .font(DS.Font.subhead())
+            .font(DS.Font.body())
             .foregroundColor(DS.Colors.textTertiary)
     }
 }
@@ -106,10 +106,10 @@ struct InsightErrorBanner: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
             Text(message)
-                .font(DS.Font.subhead())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.danger)
             Text(L.Stats.permissionHint.localized)
-                .font(DS.Font.caption())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.textTertiary)
         }
         .padding(DS.Spacing.lg)

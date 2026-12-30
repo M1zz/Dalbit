@@ -96,12 +96,12 @@ struct CrashReportsView: View {
                 ForEach(versionRows) { row in
                     HStack(alignment: .firstTextBaseline) {
                         Text(row.version)
-                            .font(DS.Font.subhead().weight(.semibold))
+                            .font(DS.Font.body().weight(.semibold))
                             .foregroundColor(DS.Colors.textPrimary)
                         Spacer()
                         // 크래시와 멈춤을 나눠 보여준다 — 대응 우선순위가 다르다.
                         Text(breakdown(row))
-                            .font(DS.Font.caption())
+                            .font(DS.Font.body())
                             .foregroundColor(DS.Colors.textSecondary)
                         Text(String(format: L.Stability.countFormat.localized, row.total))
                             .font(DS.Font.headline())
@@ -147,19 +147,19 @@ struct CrashReportsView: View {
                     VStack(alignment: .leading, spacing: 2) {
                         HStack(spacing: DS.Spacing.xs) {
                             Text(kindLabel(report.kind))
-                                .font(DS.Font.subhead().weight(.semibold))
+                                .font(DS.Font.body().weight(.semibold))
                                 .foregroundColor(report.kind == "crash" ? DS.Colors.danger : DS.Colors.textPrimary)
                             Text(report.appVersion)
-                                .font(DS.Font.caption())
+                                .font(DS.Font.body())
                                 .foregroundColor(DS.Colors.textSecondary)
                         }
                         Text("\(report.deviceType) · iOS \(report.osVersion)")
-                            .font(DS.Font.caption())
+                            .font(DS.Font.body())
                             .foregroundColor(DS.Colors.textTertiary)
                         if let createdAt = report.createdAt {
                             Text(DateFormatter.localizedString(from: createdAt,
                                                                dateStyle: .medium, timeStyle: .short))
-                                .font(DS.Font.caption())
+                                .font(DS.Font.body())
                                 .foregroundColor(DS.Colors.textTertiary)
                         }
                     }
@@ -174,14 +174,14 @@ struct CrashReportsView: View {
             if expandedID == report.id {
                 if !report.detail.isEmpty, report.detail != "-" {
                     Text(report.detail)
-                        .font(DS.Font.caption())
+                        .font(DS.Font.body())
                         .foregroundColor(DS.Colors.textSecondary)
                 }
 
                 // 콜스택은 길고 줄바꿈이 없다 — 가로 스크롤로 두어야 본문 레이아웃이 깨지지 않는다.
                 ScrollView(.horizontal, showsIndicators: true) {
                     Text(report.stack.isEmpty ? "-" : report.stack)
-                        .font(.system(size: 10, design: .monospaced))
+                        .font(.system(.body, design: .monospaced))
                         .foregroundColor(DS.Colors.textSecondary)
                         .textSelection(.enabled)
                 }
@@ -194,7 +194,7 @@ struct CrashReportsView: View {
                     Label(copiedID == report.id ? L.Stability.copied.localized
                                                 : L.Stability.copy.localized,
                           systemImage: copiedID == report.id ? "checkmark" : "doc.on.doc")
-                        .font(DS.Font.caption())
+                        .font(DS.Font.body())
                         .foregroundColor(DS.Colors.accent)
                 }
                 .buttonStyle(.plain)

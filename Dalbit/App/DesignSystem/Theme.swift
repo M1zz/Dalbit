@@ -123,14 +123,12 @@ enum DS {
     }
 
     // MARK: Typography (SF Rounded, Dynamic Type 대응)
+    // 본문보다 작은 글자 토큰은 두지 않는다. 덧붙임 글은 크기가 아니라 색과 굵기로 구분한다.
     enum Font {
         static func largeTitle() -> SwiftUI.Font { .system(.largeTitle, design: .rounded).weight(.bold) }
         static func title() -> SwiftUI.Font { .system(.title2, design: .rounded).weight(.bold) }
         static func headline() -> SwiftUI.Font { .system(.headline, design: .rounded).weight(.semibold) }
         static func body() -> SwiftUI.Font { .system(.body, design: .rounded) }
-        static func callout() -> SwiftUI.Font { .system(.callout, design: .rounded) }
-        static func subhead() -> SwiftUI.Font { .system(.subheadline, design: .rounded) }
-        static func caption() -> SwiftUI.Font { .system(.caption, design: .rounded) }
     }
 }
 

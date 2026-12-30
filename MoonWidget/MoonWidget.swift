@@ -47,7 +47,11 @@ struct MoonWidgetView: View {
                         .frame(maxWidth: 80, maxHeight: 80)
                         .widgetAccentable()
                     if let title = moon?.title, !title.isEmpty {
-                        Text(title).font(.footnote.weight(.medium)).foregroundStyle(.white).lineLimit(1).minimumScaleFactor(0.8)
+                        // 긴 이름은 줄이지 않고 두 줄로 접는다. 그만큼 달이 작아진다
+                        Text(title).font(.body.weight(.medium)).foregroundStyle(.white)
+                            .multilineTextAlignment(.center).lineLimit(2)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .dynamicTypeSize(.large)
                     }
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)

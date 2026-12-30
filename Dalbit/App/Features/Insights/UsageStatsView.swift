@@ -323,6 +323,7 @@ struct UsageStatsView: View {
                     }
                 }
                 .frame(height: 180)
+                .leeoPan(UsageReportingService.BucketUnit.allCases.firstIndex(of: bucketUnit) ?? 0)
 
                 HStack(spacing: DS.Spacing.md) {
                     legend(color: DS.Colors.accent, label: L.Stats.legendActive.localized)

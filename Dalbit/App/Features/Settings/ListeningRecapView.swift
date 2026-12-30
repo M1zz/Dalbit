@@ -62,6 +62,7 @@ struct ListeningRecapView: View {
                         emptyState()
                     } else {
                         totalCard()
+                            .leeoStagger(0)
                         // 이미 프리미엄인 사람이 자기 기록에서 달빛과 보낸 시간을 본 순간에만 응원을 부탁한다.
                         // 아직 무료인 사람에게는 구독이 맞는 길이다.
                         if subscriptionManager.isPremium, let tipJar = subscriptionManager.tipJar {
@@ -70,7 +71,9 @@ struct ListeningRecapView: View {
                                 .leeoStyle(.dalbit)
                         }
                         statsCard()
+                            .leeoStagger(1)
                         noteFootnote()
+                            .leeoStagger(2)
                     }
                     feedbackCard()
                 }

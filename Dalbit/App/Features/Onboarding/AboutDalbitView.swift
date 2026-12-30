@@ -15,6 +15,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 struct AboutDalbitView: View {
 
@@ -33,6 +34,7 @@ struct AboutDalbitView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: DS.Spacing.xxl) {
                     header()
+                        .leeoScrollDepth()
                     section(L.About.whyTitle.localized, L.About.whyBody.localized)
                     section(L.About.valueTitle.localized, L.About.valueBody.localized)
                     craftSection()

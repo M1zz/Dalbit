@@ -234,10 +234,10 @@ struct PlanetPrototypeView: View {
     private var controls: some View {
         VStack(alignment: .leading, spacing: 10) {
             Text(status)
-                .font(.caption.monospacedDigit())
+                .font(.body.monospacedDigit())
                 .foregroundColor(.white.opacity(0.75))
             Text(nearestText)
-                .font(.caption.monospacedDigit())
+                .font(.body.monospacedDigit())
                 .foregroundColor(.white.opacity(0.55))
 
             HStack(spacing: 10) {
@@ -246,7 +246,7 @@ struct PlanetPrototypeView: View {
                         textureWidth = w
                         Task { await rebuild() }
                     }
-                    .font(.caption.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .padding(.horizontal, 12)
                     .padding(.vertical, 7)
                     .background(Capsule().fill(textureWidth == w
@@ -257,9 +257,9 @@ struct PlanetPrototypeView: View {
             }
 
             Toggle("자전", isOn: $spinning)
-                .font(.caption).foregroundColor(.white.opacity(0.75))
+                .font(.body).foregroundColor(.white.opacity(0.75))
             Toggle("별 배경", isOn: $showStars)
-                .font(.caption).foregroundColor(.white.opacity(0.75))
+                .font(.body).foregroundColor(.white.opacity(0.75))
         }
         .tint(.white)
         .padding(16)

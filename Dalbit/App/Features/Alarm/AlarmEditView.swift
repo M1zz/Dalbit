@@ -135,7 +135,7 @@ struct AlarmEditView: View {
                         Spacer()
                         if sound.fileName == soundFileName {
                             Image(systemName: "checkmark")
-                                .font(DS.Font.subhead().weight(.semibold))
+                                .font(DS.Font.body().weight(.semibold))
                                 .foregroundColor(DS.Colors.accent)
                         }
                     }

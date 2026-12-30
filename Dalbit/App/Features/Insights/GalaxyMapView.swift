@@ -193,7 +193,7 @@ struct GalaxyMapView: View {
                 Text("우리 태양계는 중심에서 약 60% 지점")
             }
         }
-        .font(.caption2.monospacedDigit())
+        .font(.body.monospacedDigit())
         .foregroundColor(.white.opacity(0.55))
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(14)

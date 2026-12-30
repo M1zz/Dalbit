@@ -118,7 +118,7 @@ struct UsageStatsView: View {
                     .fill(d.isReportingAllowed ? DS.Colors.accent : DS.Colors.danger)
                     .frame(width: 8, height: 8)
                 Text(reportingStatusText(d))
-                    .font(DS.Font.subhead())
+                    .font(DS.Font.body())
                     .foregroundColor(DS.Colors.textPrimary)
             }
 
@@ -138,11 +138,11 @@ struct UsageStatsView: View {
                 ForEach(d.eventLastSent, id: \.name) { item in
                     HStack {
                         Text(item.name)
-                            .font(DS.Font.caption())
+                            .font(DS.Font.body())
                             .foregroundColor(DS.Colors.textSecondary)
                         Spacer(minLength: DS.Spacing.md)
-                        Text(item.at.map(relative) ?? "—")
-                            .font(DS.Font.caption())
+                        Text(item.at.map(relative) ?? "-")
+                            .font(DS.Font.body())
                             .foregroundColor(item.at == nil ? DS.Colors.textTertiary : DS.Colors.textPrimary)
                     }
                 }
@@ -156,11 +156,11 @@ struct UsageStatsView: View {
                 ForEach(d.metrics.keys.sorted(), id: \.self) { key in
                     HStack {
                         Text(key)
-                            .font(DS.Font.caption())
+                            .font(DS.Font.body())
                             .foregroundColor(DS.Colors.textSecondary)
                         Spacer(minLength: DS.Spacing.md)
                         Text(formatMetric(d.metrics[key] ?? 0))
-                            .font(DS.Font.caption())
+                            .font(DS.Font.body())
                             .foregroundColor(DS.Colors.textPrimary)
                     }
                 }
@@ -282,11 +282,11 @@ struct UsageStatsView: View {
                         .foregroundStyle(DS.Colors.accent)
                         .annotation(position: .top) {
                             Text("\(bucket.count)")
-                                .font(DS.Font.caption())
+                                .font(.system(.caption, design: .rounded))
                                 .foregroundColor(DS.Colors.textTertiary)
                         }
                 }
-                .chartXAxis { AxisMarks { AxisValueLabel().font(DS.Font.caption()) } }
+                .chartXAxis { AxisMarks { AxisValueLabel().font(.system(.caption, design: .rounded)) } }
                 .frame(height: 180)
             }
         }
@@ -341,19 +341,21 @@ struct UsageStatsView: View {
                 InsightEmptyRow(L.Stats.retentionEmpty.localized)
             } else {
                 ForEach(rows.prefix(8)) { row in
-                    HStack {
-                        Text(row.cohortStart, format: .dateTime.month().day())
-                            .font(DS.Font.subhead().weight(.semibold))
-                            .foregroundColor(DS.Colors.textPrimary)
-                            .frame(width: 64, alignment: .leading)
-                        Text(String(format: L.Stats.peopleFormat.localized, row.size))
-                            .font(DS.Font.caption())
-                            .foregroundColor(DS.Colors.textTertiary)
-                            .frame(width: 44, alignment: .leading)
-                        Spacer()
-                        retentionCell("D1", row.rate(row.day1))
-                        retentionCell("D7", row.rate(row.day7))
-                        retentionCell("D30", row.rate(row.day30))
+                    // 본문 크기에서는 한 줄에 다 들어가지 않는다. 날짜와 사람 수를 위에, 비율 셋을 아래에 둔다
+                    VStack(alignment: .leading, spacing: 4) {
+                        HStack(alignment: .firstTextBaseline) {
+                            Text(row.cohortStart, format: .dateTime.month().day())
+                                .font(DS.Font.body().weight(.semibold))
+                                .foregroundColor(DS.Colors.textPrimary)
+                            Text(String(format: L.Stats.peopleFormat.localized, row.size))
+                                .font(DS.Font.body())
+                                .foregroundColor(DS.Colors.textTertiary)
+                        }
+                        HStack {
+                            retentionCell("D1", row.rate(row.day1))
+                            retentionCell("D7", row.rate(row.day7))
+                            retentionCell("D30", row.rate(row.day30))
+                        }
                     }
                     .padding(.vertical, 2)
                 }
@@ -363,15 +365,15 @@ struct UsageStatsView: View {
 
     @ViewBuilder
     private func retentionCell(_ label: String, _ rate: Double) -> some View {
-        VStack(spacing: 1) {
-            Text(percent(rate))
-                .font(DS.Font.subhead().weight(.semibold))
-                .foregroundColor(rate > 0 ? DS.Colors.textPrimary : DS.Colors.textTertiary)
+        HStack(spacing: 4) {
             Text(label)
-                .font(DS.Font.caption())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.textTertiary)
+            Text(percent(rate))
+                .font(DS.Font.body().weight(.semibold))
+                .foregroundColor(rate > 0 ? DS.Colors.textPrimary : DS.Colors.textTertiary)
         }
-        .frame(width: 48)
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 
     // MARK: - ④ 조합 · 신호 · 퍼널
@@ -389,7 +391,7 @@ struct UsageStatsView: View {
                             y: .value(L.Stats.axisInstalls.localized, bucket.count))
                         .foregroundStyle(bucket.isFreeLimit ? DS.Colors.warm : DS.Colors.accent)
                 }
-                .chartXAxis { AxisMarks { AxisValueLabel().font(DS.Font.caption()) } }
+                .chartXAxis { AxisMarks { AxisValueLabel().font(.system(.caption, design: .rounded)) } }
                 .frame(height: 160)
                 InsightFootnote(L.Stats.mixFootnote.localized)
             }
@@ -407,15 +409,15 @@ struct UsageStatsView: View {
                     VStack(alignment: .leading, spacing: 2) {
                         HStack {
                             Text(signal.name)
-                                .font(DS.Font.subhead().weight(.semibold))
+                                .font(DS.Font.body().weight(.semibold))
                                 .foregroundColor(DS.Colors.textPrimary)
                             Spacer()
                             Text(signal.value)
-                                .font(DS.Font.subhead().weight(.bold))
+                                .font(DS.Font.body().weight(.bold))
                                 .foregroundColor(DS.Colors.accent)
                         }
                         Text(signal.hint)
-                            .font(DS.Font.caption())
+                            .font(DS.Font.body())
                             .foregroundColor(DS.Colors.textTertiary)
                     }
                     .padding(.vertical, 3)
@@ -431,16 +433,16 @@ struct UsageStatsView: View {
             ForEach(stages) { stage in
                 HStack {
                     Text(stage.name)
-                        .font(DS.Font.subhead())
+                        .font(DS.Font.body())
                         .foregroundColor(DS.Colors.textPrimary)
                     Spacer()
                     Text("\(stage.installs)")
-                        .font(DS.Font.subhead().weight(.semibold))
+                        .font(DS.Font.body().weight(.semibold))
                         .foregroundColor(DS.Colors.textPrimary)
                     Text(percent(stage.rateFromTop))
-                        .font(DS.Font.caption())
+                        .font(DS.Font.body())
                         .foregroundColor(DS.Colors.textTertiary)
-                        .frame(width: 48, alignment: .trailing)
+                        .frame(minWidth: 52, alignment: .trailing)
                 }
                 .padding(.vertical, 2)
             }
@@ -456,16 +458,16 @@ struct UsageStatsView: View {
                 ForEach(events) { event in
                     HStack {
                         Text(event.name)
-                            .font(DS.Font.subhead())
+                            .font(DS.Font.body())
                             .foregroundColor(DS.Colors.textPrimary)
                         Spacer()
                         Text(String(format: L.Stats.peopleFormat.localized, event.installs))
-                            .font(DS.Font.caption())
+                            .font(DS.Font.body())
                             .foregroundColor(DS.Colors.textTertiary)
                         Text("\(event.count)")
-                            .font(DS.Font.subhead().weight(.semibold))
+                            .font(DS.Font.body().weight(.semibold))
                             .foregroundColor(DS.Colors.textPrimary)
-                            .frame(width: 48, alignment: .trailing)
+                            .frame(minWidth: 52, alignment: .trailing)
                     }
                     .padding(.vertical, 2)
                 }
@@ -486,12 +488,12 @@ struct UsageStatsView: View {
                         Text(crashes.isEmpty
                              ? L.Stability.empty.localized
                              : String(format: L.Stability.countFormat.localized, crashes.count))
-                            .font(DS.Font.subhead().weight(.semibold))
+                            .font(DS.Font.body().weight(.semibold))
                             .foregroundColor(crashes.contains { $0.kind == "crash" }
                                              ? DS.Colors.danger : DS.Colors.textPrimary)
                         if let latest = crashes.first {
                             Text("\(latest.appVersion) · \(latest.deviceType)")
-                                .font(DS.Font.caption())
+                                .font(DS.Font.body())
                                 .foregroundColor(DS.Colors.textTertiary)
                         }
                     }
@@ -515,11 +517,11 @@ struct UsageStatsView: View {
                 HStack {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(String(format: L.Stats.feedbackCountFormat.localized, feedback.count, pending.count))
-                            .font(DS.Font.subhead().weight(.semibold))
+                            .font(DS.Font.body().weight(.semibold))
                             .foregroundColor(DS.Colors.textPrimary)
                         if let latest = feedback.first {
                             Text(latest.message)
-                                .font(DS.Font.caption())
+                                .font(DS.Font.body())
                                 .foregroundColor(DS.Colors.textTertiary)
                                 .lineLimit(2)
                         }
@@ -543,7 +545,7 @@ struct UsageStatsView: View {
                 .font(DS.Font.largeTitle())
                 .foregroundColor(DS.Colors.accent)
             Text(caption)
-                .font(DS.Font.caption())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.textTertiary)
         }
     }
@@ -556,13 +558,13 @@ struct UsageStatsView: View {
             ForEach(items, id: \.0) { item in
                 VStack(alignment: .leading, spacing: 1) {
                     Text(item.0)
-                        .font(DS.Font.caption())
+                        .font(DS.Font.body())
                         .foregroundColor(DS.Colors.textTertiary)
                     Text(item.1)
                         .font(DS.Font.headline())
                         .foregroundColor(DS.Colors.textPrimary)
                     Text(item.2)
-                        .font(DS.Font.caption())
+                        .font(DS.Font.body())
                         .foregroundColor(DS.Colors.textTertiary)
                         .opacity(0.8)
                 }
@@ -575,7 +577,7 @@ struct UsageStatsView: View {
         HStack(spacing: 4) {
             Circle().fill(color).frame(width: 7, height: 7)
             Text(label)
-                .font(DS.Font.caption())
+                .font(DS.Font.body())
                 .foregroundColor(DS.Colors.textTertiary)
         }
     }

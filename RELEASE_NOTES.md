@@ -7,11 +7,19 @@ DeployBar 는 이 파일의 `## <버전>` ▸ `### 앱스토어 (...)` 절을 �
 
 ### 앱스토어 (한국어, ko)
 
-무료 한도에 닿으면 계속 쓰는 길을 알려 줘요
+한 번 누르면 분위기에 맞는 소리가 만들어져요
+귀에 거슬리는 소리를 한 번에 고쳐요
+내 소리를 친구에게 링크로 들려줘요
+무료로 내 소리 10개까지, 다 차면 이어 쓰는 길도 알려 줘요
+소리를 틀거나 알림을 누를 때 꺼지던 문제를 고쳤어요
 
 ### App Store (English, en)
 
-At the free limit? See how to keep going
+One tap makes a mix for your mood
+Fix what bothers you in one tap
+Share your mix with a friend by link
+Save ten mixes free, then see how to keep going
+Fixed crashes when playing or tapping alerts
 
 ### App Store (Japanese, ja)
 
@@ -19,7 +27,11 @@ At the free limit? See how to keep going
 
 ### App Store (en-GB)
 
-At the free limit? See how to keep going
+One tap makes a mix for your mood
+Fix what bothers you in one tap
+Share your mix with a friend by link
+Save ten mixes free, then see how to keep going
+Fixed crashes when playing or tapping alerts
 
 ### App Store (Chinese Simplified, zh-Hans)
 

@@ -303,7 +303,13 @@ final class SiriSoundTests: XCTestCase {
     /// (엔진이 켜질 때 입력 없는 환경 노드의 출력을 빼 버려서, 거기 레이어를 붙여 틀면 예외로 죽었다.)
     func testLayeringOverAPlayingBackgroundDoesNotCrash() {
         let audio = AudioEngineManager.shared
-        defer { audio.stopAll() }
+        // '효과음 끄기' 는 기기에 남는 설정이다 — 앞선 화면 시험이 켜 두었으면 효과음이 아예 안 겹친다.
+        let wasMuted = audio.effectsMuted
+        audio.effectsMuted = false
+        defer {
+            audio.stopAll()
+            audio.effectsMuted = wasMuted
+        }
         let rain = BackgroundSound.rain.rawValue
         audio.play(with: CustomSound(title: "Preview", backgroundSound: rain, backgroundVolume: 0.1))
         RunLoop.main.run(until: Date().addingTimeInterval(0.5))

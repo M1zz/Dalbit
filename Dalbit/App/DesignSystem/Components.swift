@@ -461,19 +461,13 @@ struct GlassPanelModifier: ViewModifier {
 
 // MARK: - Depth
 
-/// 목록의 줄이 **멀리서 다가왔다가 멀어진다** — 화면 가운데가 가장 가깝고, 위아래 끝으로 갈수록
-/// 작아지고 흐려진다. 별만 깊이가 있고 그 위의 줄은 종이처럼 붙어 있던 것을 같은 공간에 띄운다.
-/// 동작 줄이기에서는 크기는 그대로 두고 밝기만 바뀐다.
+/// 목록의 줄이 **멀리서 다가왔다가 멀어진다** — 화면 가운데가 가장 또렷하고, 위아래 끝으로 갈수록
+/// 흐려진다. 별만 깊이가 있고 그 위의 줄은 종이처럼 붙어 있던 것을 같은 공간에 띄운다.
+/// 크기는 줄이지 않는다 — 글자까지 함께 작아져, 키워 둔 글씨가 다시 줄어든다.
 struct DepthModifier: ViewModifier {
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
-
     func body(content: Content) -> some View {
-        let still = reduceMotion
         content.scrollTransition(.interactive, axis: .vertical) { view, phase in
-            let far = abs(phase.value)
-            return view
-                .scaleEffect(still ? 1 : 1 - 0.10 * far)
-                .opacity(1 - 0.6 * far)
+            view.opacity(1 - 0.6 * abs(phase.value))
         }
     }
 }

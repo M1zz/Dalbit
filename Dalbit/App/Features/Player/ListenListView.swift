@@ -429,13 +429,20 @@ struct ListenListView: View {
                     }
                 }
 
-                Text(nameLabelText)
-                    .font(DS.Font.body())
-                    .foregroundColor(DS.Colors.textSecondary)
-                    .lineLimit(1)
-                    .opacity(showNameLabel ? 1 : 0)
+                // 자리는 늘 같게 두고 이름만 얹는다 — 글씨가 크거나 이름이 길면 아래로 늘어나고 달은 밀리지 않는다.
+                Color.clear
                     .frame(height: 22)
-                    .accessibilityHidden(true)
+                    .overlay(alignment: .top) {
+                        if showNameLabel {
+                            Text(nameLabelText)
+                                .font(DS.Font.body())
+                                .foregroundColor(DS.Colors.textSecondary)
+                                .multilineTextAlignment(.center)
+                                .fixedSize(horizontal: false, vertical: true)
+                                .transition(.opacity)
+                                .accessibilityHidden(true)
+                        }
+                    }
             }
 
             Spacer()
